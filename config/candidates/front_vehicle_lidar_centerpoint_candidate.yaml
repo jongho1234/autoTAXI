@@ -1,0 +1,35 @@
+# Review manifest for the optional Autoware 0.52.0 LiDAR-only classifier path.
+# This is not loaded automatically; model artifacts are currently absent.
+candidate: autoware_lidar_centerpoint
+autoware_package_version: 0.52.0
+launch_argument:
+  lidar_detection_model_type: centerpoint
+model:
+  name: centerpoint_tiny
+  artifact_repository: AutowareFoundation/lidar_centerpoint
+  artifact_revision: v3.0
+  artifact_directory: /home/aw/autoware_data/ml_models/lidar_centerpoint
+  required_files:
+    - centerpoint_tiny_ml_package.param.yaml
+    - detection_class_remapper.param.yaml
+    - pts_voxel_encoder_centerpoint_tiny.onnx
+    - pts_backbone_neck_head_centerpoint_tiny.onnx
+  build_engine_locally: true
+input:
+  topic: /sensing/lidar/concatenated/pointcloud
+  type: sensor_msgs/msg/PointCloud2
+  fields: [x, y, z, intensity, return_type, channel]
+output_flow:
+  centerpoint_detection: /perception/object_recognition/detection/centerpoint/objects
+  policy_input: /perception/object_recognition/objects
+classification:
+  positive_vehicle_labels: [CAR, TRUCK, BUS]
+  unknown_is_vehicle: false
+  unknown_remains_obstacle: true
+runtime_state: NOT_INSTALLED_OR_ENABLED
+required_validation:
+  - verify bundle v3.0 manifest against the installed 0.52.0 package
+  - build TensorRT engine on the target RTX 5060 / TensorRT 10.13 runtime
+  - validate pointcloud timing, frame, range, density, and detection freshness
+  - validate CAR/TRUCK/BUS labels and confidence on held-out CARLA sensor frames
+  - verify tracker/map-based-prediction preserve classification into policy input

@@ -1,0 +1,19 @@
+/**:
+  ros__parameters:
+    # Town03 cap = 60 km/h. Autoware may plan slower in curves/junctions.
+    # Town01 retains its existing config.
+    max_vel: 16.666666666666668
+    # Explicit brisk-launch candidate; live driving validation pending.
+    # Keep the 60 km/h cap, braking, traffic-light and obstacle constraints.
+    engage_velocity: 0.5
+    engage_acceleration: 1.2
+    normal:
+      min_acc: -1.5
+      max_acc: 2.5
+      min_jerk: -1.5
+      max_jerk: 2.0
+    limit:
+      min_acc: -2.5
+      max_acc: 3.0
+      min_jerk: -2.0
+      max_jerk: 2.0

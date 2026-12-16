@@ -1,0 +1,5 @@
+<library path="dynamic_routing_rviz">
+  <class name="dynamic_routing_rviz/RoadHover" type="dynamic_routing_rviz::RoadHover" base_class_type="rviz_common::Display">
+    <description>Hover a road to read its ID and total cost; no selection or route control.</description>
+  </class>
+</library>

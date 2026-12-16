@@ -1,0 +1,790 @@
+{
+  "candidate_pairs": [
+    {
+      "a": {
+        "boundary_length_m": 98.91563541911182,
+        "carla_lane_id": 2,
+        "carla_road_id": 2,
+        "lanelet": 1174,
+        "s_max": 103.53840245246886,
+        "s_min": 1.0337149047851448,
+        "sample_count_2m": 51,
+        "side": "right",
+        "way": "1056"
+      },
+      "b": {
+        "boundary_length_m": 98.913379283316,
+        "carla_lane_id": 3,
+        "carla_road_id": 2,
+        "lanelet": 1293,
+        "s_max": 103.55363823413848,
+        "s_min": 1.127606048583973,
+        "sample_count_2m": 49,
+        "side": "left",
+        "way": "1176"
+      },
+      "dense_carla": [
+        {
+          "failures": [],
+          "markings": {
+            "Broken|Both": 412
+          },
+          "road_id": 2,
+          "s_max": 103.53840245246886,
+          "s_min": 1.0337149047851448,
+          "sample_step_m": 0.25,
+          "samples": 412,
+          "side": "right",
+          "source_lane_id": 2,
+          "source_lanelet": 1174,
+          "target_lane_id": 3,
+          "target_lanelet": 1293
+        },
+        {
+          "failures": [],
+          "markings": {
+            "Broken|Both": 411
+          },
+          "road_id": 2,
+          "s_max": 103.55363823413848,
+          "s_min": 1.127606048583973,
+          "sample_step_m": 0.25,
+          "samples": 411,
+          "side": "left",
+          "source_lane_id": 3,
+          "source_lanelet": 1293,
+          "target_lane_id": 2,
+          "target_lanelet": 1174
+        }
+      ],
+      "hausdorff_m": 0.001682524749541994,
+      "length_difference_m": 0.0022561357958181816
+    },
+    {
+      "a": {
+        "boundary_length_m": 247.1712274567711,
+        "carla_lane_id": 2,
+        "carla_road_id": 65,
+        "lanelet": 3223,
+        "s_max": 240.61987033128736,
+        "s_min": 0.787898864746071,
+        "sample_count_2m": 123,
+        "side": "right",
+        "way": "3037"
+      },
+      "b": {
+        "boundary_length_m": 247.17156243927718,
+        "carla_lane_id": 3,
+        "carla_road_id": 65,
+        "lanelet": 3410,
+        "s_max": 240.61343803644178,
+        "s_min": 0.7108763122558366,
+        "sample_count_2m": 125,
+        "side": "left",
+        "way": "3225"
+      },
+      "dense_carla": [
+        {
+          "failures": [],
+          "markings": {
+            "Broken|Both": 961
+          },
+          "road_id": 65,
+          "s_max": 240.61987033128736,
+          "s_min": 0.787898864746071,
+          "sample_step_m": 0.25,
+          "samples": 961,
+          "side": "right",
+          "source_lane_id": 2,
+          "source_lanelet": 3223,
+          "target_lane_id": 3,
+          "target_lanelet": 3410
+        },
+        {
+          "failures": [],
+          "markings": {
+            "Broken|Both": 961
+          },
+          "road_id": 65,
+          "s_max": 240.61343803644178,
+          "s_min": 0.7108763122558366,
+          "sample_step_m": 0.25,
+          "samples": 961,
+          "side": "left",
+          "source_lane_id": 3,
+          "source_lanelet": 3410,
+          "target_lane_id": 2,
+          "target_lanelet": 3223
+        }
+      ],
+      "hausdorff_m": 0.0008414119830548379,
+      "length_difference_m": 0.00033498250607522095
+    },
+    {
+      "a": {
+        "boundary_length_m": 230.4232165604252,
+        "carla_lane_id": -1,
+        "carla_road_id": 65,
+        "lanelet": 3597,
+        "s_max": 240.61665344238276,
+        "s_min": 0.8328314423561296,
+        "sample_count_2m": 117,
+        "side": "right",
+        "way": "3411"
+      },
+      "b": {
+        "boundary_length_m": 230.42288137604362,
+        "carla_lane_id": -2,
+        "carla_road_id": 65,
+        "lanelet": 3784,
+        "s_max": 240.61491394042963,
+        "s_min": 0.8345730304718217,
+        "sample_count_2m": 114,
+        "side": "left",
+        "way": "3599"
+      },
+      "dense_carla": [
+        {
+          "failures": [],
+          "markings": {
+            "Broken|Both": 961
+          },
+          "road_id": 65,
+          "s_max": 240.61665344238276,
+          "s_min": 0.8328314423561296,
+          "sample_step_m": 0.25,
+          "samples": 961,
+          "side": "right",
+          "source_lane_id": -1,
+          "source_lanelet": 3597,
+          "target_lane_id": -2,
+          "target_lanelet": 3784
+        },
+        {
+          "failures": [],
+          "markings": {
+            "Broken|Both": 961
+          },
+          "road_id": 65,
+          "s_max": 240.61491394042963,
+          "s_min": 0.8345730304718217,
+          "sample_step_m": 0.25,
+          "samples": 961,
+          "side": "left",
+          "source_lane_id": -2,
+          "source_lanelet": 3784,
+          "target_lane_id": -1,
+          "target_lanelet": 3597
+        }
+      ],
+      "hausdorff_m": 0.000838030675117295,
+      "length_difference_m": 0.0003351843815835309
+    },
+    {
+      "a": {
+        "boundary_length_m": 315.4028661649948,
+        "carla_lane_id": 2,
+        "carla_road_id": 67,
+        "lanelet": 4051,
+        "s_max": 309.0221050262451,
+        "s_min": 0.881764221191363,
+        "sample_count_2m": 157,
+        "side": "right",
+        "way": "3813"
+      },
+      "b": {
+        "boundary_length_m": 315.4030198047648,
+        "carla_lane_id": 3,
+        "carla_road_id": 67,
+        "lanelet": 4290,
+        "s_max": 309.0176483869552,
+        "s_min": 0.8062866210937067,
+        "sample_count_2m": 159,
+        "side": "left",
+        "way": "4053"
+      },
+      "dense_carla": [
+        {
+          "failures": [],
+          "markings": {
+            "Broken|Both": 1234
+          },
+          "road_id": 67,
+          "s_max": 309.0221050262451,
+          "s_min": 0.881764221191363,
+          "sample_step_m": 0.25,
+          "samples": 1234,
+          "side": "right",
+          "source_lane_id": 2,
+          "source_lanelet": 4051,
+          "target_lane_id": 3,
+          "target_lanelet": 4290
+        },
+        {
+          "failures": [],
+          "markings": {
+            "Broken|Both": 1234
+          },
+          "road_id": 67,
+          "s_max": 309.0176483869552,
+          "s_min": 0.8062866210937067,
+          "sample_step_m": 0.25,
+          "samples": 1234,
+          "side": "left",
+          "source_lane_id": 3,
+          "source_lanelet": 4290,
+          "target_lane_id": 2,
+          "target_lanelet": 4051
+        }
+      ],
+      "hausdorff_m": 0.000401291254015356,
+      "length_difference_m": 0.00015363977001925377
+    },
+    {
+      "a": {
+        "boundary_length_m": 299.19132008146045,
+        "carla_lane_id": -1,
+        "carla_road_id": 67,
+        "lanelet": 4529,
+        "s_max": 309.0183067321777,
+        "s_min": 0.9254430532455644,
+        "sample_count_2m": 151,
+        "side": "right",
+        "way": "4291"
+      },
+      "b": {
+        "boundary_length_m": 299.1911664520472,
+        "carla_lane_id": -2,
+        "carla_road_id": 67,
+        "lanelet": 4768,
+        "s_max": 309.02301406860346,
+        "s_min": 0.9207198619842729,
+        "sample_count_2m": 149,
+        "side": "left",
+        "way": "4531"
+      },
+      "dense_carla": [
+        {
+          "failures": [],
+          "markings": {
+            "Broken|Both": 1234
+          },
+          "road_id": 67,
+          "s_max": 309.0183067321777,
+          "s_min": 0.9254430532455644,
+          "sample_step_m": 0.25,
+          "samples": 1234,
+          "side": "right",
+          "source_lane_id": -1,
+          "source_lanelet": 4529,
+          "target_lane_id": -2,
+          "target_lanelet": 4768
+        },
+        {
+          "failures": [],
+          "markings": {
+            "Broken|Both": 1234
+          },
+          "road_id": 67,
+          "s_max": 309.02301406860346,
+          "s_min": 0.9207198619842729,
+          "sample_step_m": 0.25,
+          "samples": 1234,
+          "side": "left",
+          "source_lane_id": -2,
+          "source_lanelet": 4768,
+          "target_lane_id": -1,
+          "target_lanelet": 4529
+        }
+      ],
+      "hausdorff_m": 0.00039972382690925607,
+      "length_difference_m": 0.00015362941326202417
+    },
+    {
+      "a": {
+        "boundary_length_m": 53.00311264115447,
+        "carla_lane_id": 2,
+        "carla_road_id": 69,
+        "lanelet": 4883,
+        "s_max": 49.223009712696104,
+        "s_min": 1.0203175765277113,
+        "sample_count_2m": 26,
+        "side": "right",
+        "way": "4797"
+      },
+      "b": {
+        "boundary_length_m": 53.04773543951753,
+        "carla_lane_id": 3,
+        "carla_road_id": 69,
+        "lanelet": 4970,
+        "s_max": 49.24097610235217,
+        "s_min": 0.9071829986573423,
+        "sample_count_2m": 28,
+        "side": "left",
+        "way": "4885"
+      },
+      "dense_carla": [
+        {
+          "failures": [],
+          "markings": {
+            "Broken|Both": 194
+          },
+          "road_id": 69,
+          "s_max": 49.223009712696104,
+          "s_min": 1.0203175765277113,
+          "sample_step_m": 0.25,
+          "samples": 194,
+          "side": "right",
+          "source_lane_id": 2,
+          "source_lanelet": 4883,
+          "target_lane_id": 3,
+          "target_lanelet": 4970
+        },
+        {
+          "failures": [],
+          "markings": {
+            "Broken|Both": 195
+          },
+          "road_id": 69,
+          "s_max": 49.24097610235217,
+          "s_min": 0.9071829986573423,
+          "sample_step_m": 0.25,
+          "samples": 195,
+          "side": "left",
+          "source_lane_id": 3,
+          "source_lanelet": 4970,
+          "target_lane_id": 2,
+          "target_lanelet": 4883
+        }
+      ],
+      "hausdorff_m": 0.04447909086300465,
+      "length_difference_m": 0.044622798363057825
+    },
+    {
+      "a": {
+        "boundary_length_m": 44.178870730538186,
+        "carla_lane_id": -1,
+        "carla_road_id": 69,
+        "lanelet": 5055,
+        "s_max": 49.222661972045834,
+        "s_min": 1.0706450939178667,
+        "sample_count_2m": 23,
+        "side": "right",
+        "way": "4971"
+      },
+      "b": {
+        "boundary_length_m": 44.13422592486933,
+        "carla_lane_id": -2,
+        "carla_road_id": 69,
+        "lanelet": 5140,
+        "s_max": 49.24472332000726,
+        "s_min": 1.0484793186187944,
+        "sample_count_2m": 22,
+        "side": "left",
+        "way": "5057"
+      },
+      "dense_carla": [
+        {
+          "failures": [],
+          "markings": {
+            "Broken|Both": 194
+          },
+          "road_id": 69,
+          "s_max": 49.222661972045834,
+          "s_min": 1.0706450939178667,
+          "sample_step_m": 0.25,
+          "samples": 194,
+          "side": "right",
+          "source_lane_id": -1,
+          "source_lanelet": 5055,
+          "target_lane_id": -2,
+          "target_lanelet": 5140
+        },
+        {
+          "failures": [],
+          "markings": {
+            "Broken|Both": 194
+          },
+          "road_id": 69,
+          "s_max": 49.24472332000726,
+          "s_min": 1.0484793186187944,
+          "sample_step_m": 0.25,
+          "samples": 194,
+          "side": "left",
+          "source_lane_id": -2,
+          "source_lanelet": 5140,
+          "target_lane_id": -1,
+          "target_lanelet": 5055
+        }
+      ],
+      "hausdorff_m": 0.044479756800141636,
+      "length_difference_m": 0.04464480566885953
+    },
+    {
+      "a": {
+        "boundary_length_m": 38.50000042437779,
+        "carla_lane_id": -1,
+        "carla_road_id": 1165,
+        "lanelet": 10151,
+        "s_max": 37.523765563964844,
+        "s_min": 0.984598696231842,
+        "sample_count_2m": 20,
+        "side": "right",
+        "way": "10145"
+      },
+      "b": {
+        "boundary_length_m": 38.50000042437779,
+        "carla_lane_id": -2,
+        "carla_road_id": 1165,
+        "lanelet": 10158,
+        "s_max": 37.52310943603518,
+        "s_min": 0.984598696231842,
+        "sample_count_2m": 20,
+        "side": "left",
+        "way": "10145"
+      },
+      "dense_carla": [
+        {
+          "failures": [],
+          "markings": {
+            "Broken|Both": 148
+          },
+          "road_id": 1165,
+          "s_max": 37.523765563964844,
+          "s_min": 0.984598696231842,
+          "sample_step_m": 0.25,
+          "samples": 148,
+          "side": "right",
+          "source_lane_id": -1,
+          "source_lanelet": 10151,
+          "target_lane_id": -2,
+          "target_lanelet": 10158
+        },
+        {
+          "failures": [],
+          "markings": {
+            "Broken|Both": 148
+          },
+          "road_id": 1165,
+          "s_max": 37.52310943603518,
+          "s_min": 0.984598696231842,
+          "sample_step_m": 0.25,
+          "samples": 148,
+          "side": "left",
+          "source_lane_id": -2,
+          "source_lanelet": 10158,
+          "target_lane_id": -1,
+          "target_lanelet": 10151
+        }
+      ],
+      "hausdorff_m": 0.0,
+      "length_difference_m": 0.0
+    },
+    {
+      "a": {
+        "boundary_length_m": 11.941795462732808,
+        "carla_lane_id": 3,
+        "carla_road_id": 1192,
+        "lanelet": 10329,
+        "s_max": 12.97684281341249,
+        "s_min": 3.0091480540435946,
+        "sample_count_2m": 6,
+        "side": "right",
+        "way": "10307"
+      },
+      "b": {
+        "boundary_length_m": 11.941795449945122,
+        "carla_lane_id": 4,
+        "carla_road_id": 1192,
+        "lanelet": 10352,
+        "s_max": 12.982095174710098,
+        "s_min": 3.0665792750518954,
+        "sample_count_2m": 6,
+        "side": "left",
+        "way": "10331"
+      },
+      "dense_carla": [
+        {
+          "failures": [],
+          "markings": {
+            "Broken|Both": 41
+          },
+          "road_id": 1192,
+          "s_max": 12.97684281341249,
+          "s_min": 3.0091480540435946,
+          "sample_step_m": 0.25,
+          "samples": 41,
+          "side": "right",
+          "source_lane_id": 3,
+          "source_lanelet": 10329,
+          "target_lane_id": 4,
+          "target_lanelet": 10352
+        },
+        {
+          "failures": [],
+          "markings": {
+            "Broken|Both": 41
+          },
+          "road_id": 1192,
+          "s_max": 12.982095174710098,
+          "s_min": 3.0665792750518954,
+          "sample_step_m": 0.25,
+          "samples": 41,
+          "side": "left",
+          "source_lane_id": 4,
+          "source_lanelet": 10352,
+          "target_lane_id": 3,
+          "target_lanelet": 10329
+        }
+      ],
+      "hausdorff_m": 9.655232324867808e-06,
+      "length_difference_m": 1.2787685577109187e-08
+    },
+    {
+      "a": {
+        "boundary_length_m": 13.469036263130741,
+        "carla_lane_id": -3,
+        "carla_road_id": 1197,
+        "lanelet": 10391,
+        "s_max": 14.403982534329279,
+        "s_min": 2.9947649308246214,
+        "sample_count_2m": 7,
+        "side": "right",
+        "way": "10367"
+      },
+      "b": {
+        "boundary_length_m": 13.45759362383806,
+        "carla_lane_id": -4,
+        "carla_road_id": 1197,
+        "lanelet": 10416,
+        "s_max": 14.647953405300958,
+        "s_min": 3.0135377489727575,
+        "sample_count_2m": 7,
+        "side": "left",
+        "way": "10393"
+      },
+      "dense_carla": [
+        {
+          "failures": [],
+          "markings": {
+            "Broken|Both": 47
+          },
+          "road_id": 1197,
+          "s_max": 14.403982534329279,
+          "s_min": 2.9947649308246214,
+          "sample_step_m": 0.25,
+          "samples": 47,
+          "side": "right",
+          "source_lane_id": -3,
+          "source_lanelet": 10391,
+          "target_lane_id": -4,
+          "target_lanelet": 10416
+        },
+        {
+          "failures": [],
+          "markings": {
+            "Broken|Both": 48
+          },
+          "road_id": 1197,
+          "s_max": 14.647953405300958,
+          "s_min": 3.0135377489727575,
+          "sample_step_m": 0.25,
+          "samples": 48,
+          "side": "left",
+          "source_lane_id": -4,
+          "source_lanelet": 10416,
+          "target_lane_id": -3,
+          "target_lanelet": 10391
+        }
+      ],
+      "hausdorff_m": 0.01144491996477099,
+      "length_difference_m": 0.011442639292681633
+    },
+    {
+      "a": {
+        "boundary_length_m": 12.017528077855424,
+        "carla_lane_id": 3,
+        "carla_road_id": 1737,
+        "lanelet": 12421,
+        "s_max": 12.180774538516976,
+        "s_min": 2.000000000000002,
+        "sample_count_2m": 7,
+        "side": "right",
+        "way": "12395"
+      },
+      "b": {
+        "boundary_length_m": 12.042062046407068,
+        "carla_lane_id": 4,
+        "carla_road_id": 1737,
+        "lanelet": 12448,
+        "s_max": 12.079638152122476,
+        "s_min": 2.070508627891535,
+        "sample_count_2m": 6,
+        "side": "left",
+        "way": "12423"
+      },
+      "dense_carla": [
+        {
+          "failures": [],
+          "markings": {
+            "Broken|Both": 42
+          },
+          "road_id": 1737,
+          "s_max": 12.180774538516976,
+          "s_min": 2.000000000000002,
+          "sample_step_m": 0.25,
+          "samples": 42,
+          "side": "right",
+          "source_lane_id": 3,
+          "source_lanelet": 12421,
+          "target_lane_id": 4,
+          "target_lanelet": 12448
+        },
+        {
+          "failures": [],
+          "markings": {
+            "Broken|Both": 42
+          },
+          "road_id": 1737,
+          "s_max": 12.079638152122476,
+          "s_min": 2.070508627891535,
+          "sample_step_m": 0.25,
+          "samples": 42,
+          "side": "left",
+          "source_lane_id": 4,
+          "source_lanelet": 12448,
+          "target_lane_id": 3,
+          "target_lanelet": 12421
+        }
+      ],
+      "hausdorff_m": 0.024542308000676374,
+      "length_difference_m": 0.024533968551644136
+    },
+    {
+      "a": {
+        "boundary_length_m": 31.990076917533028,
+        "carla_lane_id": -1,
+        "carla_road_id": 1959,
+        "lanelet": 13144,
+        "s_max": 36.03672427684062,
+        "s_min": 0.9455017447471818,
+        "sample_count_2m": 17,
+        "side": "right",
+        "way": "13078"
+      },
+      "b": {
+        "boundary_length_m": 32.03434973395598,
+        "carla_lane_id": -2,
+        "carla_road_id": 1959,
+        "lanelet": 13211,
+        "s_max": 35.506154298782285,
+        "s_min": 0.9273622632026872,
+        "sample_count_2m": 16,
+        "side": "left",
+        "way": "13146"
+      },
+      "dense_carla": [
+        {
+          "failures": [],
+          "markings": {
+            "Broken|Both": 142
+          },
+          "road_id": 1959,
+          "s_max": 36.03672427684062,
+          "s_min": 0.9455017447471818,
+          "sample_step_m": 0.25,
+          "samples": 142,
+          "side": "right",
+          "source_lane_id": -1,
+          "source_lanelet": 13144,
+          "target_lane_id": -2,
+          "target_lanelet": 13211
+        },
+        {
+          "failures": [],
+          "markings": {
+            "Broken|Both": 140
+          },
+          "road_id": 1959,
+          "s_max": 35.506154298782285,
+          "s_min": 0.9273622632026872,
+          "sample_step_m": 0.25,
+          "samples": 140,
+          "side": "left",
+          "source_lane_id": -2,
+          "source_lanelet": 13211,
+          "target_lane_id": -1,
+          "target_lanelet": 13144
+        }
+      ],
+      "hausdorff_m": 0.044479756800141636,
+      "length_difference_m": 0.04427281642295
+    },
+    {
+      "a": {
+        "boundary_length_m": 39.645591079225554,
+        "carla_lane_id": 2,
+        "carla_road_id": 1960,
+        "lanelet": 13276,
+        "s_max": 36.199578158535566,
+        "s_min": 0.902049891628899,
+        "sample_count_2m": 20,
+        "side": "right",
+        "way": "13212"
+      },
+      "b": {
+        "boundary_length_m": 39.60131113019646,
+        "carla_lane_id": 3,
+        "carla_road_id": 1960,
+        "lanelet": 13341,
+        "s_max": 36.18476479498347,
+        "s_min": 0.8704823180815358,
+        "sample_count_2m": 21,
+        "side": "left",
+        "way": "13278"
+      },
+      "dense_carla": [
+        {
+          "failures": [],
+          "markings": {
+            "Broken|Both": 143
+          },
+          "road_id": 1960,
+          "s_max": 36.199578158535566,
+          "s_min": 0.902049891628899,
+          "sample_step_m": 0.25,
+          "samples": 143,
+          "side": "right",
+          "source_lane_id": 2,
+          "source_lanelet": 13276,
+          "target_lane_id": 3,
+          "target_lanelet": 13341
+        },
+        {
+          "failures": [],
+          "markings": {
+            "Broken|Both": 143
+          },
+          "road_id": 1960,
+          "s_max": 36.18476479498347,
+          "s_min": 0.8704823180815358,
+          "sample_step_m": 0.25,
+          "samples": 143,
+          "side": "left",
+          "source_lane_id": 3,
+          "source_lanelet": 13341,
+          "target_lane_id": 2,
+          "target_lanelet": 13276
+        }
+      ],
+      "hausdorff_m": 0.04447909086300465,
+      "length_difference_m": 0.0442799490290966
+    }
+  ],
+  "carla_map": "Carla/Maps/Town03_Opt",
+  "eligibility": "both lanelets are ordinary road; full 2m audit samples match; CARLA marks Broken/Both and same-direction driving neighbor; dense 0.25m checks over sampled s interval pass both ways; boundary polylines Hausdorff <=0.05m; candidate lanelets >=10m",
+  "map_sha256": "034db9cde7fa58af1ae4f06e65950e6c728ecb95121d043b45d17ba11bf7dc85",
+  "runtime_xodr_sha256": "abf177bcd9b66cfefb7ac4919f6456815f1384f4229f1343c8a6a90bbb7713c9",
+  "schema": 1,
+  "world_id": 16956618951176068495
+}

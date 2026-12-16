@@ -1,0 +1,295 @@
+diff --git a/planning/behavior_path_planner/autoware_behavior_path_lane_change_module/CMakeLists.txt b/planning/behavior_path_planner/autoware_behavior_path_lane_change_module/CMakeLists.txt
+index fbfec0d..448a25f 100644
+--- a/planning/behavior_path_planner/autoware_behavior_path_lane_change_module/CMakeLists.txt
++++ b/planning/behavior_path_planner/autoware_behavior_path_lane_change_module/CMakeLists.txt
+@@ -21,6 +21,7 @@ if(BUILD_TESTING)
+     test/test_lane_change_utils.cpp
+     test/test_lane_change_scene.cpp
+     test/test_planning_factor.cpp
++    test/test_frenet_longitudinal_progress.cpp
+   )
+ 
+   target_link_libraries(test_${PROJECT_NAME}
+diff --git a/planning/behavior_path_planner/autoware_behavior_path_lane_change_module/include/autoware/behavior_path_lane_change_module/utils/frenet_progress.hpp b/planning/behavior_path_planner/autoware_behavior_path_lane_change_module/include/autoware/behavior_path_lane_change_module/utils/frenet_progress.hpp
+new file mode 100644
+index 0000000..f23274b
+--- /dev/null
++++ b/planning/behavior_path_planner/autoware_behavior_path_lane_change_module/include/autoware/behavior_path_lane_change_module/utils/frenet_progress.hpp
+@@ -0,0 +1,39 @@
++// Copyright 2024 Tier IV, Inc.
++//
++// Licensed under the Apache License, Version 2.0 (the "License");
++// you may not use this file except in compliance with the License.
++// You may obtain a copy of the License at
++//
++//     http://www.apache.org/licenses/LICENSE-2.0
++//
++// Unless required by applicable law or agreed to in writing, software
++// distributed under the License is distributed on an "AS IS" BASIS,
++// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
++// See the License for the specific language governing permissions and
++// limitations under the License.
++#pragma once
++
++#include <autoware_frenet_planner/polynomials.hpp>
++
++namespace autoware::behavior_path_planner::utils::lane_change
++{
++struct LongitudinalProgressCheck
++{
++  bool valid{true};
++  double first_invalid_time{0.0};
++  double first_invalid_velocity{0.0};
++};
++
++inline LongitudinalProgressCheck check_longitudinal_progress(
++  const autoware::frenet_planner::Polynomial & profile, const double duration,
++  const double resolution, const double negative_velocity_tolerance = 1.0e-3)
++{
++  for (double t = 0.0; t <= duration; t += resolution) {
++    const auto velocity = profile.velocity(t);
++    if (velocity < -negative_velocity_tolerance) {
++      return {false, t, velocity};
++    }
++  }
++  return {};
++}
++}  // namespace autoware::behavior_path_planner::utils::lane_change
+diff --git a/planning/behavior_path_planner/autoware_behavior_path_lane_change_module/src/scene.cpp b/planning/behavior_path_planner/autoware_behavior_path_lane_change_module/src/scene.cpp
+index f486160..2ebb236 100644
+--- a/planning/behavior_path_planner/autoware_behavior_path_lane_change_module/src/scene.cpp
++++ b/planning/behavior_path_planner/autoware_behavior_path_lane_change_module/src/scene.cpp
+@@ -1239,9 +1239,17 @@ bool NormalLaneChange::get_path_using_frenet(
+   }
+ 
+   RCLCPP_DEBUG(
+-    logger_, "No safe path after %lu candidate(s). Total time: %2.2f[us]", frenet_candidates.size(),
+-    stop_watch_.toc(__func__));
+-  return !found_safe_path;
++    logger_, "No safe path after %lu Frenet candidate(s). Total time: %2.2f[us]",
++    frenet_candidates.size(), stop_watch_.toc(__func__));
++
++  // Near the terminal section, Frenet remains the preferred generator. If its
++  // candidates are clipped or otherwise fail the normal safety checks, retry
++  // with the established PathShifter generator using the same metrics, objects,
++  // and unchanged candidate safety validation.
++  candidate_paths.clear();
++  lane_change_debug_.lane_change_metrics.clear();
++  RCLCPP_DEBUG(logger_, "Frenet had no safe candidate; retrying PathShifter generation");
++  return get_path_using_path_shifter(prepare_metrics, target_objects, sorted_lane_ids, candidate_paths);
+ }
+ 
+ bool NormalLaneChange::get_path_using_path_shifter(
+diff --git a/planning/behavior_path_planner/autoware_behavior_path_lane_change_module/src/utils/path.cpp b/planning/behavior_path_planner/autoware_behavior_path_lane_change_module/src/utils/path.cpp
+index b2ac257..acb1380 100644
+--- a/planning/behavior_path_planner/autoware_behavior_path_lane_change_module/src/utils/path.cpp
++++ b/planning/behavior_path_planner/autoware_behavior_path_lane_change_module/src/utils/path.cpp
+@@ -13,6 +13,7 @@
+ // limitations under the License.
+ 
+ #include "autoware/behavior_path_lane_change_module/utils/path.hpp"
++#include <autoware/behavior_path_lane_change_module/utils/frenet_progress.hpp>
+ 
+ #include "autoware/behavior_path_lane_change_module/structs/data.hpp"
+ #include "autoware/behavior_path_lane_change_module/utils/calculation.hpp"
+@@ -244,6 +245,32 @@ std::optional<SamplingParameters> init_sampling_parameters(
+   sampling_parameters.parameters.back().target_state.longitudinal_velocity = final_velocity;
+   sampling_parameters.parameters.back().target_state.longitudinal_acceleration =
+     prepare_metrics.sampled_lon_accel;
++
++  // Check the actual quintic boundary conditions before asking the Frenet
++  // planner to convert samples to Cartesian poses. target_s may have been
++  // capped by the end of the target reference while the requested terminal
++  // velocity/acceleration and duration still describe a longer maneuver.
++  const auto & target_state = sampling_parameters.parameters.back().target_state;
++  const autoware::frenet_planner::Polynomial longitudinal_profile(
++    initial_state.position.s, initial_state.longitudinal_velocity,
++    initial_state.longitudinal_acceleration, target_state.position.s,
++    target_state.longitudinal_velocity, target_state.longitudinal_acceleration,
++    sampling_parameters.parameters.back().target_duration);
++  const auto progress_check = autoware::behavior_path_planner::utils::lane_change::
++    check_longitudinal_progress(
++    longitudinal_profile, sampling_parameters.parameters.back().target_duration,
++    sampling_parameters.resolution);
++  if (!progress_check.valid) {
++    RCLCPP_DEBUG(
++      autoware::behavior_path_planner::utils::lane_change::get_logger(),
++      "FRENET_PROFILE_REJECT reason=NEGATIVE_LONGITUDINAL_PROGRESS t=%.3f s_dot=%.6f "
++      "s_start=%.3f s_target=%.3f duration=%.3f v_start=%.3f v_target=%.3f",
++      progress_check.first_invalid_time, progress_check.first_invalid_velocity,
++      initial_state.position.s, target_state.position.s,
++      sampling_parameters.parameters.back().target_duration,
++      initial_state.longitudinal_velocity, target_state.longitudinal_velocity);
++    return std::nullopt;
++  }
+   return sampling_parameters;
+ }
+ 
+@@ -390,13 +417,28 @@ bool get_prepare_segment(
+       prepare_segment.points, common_data_ptr->get_ego_pose(), 3.0, 1.0);
+   utils::clipPathLength(prepare_segment, current_seg_idx, prep_length, backward_path_length);
+ 
+-  if (prepare_segment.points.empty()) return false;
++  if (prepare_segment.points.empty()) {
++    RCLCPP_DEBUG(
++      get_logger(),
++      "LC_PREP_REJECT reason=EMPTY_PREPARE_SEGMENT prep_length=%.3f input_points=%zu "
++      "current_segment_idx=%zu",
++      prep_length, prev_module_path.points.size(), current_seg_idx);
++    return false;
++  }
+ 
+   const auto & lc_start_pose = prepare_segment.points.back().point.pose;
+ 
+   // TODO(Quda, Azu): Is it possible to remove these checks if we ensure prepare segment length is
+   // larger than distance to target lane start
+-  if (!is_valid_start_point(common_data_ptr, lc_start_pose)) return false;
++  if (!is_valid_start_point(common_data_ptr, lc_start_pose)) {
++    RCLCPP_DEBUG(
++      get_logger(),
++      "LC_PREP_REJECT reason=INVALID_LANE_CHANGE_START_POINT x=%.3f y=%.3f "
++      "prep_length=%.3f points=%zu",
++      lc_start_pose.position.x, lc_start_pose.position.y, prep_length,
++      prepare_segment.points.size());
++    return false;
++  }
+ 
+   // lane changing start is at the end of prepare segment
+   const auto target_length_from_lane_change_start_pose =
+@@ -416,8 +458,18 @@ bool get_prepare_segment(
+ 
+   const auto average_curvature = calc_average_curvature(curvatures);
+ 
++  const auto curvature_threshold =
++    common_data_ptr->lc_param_ptr->trajectory.th_prepare_curvature;
+   RCLCPP_DEBUG(get_logger(), "average curvature: %.3f", average_curvature);
+-  return average_curvature <= common_data_ptr->lc_param_ptr->trajectory.th_prepare_curvature;
++  if (average_curvature > curvature_threshold) {
++    RCLCPP_DEBUG(
++      get_logger(),
++      "LC_PREP_REJECT reason=PREPARE_CURVATURE average=%.6f threshold=%.6f "
++      "prep_length=%.3f points=%zu",
++      average_curvature, curvature_threshold, prep_length, prepare_segment.points.size());
++    return false;
++  }
++  return true;
+ }
+ 
+ LaneChangePath get_candidate_path(
+@@ -604,6 +656,27 @@ std::vector<lane_change::TrajectoryGroup> generate_frenet_candidates(
+ 
+     trajectory_groups.reserve(trajectory_groups.size() + frenet_trajectories.size());
+     for (const auto & traj : frenet_trajectories) {
++      // A clamped target_s can be incompatible with the velocity, acceleration,
++      // and duration used to create the longitudinal quintic. Reject actual
++      // backward progress before Cartesian conversion and path publication.
++      bool has_backward_progress = false;
++      for (size_t i = 1; i < traj.frenet_points.size(); ++i) {
++        const auto previous_s = traj.frenet_points[i - 1].s;
++        const auto current_s = traj.frenet_points[i].s;
++        if (current_s + 1.0e-3 < previous_s) {
++          RCLCPP_DEBUG(
++            get_logger(),
++            "FRENET_CANDIDATE_REJECT reason=NON_MONOTONIC_S index=%zu previous_s=%.6f "
++            "current_s=%.6f",
++            i, previous_s, current_s);
++          has_backward_progress = true;
++          break;
++        }
++      }
++      if (has_backward_progress) {
++        continue;
++      }
++
+       if (!trajectory_groups.empty()) {
+         const auto diff = std::abs(
+           traj.frenet_points.back().s -
+diff --git a/planning/behavior_path_planner/autoware_behavior_path_lane_change_module/src/utils/utils.cpp b/planning/behavior_path_planner/autoware_behavior_path_lane_change_module/src/utils/utils.cpp
+index 2d2e361..86014dd 100644
+--- a/planning/behavior_path_planner/autoware_behavior_path_lane_change_module/src/utils/utils.cpp
++++ b/planning/behavior_path_planner/autoware_behavior_path_lane_change_module/src/utils/utils.cpp
+@@ -1320,8 +1320,16 @@ bool is_valid_start_point(const lane_change::CommonDataPtr & common_data_ptr, co
+   const auto & target_lane_poly = common_data_ptr->lanes_polygon_ptr->target;
+ 
+   // Check the target lane because the previous approved path might be shifted by avoidance module
+-  return boost::geometry::covered_by(lc_start_point, target_neighbor_poly) ||
+-         boost::geometry::covered_by(lc_start_point, target_lane_poly);
++  const bool inside_target_neighbor = boost::geometry::covered_by(lc_start_point, target_neighbor_poly);
++  const bool inside_target_lane = boost::geometry::covered_by(lc_start_point, target_lane_poly);
++  if (!inside_target_neighbor && !inside_target_lane) {
++    RCLCPP_DEBUG(
++      get_logger(),
++      "LC_PREP_REJECT reason=START_OUTSIDE_TARGET_AND_NEIGHBOR x=%.3f y=%.3f "
++      "target_neighbor=0 target_lane=0",
++      pose.position.x, pose.position.y);
++  }
++  return inside_target_neighbor || inside_target_lane;
+ }
+ 
+ bool is_moving_object(const CommonDataPtr & common_data_ptr, const ExtendedPredictedObject & object)
+diff --git a/planning/behavior_path_planner/autoware_behavior_path_lane_change_module/test/test_frenet_longitudinal_progress.cpp b/planning/behavior_path_planner/autoware_behavior_path_lane_change_module/test/test_frenet_longitudinal_progress.cpp
+new file mode 100644
+index 0000000..ba4c7f4
+--- /dev/null
++++ b/planning/behavior_path_planner/autoware_behavior_path_lane_change_module/test/test_frenet_longitudinal_progress.cpp
+@@ -0,0 +1,60 @@
++// Copyright 2024 Tier IV, Inc.
++//
++// Licensed under the Apache License, Version 2.0 (the "License");
++// you may not use this file except in compliance with the License.
++// You may obtain a copy of the License at
++//
++//     http://www.apache.org/licenses/LICENSE-2.0
++//
++// Unless required by applicable law or agreed to in writing, software
++// distributed under the License is distributed on an "AS IS" BASIS,
++// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
++// See the License for the specific language governing permissions and
++// limitations under the License.
++#include <autoware/behavior_path_lane_change_module/utils/frenet_progress.hpp>
++
++#include <algorithm>
++#include <limits>
++
++#include <gtest/gtest.h>
++
++TEST(FrenetLongitudinalProgress, RecordedFailureReversesBeforeProductionGuardRejects)
++{
++  // Captured generation-4 sampling conditions after target_s was clipped to the
++  // target reference end while the original terminal kinematics and duration remained.
++  constexpr double s_start = 28.458;
++  constexpr double s_target = 56.916;
++  constexpr double v_start = 9.834;
++  constexpr double a_start = 1.0;
++  constexpr double v_target = 15.953;
++  constexpr double a_target = 1.0;
++  constexpr double duration = 6.120;
++  constexpr double resolution = 0.5;
++
++  const autoware::frenet_planner::Polynomial profile(
++    s_start, v_start, a_start, s_target, v_target, a_target, duration);
++
++  // Before the guard, the production quintic is still generated and has a
++  // negative s-dot sample, which yields the captured Cartesian reversal.
++  double minimum_velocity = std::numeric_limits<double>::infinity();
++  for (double t = 0.0; t <= duration; t += resolution) {
++    minimum_velocity = std::min(minimum_velocity, profile.velocity(t));
++  }
++  EXPECT_LT(minimum_velocity, -1.0e-3);
++
++  // Production init_sampling_parameters now calls this exact predicate before
++  // Frenet samples are transformed to Cartesian points.
++  const auto result = autoware::behavior_path_planner::utils::lane_change::
++    check_longitudinal_progress(profile, duration, resolution);
++  EXPECT_FALSE(result.valid);
++  EXPECT_GT(result.first_invalid_time, 0.0);
++  EXPECT_LT(result.first_invalid_velocity, -1.0e-3);
++}
++
++TEST(FrenetLongitudinalProgress, MonotoneProfilePassesProductionGuard)
++{
++  const autoware::frenet_planner::Polynomial profile(0.0, 5.0, 0.0, 30.0, 5.0, 0.0, 6.0);
++  const auto result = autoware::behavior_path_planner::utils::lane_change::
++    check_longitudinal_progress(profile, 6.0, 0.05);
++  EXPECT_TRUE(result.valid);
++}

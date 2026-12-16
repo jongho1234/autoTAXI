@@ -1,0 +1,18 @@
+# Experimental Town03 profile. The map source is the installed CARLA/Autoware
+# contents bundle, not a renamed Town01 map.
+carla_map: Town03_Opt
+signal_mode: carla # Read CARLA OpenDRIVE signal IDs/states for Autoware planning.
+ego_vehicle_model: vehicle.ford.crown # Validated taxi; EGO_VEHICLE_MODEL overrides it.
+lanelet2: ~/autoware_data/maps/Town03/lanelet2_map.osm
+pointcloud: ~/autoware_data/maps/Town03/pointcloud_map.pcd
+projector: ~/autoware_data/maps/Town03/map_projector_info.yaml
+validation_speed_mps: 16.666666666666668 # 60 km/h cap; curves may be planned slower
+max_throttle: 1.0 # Town03 Prius map uses the full normalized CARLA pedal range.
+# Prevent a parallel lane from being accepted as the initialized Ego pose.
+localization_tolerance_m: 1.8
+localization_yaw_tolerance_deg: 10.0
+route_lane_change_left: true
+route_lane_change_right: true
+avoidance_by_lane_change: false
+# CARLA spawn point 14 was checked against the source Lanelet2 geometry.
+preview_spawn: "71.682,-202.645,0.6,0,0,-178.56"

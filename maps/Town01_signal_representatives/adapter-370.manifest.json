@@ -1,0 +1,9 @@
+{
+  "status": "SINGLE_APPROACH_E2E_PASS",
+  "evidence": "logs/startup-20260909/rep370d-mission.jsonl",
+  "output_sha256": "25e78fc51334fb9380affe4b351e6848706dc815bde84a7071bbdf5b31afa35e",
+  "opendrive_id": "370",
+  "lanelet_id": 1542,
+  "regulatory_element_id": 9007419,
+  "scope": "Only signal 370 is published; representative map also contains 360 and 369."
+}

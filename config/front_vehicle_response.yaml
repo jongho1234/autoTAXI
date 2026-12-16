@@ -1,0 +1,72 @@
+# Front-vehicle bypass policy. Disabled until a new GUI session explicitly
+# opts in; no vehicle motion has been validated for this feature.
+enabled: false
+
+# Use Autoware's Manual Lane Change Handler to shift the active Route's
+# preferred primitives while BPP is driving. This does not invoke the legacy
+# stop/clear-route/set-route/drive flow. Keep opt-in disabled until vehicle
+# classification, sensor coverage and the BPP predicted-path safety setting
+# are commissioned in the target session.
+enable_bpp_lane_change: false
+require_bpp_all_predicted_paths: true
+preferred_lane_request_timeout_s: 8.0
+preferred_lane_execution_timeout_s: 60.0
+
+# Explicit commissioning evidence, not inferred from an empty objects array.
+# Keep false until sensor coverage and vehicle dimensions are measured.
+adjacent_coverage_verified: false
+vehicle_geometry_verified: false
+ego_length_m: 5.4
+ego_width_m: 2.1
+ego_center_ahead_of_pose_m: 1.14294 # Crown rear-axle localization offset; reverify with dimensions
+adjacent_observation_horizon_m: 100.0
+unobserved_rear_speed_bound_mps: 15.0
+native_result_max_age_s: 0.5
+native_worker_timeout_s: 12.0
+max_objects: 128
+
+# Detection/uncertainty gates
+perception_max_age_s: 0.5       # align with trace freshness gates; stale data fails closed
+odometry_max_age_s: 0.5
+traffic_context_max_age_s: 0.5  # signal + stop-factor must both be fresh
+front_detection_range_m: 55.0   # bounded same-lane search horizon; tune from sensor coverage
+stopped_lead_speed_mps: 0.3
+stopped_lead_observation_s: 3.0 # reject transient stops; policy value, not live-validated
+congestion_stopped_vehicle_count: 2
+
+# Moving-lead assessment uses the current Route BPP PathWithLaneId reference,
+# capped by an explicitly unit-tagged active Lanelet speed limit. These
+# thresholds are intentionally unset until measured/commissioned; the
+# assessment therefore remains diagnostic and cannot authorize a maneuver.
+moving_lead_min_speed_deficit_mps: null
+moving_lead_observation_s: null
+moving_lead_max_following_gap_m: null
+
+# Safe-stop and adjacent-lane screening. These are conservative policy gates,
+# not replacements for Autoware trajectory/scene/footprint/RTC validation.
+stop_reaction_time_s: 1.0
+comfortable_deceleration_mps2: 2.0
+minimum_standstill_margin_m: 5.0
+adjacent_reaction_time_s: 2.0
+adjacent_deceleration_mps2: 2.0
+adjacent_standstill_gap_m: 8.0
+minimum_front_ttc_s: 3.0
+minimum_rear_ttc_s: 6.0
+minimum_return_clearance_m: 10.0
+
+# State-machine scheduling
+adjacent_gap_recheck_s: 1.0     # reuse existing 1 Hz preview/update cadence
+same_goal_retry_cooldown_s: 30.0 # bound repeated requests; one side/attempt per Goal
+stop_confirm_timeout_s: 30.0     # existing mode_command physical-HOLD window
+route_response_timeout_s: 8.0    # same finite watchdog used by interactive route requests
+planner_validation_timeout_s: 20.0 # separate wait for matching fresh planner route
+drive_admission_timeout_s: 30.0  # existing coordinated operation-mode admission window
+no_motion_timeout_s: 5.0         # detect accepted DRIVE with no measured motion
+no_progress_timeout_s: 8.0       # stop monitoring a maneuver that ceases progressing
+maneuver_timeout_s: 60.0         # bounded lane-change completion observation
+max_heading_error_deg: 60.0      # reject opposite/crossing traffic; uncertain geometry fails closed
+
+# Required candidate evidence is gathered from current Route, Native Lanelet2,
+# active map lane-change permissions, sensor occupancy and same-goal reachability.
+# Solid markings remain forbidden by the active map rules; the two ring lanes of
+# the Town03 roundabout are separated by a broken line and may be changed.

@@ -1,0 +1,18 @@
+# Null is no policy distance cutoff, not permission to execute a long Route.
+max_shoulder_route_distance_m: null
+coverage_csv: data/pull_over/updated_shoulder_segment_coverage.csv
+lanelet_coverage_csv: data/pull_over/updated_shoulder_lanelet_coverage.csv
+passenger_search_radius_m: 30.0
+
+# GUI weather-only local direction filter. These are conservative preselection
+# limits, NOT proof of legal lanelet connectivity or Planner acceptance.
+gui_min_forward_m: 10.0
+gui_max_heading_difference_deg: 60.0
+gui_min_right_lateral_m: -2.5
+gui_max_right_lateral_m: 12.0
+# Cap the actual native shoulder Path length even when policy Route cap is null.
+gui_max_native_shoulder_path_m: 80.0
+
+# Candidate: one legal right transition through Native BPP, not yet road-tested.
+# Shoulder remains first; native safety checks and Coordinator admission are required.
+gui_rightmost_lane_change_enabled: true

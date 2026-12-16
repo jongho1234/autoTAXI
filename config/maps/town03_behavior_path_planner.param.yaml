@@ -1,0 +1,49 @@
+/**:
+  ros__parameters:
+    traffic_light_signal_timeout: 1.0
+
+    # timeout monitoring
+    # The timeout means the time between source timestamp and current time.
+    cyclic_timeout: 0.90
+    enable_traffic_signal_timeout: false
+
+    planning_hz: 10.0
+    backward_path_length: 5.0
+    forward_path_length: 150.0  # 300 m wraps onto itself on loop roads and cuts the drivable area
+    backward_length_buffer_for_end_of_pull_over: 5.0
+    backward_length_buffer_for_end_of_pull_out: 5.0
+    minimum_pull_over_length: 16.0
+
+    # Installed Autoware 0.52 DefaultFixedGoalPlanner consumes this global
+    # parameter from behavior_path_planner.param.yaml, not goal_planner YAML.
+    # Restore the previously validated native unchanged-path fallback. With
+    # 7.5 and a rejected pull-out prefix, the native 1m decrement loop ends at
+    # 0.5 and can return an invalid short connector to the exact Route goal.
+    # Zero makes set_goal return false and retains the upstream native Path.
+    # Constructor-only; Route goal and all external safety gates remain exact.
+    refine_goal_search_radius_range: 0.0
+
+    # parameters for turn signal decider
+    turn_signal_intersection_search_distance: 30.0
+    turn_signal_intersection_angle_threshold_deg: 15.0
+    turn_signal_roundabout_on_entry: "Left" # "None", "Left", "Right"
+    turn_signal_roundabout_entry_indicator_persistence: true
+    turn_signal_roundabout_on_exit: "Right" # "None", "Left", "Right",
+    turn_signal_roundabout_search_distance: 30.0
+    turn_signal_roundabout_angle_threshold_deg: 15.0
+    turn_signal_roundabout_backward_depth: 50
+    turn_signal_minimum_search_distance: 10.0
+    turn_signal_path_backward_length: 100.0
+    turn_signal_search_time: 3.0
+    turn_signal_shift_length_threshold: 0.3
+    turn_signal_remaining_shift_length_threshold: 0.1
+    turn_signal_remaining_distance_to_bound_threshold: 1.3 # Distance from ego vehicle's front edge to the far-side boundary of the target merging lane. The turn signal will be turned off when the value is less than the threshold.
+    turn_signal_on_swerving: true
+
+    enable_akima_spline_first: false
+    enable_cog_on_centerline: false
+    input_path_interval: 2.0
+    output_path_interval: 2.0
+
+    # Must match mission_planner allow_area when using lanelet-area-lanelet routes
+    allow_area: false

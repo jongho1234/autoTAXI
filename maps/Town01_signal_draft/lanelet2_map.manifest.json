@@ -1,0 +1,21 @@
+{
+  "status": "DRAFT_NOT_DRIVING_VALIDATED",
+  "source_sha256": "5e3c0873004666a399494a59048b93ecfbd1d40433c29d29e7319847a2a8afa2",
+  "output_sha256": "ea699f54bd07c95a6d34bd4f73db1237b9383322761b1047223828d6740d36ee",
+  "opendrive_id": "360",
+  "lanelet_id": 1020,
+  "regulatory_element_id": 9007219,
+  "stop_line_id": 9007202,
+  "traffic_light_id": 9007205,
+  "stop_ros": {
+    "x": 316.41094970703125,
+    "y": -1.983781099319458,
+    "z": 0.0
+  },
+  "geographic_fit_max_residual_degrees": 2.7346421412055566e-09,
+  "limitations": [
+    "Only one signal annotated",
+    "No bulb-center annotations",
+    "CARLA geometry; Local projector only"
+  ]
+}

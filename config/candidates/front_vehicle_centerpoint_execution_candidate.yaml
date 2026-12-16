@@ -1,0 +1,58 @@
+# Future-session candidate only. This file is not consumed by the current
+# session or default launcher. The live clustering and front-response defaults
+# remain unchanged.
+schema: front_vehicle_centerpoint_execution_candidate/v1
+status: PREPARED_NOT_ACTIVE
+
+current_defaults:
+  lidar_detection_model: clustering
+  front_vehicle_response_enabled: false
+  bpp_lane_change_enabled: false
+
+candidate_session:
+  # The project's top launch forwards this TYPE/NAME string to Autoware 0.52.0.
+  lidar_detection_model: centerpoint/centerpoint_tiny
+  model_artifact_directory: /project/assets/models/centerpoint_tiny
+  model_data_root: /root/autoware_data/ml_models
+  model_container_mount: /root/autoware_data/ml_models/lidar_centerpoint
+  input:
+    topic: /sensing/lidar/concatenated/pointcloud
+    type: sensor_msgs/msg/PointCloud2
+    frame: base_link
+    fields: [x, y, z, intensity, return_type, channel]
+  output_chain:
+    detection: /perception/object_recognition/detection/centerpoint/objects
+    tracking: /perception/object_recognition/tracking/objects
+    prediction_and_policy_input: /perception/object_recognition/objects
+    prediction_node: /perception/object_recognition/prediction/map_based_prediction
+    policy_subscriber: /perception/object_recognition/objects
+    bpp_request: /planning/mission_planning/manual_lane_change_handler/set_preferred_lane
+  policy:
+    config: /project/config/front_vehicle_response.yaml
+    enabled: false
+    enable_bpp_lane_change: false
+    positive_vehicle_labels: [CAR, TRUCK, BUS]
+    unknown_is_vehicle: false
+    unknown_remains_obstacle: true
+  bpp_collision_parameters:
+    candidate_file: /project/config/candidates/town03_bpp_front_vehicle_candidate.param.yaml
+    host_source: config/candidates/town03_bpp_front_vehicle_candidate.param.yaml
+    base_source: config/maps/town03_behavior_path_planner.param.yaml
+    mount_target: /opt/autoware/autoware_launch/share/autoware_launch/config/planning/scenario_planning/lane_driving/behavior_planning/behavior_path_planner/behavior_path_planner.param.yaml
+    use_all_predicted_paths: true
+    target_object_unknown: true
+    check_current_lanes: true
+
+activation_gates:
+  requires_fresh_pointcloud_clock_tf_and_odom: true
+  requires_stable_car_classification_and_tracking: true
+  requires_adjacent_coverage_and_vehicle_geometry_commissioning: true
+  requires_candidate_bpp_parameters_read_back_before_policy_enable: true
+  requires_planner_rtc_validator_and_route_reachability_checks: true
+  user_stop_and_coordinator_epoch_must_remain_authoritative: true
+
+launcher_selection:
+  environment: INTERACTIVE_FRONT_VEHICLE_CANDIDATE=centerpoint_tiny
+  explicit_opt_in_required: true
+  front_vehicle_behavior_must_remain_disabled: true
+  default_clustering_unchanged: true

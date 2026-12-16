@@ -1,0 +1,4941 @@
+{
+  "osm_sha256": "6d5fb4c06c6c9952626cdf8ef58967769e0543f2f9e8173d336d2d17120dcb05",
+  "xodr_sha256": "abf177bcd9b66cfefb7ac4919f6456815f1384f4229f1343c8a6a90bbb7713c9",
+  "candidates": [
+    {
+      "way": "1056",
+      "tags": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      },
+      "refs": [
+        [
+          "1174",
+          "right",
+          "road"
+        ]
+      ],
+      "samples": [
+        {
+          "lanelet": 1174,
+          "side": "right",
+          "road": 2,
+          "lane": 2,
+          "s": 99.45682062149046,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 1174,
+          "side": "right",
+          "road": 2,
+          "lane": 2,
+          "s": 79.02792768120764,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 1174,
+          "side": "right",
+          "road": 2,
+          "lane": 2,
+          "s": 51.74757571458815,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 1174,
+          "side": "right",
+          "road": 2,
+          "lane": 2,
+          "s": 25.425966873168935,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 1174,
+          "side": "right",
+          "road": 2,
+          "lane": 2,
+          "s": 5.115677490234363,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        }
+      ],
+      "eligible_samples": true
+    },
+    {
+      "way": "1176",
+      "tags": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      },
+      "refs": [
+        [
+          "1293",
+          "left",
+          "road"
+        ]
+      ],
+      "samples": [
+        {
+          "lanelet": 1293,
+          "side": "left",
+          "road": 2,
+          "lane": 3,
+          "s": 99.73025716781615,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 2,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 1293,
+          "side": "left",
+          "road": 2,
+          "lane": 3,
+          "s": 80.51382507324217,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 2,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 1293,
+          "side": "left",
+          "road": 2,
+          "lane": 3,
+          "s": 50.591352357864366,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 2,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 1293,
+          "side": "left",
+          "road": 2,
+          "lane": 3,
+          "s": 24.16806568145751,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 2,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 1293,
+          "side": "left",
+          "road": 2,
+          "lane": 3,
+          "s": 4.951344146728504,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 2,
+          "same_direction_driving": true,
+          "allowed": true
+        }
+      ],
+      "eligible_samples": true
+    },
+    {
+      "way": "1776",
+      "tags": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      },
+      "refs": [
+        [
+          "1782",
+          "right",
+          "road"
+        ]
+      ],
+      "samples": [
+        {
+          "lanelet": 1782,
+          "side": "right",
+          "road": 16,
+          "lane": 3,
+          "s": 1.0612147172540243,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 4,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 1782,
+          "side": "right",
+          "road": 16,
+          "lane": 3,
+          "s": 0.838086184263211,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 4,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 1782,
+          "side": "right",
+          "road": 16,
+          "lane": 3,
+          "s": 0.5591749811172302,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 4,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 1782,
+          "side": "right",
+          "road": 16,
+          "lane": 3,
+          "s": 0.28026350975034786,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 4,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 1782,
+          "side": "right",
+          "road": 16,
+          "lane": 3,
+          "s": 0.05713411808012081,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 4,
+          "same_direction_driving": true,
+          "allowed": true
+        }
+      ],
+      "eligible_samples": true
+    },
+    {
+      "way": "1784",
+      "tags": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      },
+      "refs": [
+        [
+          "1789",
+          "left",
+          "road"
+        ]
+      ],
+      "samples": [
+        {
+          "lanelet": 1789,
+          "side": "left",
+          "road": 16,
+          "lane": 4,
+          "s": 1.0639158861338909,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 1789,
+          "side": "left",
+          "road": 16,
+          "lane": 4,
+          "s": 0.8514770680665786,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 1789,
+          "side": "left",
+          "road": 16,
+          "lane": 4,
+          "s": 0.5859276318549926,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 1789,
+          "side": "left",
+          "road": 16,
+          "lane": 4,
+          "s": 0.3203777933120544,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 1789,
+          "side": "left",
+          "road": 16,
+          "lane": 4,
+          "s": 0.10793998479841305,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        }
+      ],
+      "eligible_samples": true
+    },
+    {
+      "way": "2524",
+      "tags": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      },
+      "refs": [
+        [
+          "2532",
+          "right",
+          "road"
+        ]
+      ],
+      "samples": [
+        {
+          "lanelet": 2532,
+          "side": "right",
+          "road": 34,
+          "lane": 3,
+          "s": 1.6797633433341779,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 4,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 2532,
+          "side": "right",
+          "road": 34,
+          "lane": 3,
+          "s": 1.138977494239787,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 4,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 2532,
+          "side": "right",
+          "road": 34,
+          "lane": 3,
+          "s": 0.4637111091613568,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 4,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 2532,
+          "side": "right",
+          "road": 1089,
+          "lane": 3,
+          "s": 33.604063171148276,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 4,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 2532,
+          "side": "right",
+          "road": 1089,
+          "lane": 3,
+          "s": 33.06467967033384,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 4,
+          "same_direction_driving": true,
+          "allowed": true
+        }
+      ],
+      "eligible_samples": true
+    },
+    {
+      "way": "2534",
+      "tags": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      },
+      "refs": [
+        [
+          "2541",
+          "left",
+          "road"
+        ]
+      ],
+      "samples": [
+        {
+          "lanelet": 2541,
+          "side": "left",
+          "road": 34,
+          "lane": 4,
+          "s": 1.3694818878173627,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 2541,
+          "side": "left",
+          "road": 34,
+          "lane": 4,
+          "s": 0.8121580743789472,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 2541,
+          "side": "left",
+          "road": 34,
+          "lane": 4,
+          "s": 0.11624249458310976,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 2541,
+          "side": "left",
+          "road": 1089,
+          "lane": 4,
+          "s": 33.21894489526746,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 2541,
+          "side": "left",
+          "road": 1089,
+          "lane": 4,
+          "s": 32.662965345382666,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        }
+      ],
+      "eligible_samples": true
+    },
+    {
+      "way": "2729",
+      "tags": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      },
+      "refs": [
+        [
+          "2735",
+          "right",
+          "road"
+        ]
+      ],
+      "samples": [
+        {
+          "lanelet": 2735,
+          "side": "right",
+          "road": 46,
+          "lane": 3,
+          "s": 3.24781493782995,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 4,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 2735,
+          "side": "right",
+          "road": 46,
+          "lane": 3,
+          "s": 2.565487399101236,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 4,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 2735,
+          "side": "right",
+          "road": 46,
+          "lane": 3,
+          "s": 1.7125791454314974,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 4,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 2735,
+          "side": "right",
+          "road": 46,
+          "lane": 3,
+          "s": 0.859670772552469,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 4,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 2735,
+          "side": "right",
+          "road": 46,
+          "lane": 3,
+          "s": 0.17734326362607744,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 4,
+          "same_direction_driving": true,
+          "allowed": true
+        }
+      ],
+      "eligible_samples": true
+    },
+    {
+      "way": "2737",
+      "tags": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      },
+      "refs": [
+        [
+          "2742",
+          "left",
+          "road"
+        ]
+      ],
+      "samples": [
+        {
+          "lanelet": 2742,
+          "side": "left",
+          "road": 46,
+          "lane": 4,
+          "s": 3.25035981774328,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 2742,
+          "side": "left",
+          "road": 46,
+          "lane": 4,
+          "s": 2.5780175471305635,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 2742,
+          "side": "left",
+          "road": 46,
+          "lane": 4,
+          "s": 1.737591161727884,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 2742,
+          "side": "left",
+          "road": 46,
+          "lane": 4,
+          "s": 0.8971630477905062,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 2742,
+          "side": "left",
+          "road": 46,
+          "lane": 4,
+          "s": 0.2248207473754671,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        }
+      ],
+      "eligible_samples": true
+    },
+    {
+      "way": "3037",
+      "tags": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      },
+      "refs": [
+        [
+          "3223",
+          "right",
+          "road"
+        ]
+      ],
+      "samples": [
+        {
+          "lanelet": 3223,
+          "side": "right",
+          "road": 65,
+          "lane": 2,
+          "s": 229.40526565551755,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 3223,
+          "side": "right",
+          "road": 65,
+          "lane": 2,
+          "s": 180.57707580566404,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 3223,
+          "side": "right",
+          "road": 65,
+          "lane": 2,
+          "s": 119.5413359069824,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 3223,
+          "side": "right",
+          "road": 65,
+          "lane": 2,
+          "s": 59.75576790809629,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 3223,
+          "side": "right",
+          "road": 65,
+          "lane": 2,
+          "s": 12.0025118255615,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        }
+      ],
+      "eligible_samples": true
+    },
+    {
+      "way": "3225",
+      "tags": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      },
+      "refs": [
+        [
+          "3410",
+          "left",
+          "road"
+        ]
+      ],
+      "samples": [
+        {
+          "lanelet": 3410,
+          "side": "left",
+          "road": 65,
+          "lane": 3,
+          "s": 229.12639793395994,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 2,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 3410,
+          "side": "left",
+          "road": 65,
+          "lane": 3,
+          "s": 179.18274291992185,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 2,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 3410,
+          "side": "left",
+          "road": 65,
+          "lane": 3,
+          "s": 116.92915334939954,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 2,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 3410,
+          "side": "left",
+          "road": 65,
+          "lane": 3,
+          "s": 58.808647778034185,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 2,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 3410,
+          "side": "left",
+          "road": 65,
+          "lane": 3,
+          "s": 12.197921600341774,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 2,
+          "same_direction_driving": true,
+          "allowed": true
+        }
+      ],
+      "eligible_samples": true
+    },
+    {
+      "way": "3411",
+      "tags": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      },
+      "refs": [
+        [
+          "3597",
+          "right",
+          "road"
+        ]
+      ],
+      "samples": [
+        {
+          "lanelet": 3597,
+          "side": "right",
+          "road": 65,
+          "lane": -1,
+          "s": 11.486485481262227,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -2,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 3597,
+          "side": "right",
+          "road": 65,
+          "lane": -1,
+          "s": 62.23138540983194,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -2,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 3597,
+          "side": "right",
+          "road": 65,
+          "lane": -1,
+          "s": 124.95381593704218,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -2,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 3597,
+          "side": "right",
+          "road": 65,
+          "lane": -1,
+          "s": 183.20038604736322,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -2,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 3597,
+          "side": "right",
+          "road": 65,
+          "lane": -1,
+          "s": 229.96300697326654,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -2,
+          "same_direction_driving": true,
+          "allowed": true
+        }
+      ],
+      "eligible_samples": true
+    },
+    {
+      "way": "3599",
+      "tags": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      },
+      "refs": [
+        [
+          "3784",
+          "left",
+          "road"
+        ]
+      ],
+      "samples": [
+        {
+          "lanelet": 3784,
+          "side": "left",
+          "road": 65,
+          "lane": -2,
+          "s": 11.20761775970461,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -1,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 3784,
+          "side": "left",
+          "road": 65,
+          "lane": -2,
+          "s": 63.46943044662469,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -1,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 3784,
+          "side": "left",
+          "road": 65,
+          "lane": -2,
+          "s": 127.6325893402099,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -1,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 3784,
+          "side": "left",
+          "road": 65,
+          "lane": -2,
+          "s": 184.48483276367182,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -1,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 3784,
+          "side": "left",
+          "road": 65,
+          "lane": -2,
+          "s": 230.24187278747553,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -1,
+          "same_direction_driving": true,
+          "allowed": true
+        }
+      ],
+      "eligible_samples": true
+    },
+    {
+      "way": "3813",
+      "tags": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      },
+      "refs": [
+        [
+          "4051",
+          "right",
+          "road"
+        ]
+      ],
+      "samples": [
+        {
+          "lanelet": 4051,
+          "side": "right",
+          "road": 67,
+          "lane": 2,
+          "s": 294.39723854064937,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 4051,
+          "side": "right",
+          "road": 67,
+          "lane": 2,
+          "s": 231.91823272705074,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 4051,
+          "side": "right",
+          "road": 67,
+          "lane": 2,
+          "s": 154.0442634105682,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 4051,
+          "side": "right",
+          "road": 67,
+          "lane": 2,
+          "s": 77.5122839055955,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 4051,
+          "side": "right",
+          "road": 67,
+          "lane": 2,
+          "s": 15.506630706787066,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        }
+      ],
+      "eligible_samples": true
+    },
+    {
+      "way": "4053",
+      "tags": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      },
+      "refs": [
+        [
+          "4290",
+          "left",
+          "road"
+        ]
+      ],
+      "samples": [
+        {
+          "lanelet": 4290,
+          "side": "left",
+          "road": 67,
+          "lane": 3,
+          "s": 294.12731628417964,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 2,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 4290,
+          "side": "left",
+          "road": 67,
+          "lane": 3,
+          "s": 230.5685928344726,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 2,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 4290,
+          "side": "left",
+          "road": 67,
+          "lane": 3,
+          "s": 152.05441265106197,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 2,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 4290,
+          "side": "left",
+          "road": 67,
+          "lane": 3,
+          "s": 77.54999999999995,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 2,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 4290,
+          "side": "left",
+          "road": 67,
+          "lane": 3,
+          "s": 15.696621704101519,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 2,
+          "same_direction_driving": true,
+          "allowed": true
+        }
+      ],
+      "eligible_samples": true
+    },
+    {
+      "way": "4291",
+      "tags": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      },
+      "refs": [
+        [
+          "4529",
+          "right",
+          "road"
+        ]
+      ],
+      "samples": [
+        {
+          "lanelet": 4529,
+          "side": "right",
+          "road": 67,
+          "lane": -1,
+          "s": 15.006662368774434,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -2,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 4529,
+          "side": "right",
+          "road": 67,
+          "lane": -1,
+          "s": 77.05167460441584,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -2,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 4529,
+          "side": "right",
+          "road": 67,
+          "lane": -1,
+          "s": 158.43438196182245,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -2,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 4529,
+          "side": "right",
+          "road": 67,
+          "lane": -1,
+          "s": 234.453872680664,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -2,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 4529,
+          "side": "right",
+          "road": 67,
+          "lane": -1,
+          "s": 294.9370861053466,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -2,
+          "same_direction_driving": true,
+          "allowed": true
+        }
+      ],
+      "eligible_samples": true
+    },
+    {
+      "way": "4531",
+      "tags": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      },
+      "refs": [
+        [
+          "4768",
+          "left",
+          "road"
+        ]
+      ],
+      "samples": [
+        {
+          "lanelet": 4768,
+          "side": "left",
+          "road": 67,
+          "lane": -2,
+          "s": 14.736723899841328,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -1,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 4768,
+          "side": "left",
+          "road": 67,
+          "lane": -2,
+          "s": 76.79641371965403,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -1,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 4768,
+          "side": "left",
+          "road": 67,
+          "lane": -2,
+          "s": 160.62854099273676,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -1,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 4768,
+          "side": "left",
+          "road": 67,
+          "lane": -2,
+          "s": 235.694839477539,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -1,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 4768,
+          "side": "left",
+          "road": 67,
+          "lane": -2,
+          "s": 295.207010269165,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -1,
+          "same_direction_driving": true,
+          "allowed": true
+        }
+      ],
+      "eligible_samples": true
+    },
+    {
+      "way": "4797",
+      "tags": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      },
+      "refs": [
+        [
+          "4883",
+          "right",
+          "road"
+        ]
+      ],
+      "samples": [
+        {
+          "lanelet": 4883,
+          "side": "right",
+          "road": 69,
+          "lane": 2,
+          "s": 47.638516731262236,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 4883,
+          "side": "right",
+          "road": 69,
+          "lane": 2,
+          "s": 37.33997756958011,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 4883,
+          "side": "right",
+          "road": 69,
+          "lane": 2,
+          "s": 24.956737793684063,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 4883,
+          "side": "right",
+          "road": 69,
+          "lane": 2,
+          "s": 12.481200582981202,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 4883,
+          "side": "right",
+          "road": 69,
+          "lane": 2,
+          "s": 2.523420162201039,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        }
+      ],
+      "eligible_samples": true
+    },
+    {
+      "way": "4885",
+      "tags": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      },
+      "refs": [
+        [
+          "4970",
+          "left",
+          "road"
+        ]
+      ],
+      "samples": [
+        {
+          "lanelet": 4970,
+          "side": "left",
+          "road": 69,
+          "lane": 3,
+          "s": 47.490822381973295,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 2,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 4970,
+          "side": "left",
+          "road": 69,
+          "lane": 3,
+          "s": 36.86720492661002,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 2,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 4970,
+          "side": "left",
+          "road": 69,
+          "lane": 3,
+          "s": 24.531391210556087,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 2,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 4970,
+          "side": "left",
+          "road": 69,
+          "lane": 3,
+          "s": 12.187255687713716,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 2,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 4970,
+          "side": "left",
+          "road": 69,
+          "lane": 3,
+          "s": 2.3982009959222,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 2,
+          "same_direction_driving": true,
+          "allowed": true
+        }
+      ],
+      "eligible_samples": true
+    },
+    {
+      "way": "4971",
+      "tags": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      },
+      "refs": [
+        [
+          "5055",
+          "right",
+          "road"
+        ]
+      ],
+      "samples": [
+        {
+          "lanelet": 5055,
+          "side": "right",
+          "road": 69,
+          "lane": -1,
+          "s": 2.634967148304001,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -2,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 5055,
+          "side": "right",
+          "road": 69,
+          "lane": -1,
+          "s": 12.955406129360197,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -2,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 5055,
+          "side": "right",
+          "road": 69,
+          "lane": -1,
+          "s": 25.693172335624656,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -2,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 5055,
+          "side": "right",
+          "road": 69,
+          "lane": -1,
+          "s": 38.64368742704385,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -2,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 5055,
+          "side": "right",
+          "road": 69,
+          "lane": -1,
+          "s": 47.93424510955804,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -2,
+          "same_direction_driving": true,
+          "allowed": true
+        }
+      ],
+      "eligible_samples": true
+    },
+    {
+      "way": "5057",
+      "tags": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      },
+      "refs": [
+        [
+          "5140",
+          "left",
+          "road"
+        ]
+      ],
+      "samples": [
+        {
+          "lanelet": 5140,
+          "side": "left",
+          "road": 69,
+          "lane": -2,
+          "s": 2.664942026138321,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -1,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 5140,
+          "side": "left",
+          "road": 69,
+          "lane": -2,
+          "s": 13.171663403511046,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -1,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 5140,
+          "side": "left",
+          "road": 69,
+          "lane": -2,
+          "s": 26.40849313139911,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -1,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 5140,
+          "side": "left",
+          "road": 69,
+          "lane": -2,
+          "s": 39.26770508289331,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -1,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 5140,
+          "side": "left",
+          "road": 69,
+          "lane": -2,
+          "s": 48.0819187164306,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -1,
+          "same_direction_driving": true,
+          "allowed": true
+        }
+      ],
+      "eligible_samples": true
+    },
+    {
+      "way": "5727",
+      "tags": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      },
+      "refs": [
+        [
+          "5733",
+          "right",
+          "road"
+        ],
+        [
+          "5740",
+          "left",
+          "road"
+        ]
+      ],
+      "samples": [
+        {
+          "lanelet": 5733,
+          "side": "right",
+          "road": 101,
+          "lane": 2,
+          "s": 35.58855820655831,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 5733,
+          "side": "right",
+          "road": 101,
+          "lane": 2,
+          "s": 27.984018096923915,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 5733,
+          "side": "right",
+          "road": 101,
+          "lane": 2,
+          "s": 18.478343734741298,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 5733,
+          "side": "right",
+          "road": 101,
+          "lane": 2,
+          "s": 8.972667465210046,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 5733,
+          "side": "right",
+          "road": 101,
+          "lane": 2,
+          "s": 1.3681314086914917,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 5740,
+          "side": "left",
+          "road": 101,
+          "lane": 3,
+          "s": 35.58856118679055,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 2,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 5740,
+          "side": "left",
+          "road": 101,
+          "lane": 3,
+          "s": 27.98402191162118,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 2,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 5740,
+          "side": "left",
+          "road": 101,
+          "lane": 3,
+          "s": 18.478347549438563,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 2,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 5740,
+          "side": "left",
+          "road": 101,
+          "lane": 3,
+          "s": 8.972673187255944,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 2,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 5740,
+          "side": "left",
+          "road": 101,
+          "lane": 3,
+          "s": 1.3681352233887574,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 2,
+          "same_direction_driving": true,
+          "allowed": true
+        }
+      ],
+      "eligible_samples": true
+    },
+    {
+      "way": "7196",
+      "tags": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      },
+      "refs": [
+        [
+          "7202",
+          "right",
+          "road"
+        ],
+        [
+          "7209",
+          "left",
+          "road"
+        ]
+      ],
+      "samples": [
+        {
+          "lanelet": 7202,
+          "side": "right",
+          "road": 483,
+          "lane": 4,
+          "s": 27.624185571670534,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 5,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 7202,
+          "side": "right",
+          "road": 483,
+          "lane": 4,
+          "s": 21.827869663238527,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 5,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 7202,
+          "side": "right",
+          "road": 483,
+          "lane": 4,
+          "s": 14.58246971130371,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 5,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 7202,
+          "side": "right",
+          "road": 483,
+          "lane": 4,
+          "s": 7.3370702362060545,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 5,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 7202,
+          "side": "right",
+          "road": 483,
+          "lane": 4,
+          "s": 1.5407559967041018,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 5,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 7209,
+          "side": "left",
+          "road": 483,
+          "lane": 5,
+          "s": 27.624183425903322,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 4,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 7209,
+          "side": "left",
+          "road": 483,
+          "lane": 5,
+          "s": 21.827867279052736,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 4,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 7209,
+          "side": "left",
+          "road": 483,
+          "lane": 5,
+          "s": 14.582467803955078,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 4,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 7209,
+          "side": "left",
+          "road": 483,
+          "lane": 5,
+          "s": 7.337068328857422,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 4,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 7209,
+          "side": "left",
+          "road": 483,
+          "lane": 5,
+          "s": 1.540754089355469,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 4,
+          "same_direction_driving": true,
+          "allowed": true
+        }
+      ],
+      "eligible_samples": true
+    },
+    {
+      "way": "9149",
+      "tags": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      },
+      "refs": [
+        [
+          "9155",
+          "right",
+          "road"
+        ],
+        [
+          "9162",
+          "left",
+          "road"
+        ]
+      ],
+      "samples": [
+        {
+          "lanelet": 9155,
+          "side": "right",
+          "road": 1030,
+          "lane": 4,
+          "s": 21.304957971572858,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 5,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 9155,
+          "side": "right",
+          "road": 1030,
+          "lane": 4,
+          "s": 16.787395820617657,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 5,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 9155,
+          "side": "right",
+          "road": 1030,
+          "lane": 4,
+          "s": 11.140431747436503,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 5,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 9155,
+          "side": "right",
+          "road": 1030,
+          "lane": 4,
+          "s": 5.493466720581035,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 5,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 9155,
+          "side": "right",
+          "road": 1030,
+          "lane": 4,
+          "s": 0.9759057617187303,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 5,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 9162,
+          "side": "left",
+          "road": 1030,
+          "lane": 5,
+          "s": 21.304966793060284,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 4,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 9162,
+          "side": "left",
+          "road": 1030,
+          "lane": 5,
+          "s": 16.7873896217346,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 4,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 9162,
+          "side": "left",
+          "road": 1030,
+          "lane": 5,
+          "s": 11.140441284179667,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 4,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 9162,
+          "side": "left",
+          "road": 1030,
+          "lane": 5,
+          "s": 5.493476257324199,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 4,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 9162,
+          "side": "left",
+          "road": 1030,
+          "lane": 5,
+          "s": 0.9759019470214647,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 4,
+          "same_direction_driving": true,
+          "allowed": true
+        }
+      ],
+      "eligible_samples": true
+    },
+    {
+      "way": "9163",
+      "tags": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      },
+      "refs": [
+        [
+          "9169",
+          "right",
+          "road"
+        ],
+        [
+          "9176",
+          "left",
+          "road"
+        ]
+      ],
+      "samples": [
+        {
+          "lanelet": 9169,
+          "side": "right",
+          "road": 1031,
+          "lane": -1,
+          "s": 0.9758761525154314,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -2,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 9169,
+          "side": "right",
+          "road": 1031,
+          "lane": -1,
+          "s": 5.493453025817891,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -2,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 9169,
+          "side": "right",
+          "road": 1031,
+          "lane": -1,
+          "s": 11.140417098999043,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -2,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 9169,
+          "side": "right",
+          "road": 1031,
+          "lane": -1,
+          "s": 16.787366867065447,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -2,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 9169,
+          "side": "right",
+          "road": 1031,
+          "lane": -1,
+          "s": 21.304943084716815,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -2,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 9176,
+          "side": "left",
+          "road": 1031,
+          "lane": -2,
+          "s": 0.9758826494217119,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -1,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 9176,
+          "side": "left",
+          "road": 1031,
+          "lane": -2,
+          "s": 5.493444442749043,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -1,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 9176,
+          "side": "left",
+          "road": 1031,
+          "lane": -2,
+          "s": 11.140407562255879,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -1,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 9176,
+          "side": "left",
+          "road": 1031,
+          "lane": -2,
+          "s": 16.787372589111346,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -1,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 9176,
+          "side": "left",
+          "road": 1031,
+          "lane": -2,
+          "s": 21.30493354797365,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -1,
+          "same_direction_driving": true,
+          "allowed": true
+        }
+      ],
+      "eligible_samples": true
+    },
+    {
+      "way": "10145",
+      "tags": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      },
+      "refs": [
+        [
+          "10151",
+          "right",
+          "road"
+        ],
+        [
+          "10158",
+          "left",
+          "road"
+        ]
+      ],
+      "samples": [
+        {
+          "lanelet": 10151,
+          "side": "right",
+          "road": 1156,
+          "lane": -1,
+          "s": 1.9451605081558427,
+          "matched": true,
+          "marking": "NONE",
+          "permission": "NONE",
+          "neighbor_lane": null,
+          "same_direction_driving": false,
+          "allowed": false
+        },
+        {
+          "lanelet": 10151,
+          "side": "right",
+          "road": 1156,
+          "lane": -1,
+          "s": 9.63762092590334,
+          "matched": true,
+          "marking": "NONE",
+          "permission": "NONE",
+          "neighbor_lane": null,
+          "same_direction_driving": false,
+          "allowed": false
+        },
+        {
+          "lanelet": 10151,
+          "side": "right",
+          "road": 1165,
+          "lane": -1,
+          "s": 19.253492355346697,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -2,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 10151,
+          "side": "right",
+          "road": 1146,
+          "lane": 1,
+          "s": 9.915021929262004,
+          "matched": true,
+          "marking": "NONE",
+          "permission": "NONE",
+          "neighbor_lane": null,
+          "same_direction_driving": false,
+          "allowed": false
+        },
+        {
+          "lanelet": 10151,
+          "side": "right",
+          "road": 1146,
+          "lane": 1,
+          "s": 1.975065271673524,
+          "matched": true,
+          "marking": "NONE",
+          "permission": "NONE",
+          "neighbor_lane": null,
+          "same_direction_driving": false,
+          "allowed": false
+        },
+        {
+          "lanelet": 10158,
+          "side": "left",
+          "road": 1158,
+          "lane": -1,
+          "s": 1.9459145069122514,
+          "matched": true,
+          "marking": "NONE",
+          "permission": "NONE",
+          "neighbor_lane": null,
+          "same_direction_driving": false,
+          "allowed": false
+        },
+        {
+          "lanelet": 10158,
+          "side": "left",
+          "road": 1158,
+          "lane": -1,
+          "s": 10.243757739663126,
+          "matched": true,
+          "marking": "NONE",
+          "permission": "NONE",
+          "neighbor_lane": null,
+          "same_direction_driving": false,
+          "allowed": false
+        },
+        {
+          "lanelet": 10158,
+          "side": "left",
+          "road": 1165,
+          "lane": -2,
+          "s": 19.25349426269533,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -1,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 10158,
+          "side": "left",
+          "road": 1165,
+          "lane": -2,
+          "s": 28.869079589843768,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -1,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 10158,
+          "side": "left",
+          "road": 1165,
+          "lane": -2,
+          "s": 36.561546325683615,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -1,
+          "same_direction_driving": true,
+          "allowed": true
+        }
+      ],
+      "eligible_samples": false
+    },
+    {
+      "way": "10159",
+      "tags": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      },
+      "refs": [
+        [
+          "10165",
+          "right",
+          "road"
+        ],
+        [
+          "10172",
+          "left",
+          "road"
+        ]
+      ],
+      "samples": [
+        {
+          "lanelet": 10165,
+          "side": "right",
+          "road": 1166,
+          "lane": 2,
+          "s": 36.561545491218546,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 10165,
+          "side": "right",
+          "road": 1166,
+          "lane": 2,
+          "s": 28.869076728820783,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 10165,
+          "side": "right",
+          "road": 1166,
+          "lane": 2,
+          "s": 19.253492355346662,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 10165,
+          "side": "right",
+          "road": 1166,
+          "lane": 2,
+          "s": 9.63790512084959,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 10165,
+          "side": "right",
+          "road": 1166,
+          "lane": 2,
+          "s": 1.945434570312481,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 10172,
+          "side": "left",
+          "road": 1166,
+          "lane": 3,
+          "s": 36.56154477596281,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 2,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 10172,
+          "side": "left",
+          "road": 1166,
+          "lane": 3,
+          "s": 28.869075775146467,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 2,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 10172,
+          "side": "left",
+          "road": 1166,
+          "lane": 3,
+          "s": 19.253488540649396,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 2,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 10172,
+          "side": "left",
+          "road": 1166,
+          "lane": 3,
+          "s": 9.637901306152324,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 2,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 10172,
+          "side": "left",
+          "road": 1166,
+          "lane": 3,
+          "s": 1.945434570312481,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 2,
+          "same_direction_driving": true,
+          "allowed": true
+        }
+      ],
+      "eligible_samples": true
+    },
+    {
+      "way": "10173",
+      "tags": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      },
+      "refs": [
+        [
+          "10179",
+          "right",
+          "road"
+        ],
+        [
+          "10186",
+          "left",
+          "road"
+        ]
+      ],
+      "samples": [
+        {
+          "lanelet": 10179,
+          "side": "right",
+          "road": 1173,
+          "lane": 4,
+          "s": 27.684086203575117,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 5,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 10179,
+          "side": "right",
+          "road": 1173,
+          "lane": 4,
+          "s": 21.889753818511945,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 5,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 10179,
+          "side": "right",
+          "road": 1173,
+          "lane": 4,
+          "s": 14.646849632263164,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 5,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 10179,
+          "side": "right",
+          "road": 1173,
+          "lane": 4,
+          "s": 7.403945922851543,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 5,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 10179,
+          "side": "right",
+          "road": 1173,
+          "lane": 4,
+          "s": 1.6096305847167778,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 5,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 10186,
+          "side": "left",
+          "road": 1173,
+          "lane": 5,
+          "s": 27.684076309204084,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 4,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 10186,
+          "side": "left",
+          "road": 1173,
+          "lane": 5,
+          "s": 21.889759540557844,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 4,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 10186,
+          "side": "left",
+          "road": 1173,
+          "lane": 5,
+          "s": 14.646855354309062,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 4,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 10186,
+          "side": "left",
+          "road": 1173,
+          "lane": 5,
+          "s": 7.403951644897441,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 4,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 10186,
+          "side": "left",
+          "road": 1173,
+          "lane": 5,
+          "s": 1.6096343994140434,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 4,
+          "same_direction_driving": true,
+          "allowed": true
+        }
+      ],
+      "eligible_samples": true
+    },
+    {
+      "way": "10293",
+      "tags": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      },
+      "refs": [
+        [
+          "10299",
+          "right",
+          "road"
+        ],
+        [
+          "10306",
+          "left",
+          "road"
+        ]
+      ],
+      "samples": [
+        {
+          "lanelet": 10299,
+          "side": "right",
+          "road": 1192,
+          "lane": 3,
+          "s": 1.9436375641029513,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 4,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 10299,
+          "side": "right",
+          "road": 1192,
+          "lane": 3,
+          "s": 1.5440262698333895,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 4,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 10299,
+          "side": "right",
+          "road": 1192,
+          "lane": 3,
+          "s": 1.0445159815948641,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 4,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 10299,
+          "side": "right",
+          "road": 1192,
+          "lane": 3,
+          "s": 0.5450059317749179,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 4,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 10299,
+          "side": "right",
+          "road": 1192,
+          "lane": 3,
+          "s": 0.14539827338868738,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 4,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 10306,
+          "side": "left",
+          "road": 1192,
+          "lane": 4,
+          "s": 1.9436352991264498,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 10306,
+          "side": "left",
+          "road": 1192,
+          "lane": 4,
+          "s": 1.5440279387634432,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 10306,
+          "side": "left",
+          "road": 1192,
+          "lane": 4,
+          "s": 1.0445177697342074,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 10306,
+          "side": "left",
+          "road": 1192,
+          "lane": 4,
+          "s": 0.5450073622863925,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 10306,
+          "side": "left",
+          "road": 1192,
+          "lane": 4,
+          "s": 0.1454001807373202,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        }
+      ],
+      "eligible_samples": true
+    },
+    {
+      "way": "10307",
+      "tags": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      },
+      "refs": [
+        [
+          "10329",
+          "right",
+          "road"
+        ]
+      ],
+      "samples": [
+        {
+          "lanelet": 10329,
+          "side": "right",
+          "road": 1192,
+          "lane": 3,
+          "s": 13.375537447850052,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 4,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 10329,
+          "side": "right",
+          "road": 1192,
+          "lane": 3,
+          "s": 10.983321123043838,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 4,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 10329,
+          "side": "right",
+          "road": 1192,
+          "lane": 3,
+          "s": 7.992980413357559,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 4,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 10329,
+          "side": "right",
+          "road": 1192,
+          "lane": 3,
+          "s": 5.002672605435196,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 4,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 10329,
+          "side": "right",
+          "road": 1192,
+          "lane": 3,
+          "s": 2.641607537190262,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 4,
+          "same_direction_driving": true,
+          "allowed": true
+        }
+      ],
+      "eligible_samples": true
+    },
+    {
+      "way": "10331",
+      "tags": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      },
+      "refs": [
+        [
+          "10352",
+          "left",
+          "road"
+        ]
+      ],
+      "samples": [
+        {
+          "lanelet": 10352,
+          "side": "left",
+          "road": 1192,
+          "lane": 4,
+          "s": 13.378703229348007,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 10352,
+          "side": "left",
+          "road": 1192,
+          "lane": 4,
+          "s": 10.999010734478775,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 10352,
+          "side": "left",
+          "road": 1192,
+          "lane": 4,
+          "s": 8.024321966091934,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 10352,
+          "side": "left",
+          "road": 1192,
+          "lane": 4,
+          "s": 5.04966586105043,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 10352,
+          "side": "left",
+          "road": 1192,
+          "lane": 4,
+          "s": 2.6384770118396914,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        }
+      ],
+      "eligible_samples": true
+    },
+    {
+      "way": "10353",
+      "tags": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      },
+      "refs": [
+        [
+          "10359",
+          "right",
+          "road"
+        ],
+        [
+          "10366",
+          "left",
+          "road"
+        ]
+      ],
+      "samples": [
+        {
+          "lanelet": 10359,
+          "side": "right",
+          "road": 1197,
+          "lane": -3,
+          "s": 0.14539775252344223,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -4,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 10359,
+          "side": "right",
+          "road": 1197,
+          "lane": -3,
+          "s": 0.5450051426887712,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -4,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 10359,
+          "side": "right",
+          "road": 1197,
+          "lane": -3,
+          "s": 1.0445153713226518,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -4,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 10359,
+          "side": "right",
+          "road": 1197,
+          "lane": -3,
+          "s": 1.5440257787704668,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -4,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 10359,
+          "side": "right",
+          "road": 1197,
+          "lane": -3,
+          "s": 1.9436330795288286,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -4,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 10366,
+          "side": "left",
+          "road": 1197,
+          "lane": -4,
+          "s": 0.14539995789529891,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 10366,
+          "side": "left",
+          "road": 1197,
+          "lane": -4,
+          "s": 0.5450073480606279,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 10366,
+          "side": "left",
+          "road": 1197,
+          "lane": -4,
+          "s": 1.0445175170898637,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 10366,
+          "side": "left",
+          "road": 1197,
+          "lane": -4,
+          "s": 1.5440278053283891,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 10366,
+          "side": "left",
+          "road": 1197,
+          "lane": -4,
+          "s": 1.9436352252960405,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -3,
+          "same_direction_driving": true,
+          "allowed": true
+        }
+      ],
+      "eligible_samples": true
+    },
+    {
+      "way": "10367",
+      "tags": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      },
+      "refs": [
+        [
+          "10391",
+          "right",
+          "road"
+        ]
+      ],
+      "samples": [
+        {
+          "lanelet": 10391,
+          "side": "right",
+          "road": 1197,
+          "lane": -3,
+          "s": 2.7094693183899126,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -4,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 10391,
+          "side": "right",
+          "road": 1197,
+          "lane": -3,
+          "s": 5.37307704917608,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -4,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 10391,
+          "side": "right",
+          "road": 1197,
+          "lane": -3,
+          "s": 8.702563180844171,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -4,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 10391,
+          "side": "right",
+          "road": 1197,
+          "lane": -3,
+          "s": 12.030074491421564,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -4,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 10391,
+          "side": "right",
+          "road": 1197,
+          "lane": -3,
+          "s": 14.688646688382013,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -4,
+          "same_direction_driving": true,
+          "allowed": true
+        }
+      ],
+      "eligible_samples": true
+    },
+    {
+      "way": "10393",
+      "tags": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      },
+      "refs": [
+        [
+          "10416",
+          "left",
+          "road"
+        ]
+      ],
+      "samples": [
+        {
+          "lanelet": 10416,
+          "side": "left",
+          "road": 1197,
+          "lane": -4,
+          "s": 2.722618341445943,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 10416,
+          "side": "left",
+          "road": 1197,
+          "lane": -4,
+          "s": 5.438813819805963,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 10416,
+          "side": "left",
+          "road": 1197,
+          "lane": -4,
+          "s": 8.834032907406671,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 10416,
+          "side": "left",
+          "road": 1197,
+          "lane": -4,
+          "s": 12.227193250576837,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 10416,
+          "side": "left",
+          "road": 34,
+          "lane": 4,
+          "s": 2.1855385118722714,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        }
+      ],
+      "eligible_samples": true
+    },
+    {
+      "way": "12065",
+      "tags": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      },
+      "refs": [
+        [
+          "12071",
+          "right",
+          "road"
+        ],
+        [
+          "12078",
+          "left",
+          "road"
+        ]
+      ],
+      "samples": [
+        {
+          "lanelet": 12071,
+          "side": "right",
+          "road": 1684,
+          "lane": 1,
+          "s": 0.9931788444518843,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 2,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 12071,
+          "side": "right",
+          "road": 1684,
+          "lane": 1,
+          "s": 0.7933768033981123,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 2,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 12071,
+          "side": "right",
+          "road": 1684,
+          "lane": 1,
+          "s": 0.5436211824416914,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 2,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 12071,
+          "side": "right",
+          "road": 1684,
+          "lane": 1,
+          "s": 0.2938656806945601,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 2,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 12071,
+          "side": "right",
+          "road": 1684,
+          "lane": 1,
+          "s": 0.09406340122220902,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 2,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 12078,
+          "side": "left",
+          "road": 1684,
+          "lane": 2,
+          "s": 0.9931795597076216,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 1,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 12078,
+          "side": "left",
+          "road": 1684,
+          "lane": 2,
+          "s": 0.7933773994445601,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 1,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 12078,
+          "side": "left",
+          "road": 1684,
+          "lane": 2,
+          "s": 0.5436218976974287,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 1,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 12078,
+          "side": "left",
+          "road": 1684,
+          "lane": 2,
+          "s": 0.29386627674100785,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 1,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 12078,
+          "side": "left",
+          "road": 1684,
+          "lane": 2,
+          "s": 0.09406018257139115,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 1,
+          "same_direction_driving": true,
+          "allowed": true
+        }
+      ],
+      "eligible_samples": true
+    },
+    {
+      "way": "12381",
+      "tags": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      },
+      "refs": [
+        [
+          "12387",
+          "right",
+          "road"
+        ],
+        [
+          "12394",
+          "left",
+          "road"
+        ]
+      ],
+      "samples": [
+        {
+          "lanelet": 12387,
+          "side": "right",
+          "road": 1737,
+          "lane": 3,
+          "s": 0.9917663335799971,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 4,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 12387,
+          "side": "right",
+          "road": 1737,
+          "lane": 3,
+          "s": 0.7919636964797774,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 4,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 12387,
+          "side": "right",
+          "road": 1737,
+          "lane": 3,
+          "s": 0.5422066450118819,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 4,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 12387,
+          "side": "right",
+          "road": 1737,
+          "lane": 3,
+          "s": 0.292453408241252,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 4,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 12387,
+          "side": "right",
+          "road": 1737,
+          "lane": 3,
+          "s": 0.09264719486234574,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 4,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 12394,
+          "side": "left",
+          "road": 1737,
+          "lane": 4,
+          "s": 0.9917713403701582,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 12394,
+          "side": "left",
+          "road": 1737,
+          "lane": 4,
+          "s": 0.7919648885726729,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 12394,
+          "side": "left",
+          "road": 1737,
+          "lane": 4,
+          "s": 0.542211651802043,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 12394,
+          "side": "left",
+          "road": 1737,
+          "lane": 4,
+          "s": 0.2924546003341475,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 12394,
+          "side": "left",
+          "road": 1737,
+          "lane": 4,
+          "s": 0.09265220165250687,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        }
+      ],
+      "eligible_samples": true
+    },
+    {
+      "way": "12395",
+      "tags": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      },
+      "refs": [
+        [
+          "12421",
+          "right",
+          "road"
+        ]
+      ],
+      "samples": [
+        {
+          "lanelet": 12421,
+          "side": "right",
+          "road": 1737,
+          "lane": 3,
+          "s": 12.444074659347512,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 4,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 12421,
+          "side": "right",
+          "road": 1737,
+          "lane": 3,
+          "s": 10.029999999999982,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 4,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 12421,
+          "side": "right",
+          "road": 1737,
+          "lane": 3,
+          "s": 7.029999999999987,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 4,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 12421,
+          "side": "right",
+          "road": 1737,
+          "lane": 3,
+          "s": 4.029999999999992,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 4,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 12421,
+          "side": "right",
+          "road": 1737,
+          "lane": 3,
+          "s": 1.6561114490031996,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 4,
+          "same_direction_driving": true,
+          "allowed": true
+        }
+      ],
+      "eligible_samples": true
+    },
+    {
+      "way": "12423",
+      "tags": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      },
+      "refs": [
+        [
+          "12448",
+          "left",
+          "road"
+        ]
+      ],
+      "samples": [
+        {
+          "lanelet": 12448,
+          "side": "left",
+          "road": 1737,
+          "lane": 4,
+          "s": 12.471189289092996,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 12448,
+          "side": "left",
+          "road": 1737,
+          "lane": 4,
+          "s": 10.12181475639341,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 12448,
+          "side": "left",
+          "road": 1737,
+          "lane": 4,
+          "s": 7.111873416900618,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 12448,
+          "side": "left",
+          "road": 1737,
+          "lane": 4,
+          "s": 4.028414239264087,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 12448,
+          "side": "left",
+          "road": 1737,
+          "lane": 4,
+          "s": 1.6290751099586287,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        }
+      ],
+      "eligible_samples": true
+    },
+    {
+      "way": "12569",
+      "tags": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      },
+      "refs": [
+        [
+          "12575",
+          "right",
+          "road"
+        ]
+      ],
+      "samples": [
+        {
+          "lanelet": 12575,
+          "side": "right",
+          "road": 1772,
+          "lane": 3,
+          "s": 30.57058410515881,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 4,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 12575,
+          "side": "right",
+          "road": 1772,
+          "lane": 3,
+          "s": 30.018285529519087,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 4,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 12575,
+          "side": "right",
+          "road": 1772,
+          "lane": 3,
+          "s": 29.327917115593916,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 4,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 12575,
+          "side": "right",
+          "road": 1772,
+          "lane": 3,
+          "s": 28.637474665249353,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 4,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 12575,
+          "side": "right",
+          "road": 1772,
+          "lane": 3,
+          "s": 28.08531965484715,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 4,
+          "same_direction_driving": true,
+          "allowed": true
+        }
+      ],
+      "eligible_samples": true
+    },
+    {
+      "way": "12577",
+      "tags": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      },
+      "refs": [
+        [
+          "12582",
+          "left",
+          "road"
+        ]
+      ],
+      "samples": [
+        {
+          "lanelet": 12582,
+          "side": "left",
+          "road": 1772,
+          "lane": 4,
+          "s": 30.573869587684637,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 12582,
+          "side": "left",
+          "road": 1772,
+          "lane": 4,
+          "s": 30.03471203317738,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 12582,
+          "side": "left",
+          "road": 1772,
+          "lane": 4,
+          "s": 29.360765354538923,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 12582,
+          "side": "left",
+          "road": 1772,
+          "lane": 4,
+          "s": 28.68683596869803,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 12582,
+          "side": "left",
+          "road": 1772,
+          "lane": 4,
+          "s": 28.14781703224278,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        }
+      ],
+      "eligible_samples": true
+    },
+    {
+      "way": "13078",
+      "tags": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      },
+      "refs": [
+        [
+          "13144",
+          "right",
+          "road"
+        ]
+      ],
+      "samples": [
+        {
+          "lanelet": 13144,
+          "side": "right",
+          "road": 1959,
+          "lane": -1,
+          "s": 1.6300188302993974,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -2,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 13144,
+          "side": "right",
+          "road": 1959,
+          "lane": -1,
+          "s": 8.27962589263918,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -2,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 13144,
+          "side": "right",
+          "road": 1959,
+          "lane": -1,
+          "s": 17.625258445739735,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -2,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 13144,
+          "side": "right",
+          "road": 1959,
+          "lane": -1,
+          "s": 27.322076559066726,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -2,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 13144,
+          "side": "right",
+          "road": 1959,
+          "lane": -1,
+          "s": 35.07802248001092,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -2,
+          "same_direction_driving": true,
+          "allowed": true
+        }
+      ],
+      "eligible_samples": true
+    },
+    {
+      "way": "13146",
+      "tags": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      },
+      "refs": [
+        [
+          "13211",
+          "left",
+          "road"
+        ]
+      ],
+      "samples": [
+        {
+          "lanelet": 13211,
+          "side": "left",
+          "road": 1959,
+          "lane": -2,
+          "s": 1.5032371282577714,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -1,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 13211,
+          "side": "left",
+          "road": 1959,
+          "lane": -2,
+          "s": 7.645931720733662,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -1,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 13211,
+          "side": "left",
+          "road": 1959,
+          "lane": -2,
+          "s": 17.018521547317494,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -1,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 13211,
+          "side": "left",
+          "road": 1959,
+          "lane": -2,
+          "s": 26.97036457061763,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -1,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 13211,
+          "side": "left",
+          "road": 1959,
+          "lane": -2,
+          "s": 34.930324316024716,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -1,
+          "same_direction_driving": true,
+          "allowed": true
+        }
+      ],
+      "eligible_samples": true
+    },
+    {
+      "way": "13212",
+      "tags": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      },
+      "refs": [
+        [
+          "13276",
+          "right",
+          "road"
+        ]
+      ],
+      "samples": [
+        {
+          "lanelet": 13276,
+          "side": "right",
+          "road": 1960,
+          "lane": 2,
+          "s": 35.24173568932017,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 13276,
+          "side": "right",
+          "road": 1960,
+          "lane": 2,
+          "s": 27.894093029179196,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 13276,
+          "side": "right",
+          "road": 1960,
+          "lane": 2,
+          "s": 18.707454793133394,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 13276,
+          "side": "right",
+          "road": 1960,
+          "lane": 2,
+          "s": 9.44235574451891,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 13276,
+          "side": "right",
+          "road": 1960,
+          "lane": 2,
+          "s": 1.8599837943693776,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 3,
+          "same_direction_driving": true,
+          "allowed": true
+        }
+      ],
+      "eligible_samples": true
+    },
+    {
+      "way": "13278",
+      "tags": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      },
+      "refs": [
+        [
+          "13341",
+          "left",
+          "road"
+        ]
+      ],
+      "samples": [
+        {
+          "lanelet": 13341,
+          "side": "left",
+          "road": 1960,
+          "lane": 3,
+          "s": 35.11493407932719,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 2,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 13341,
+          "side": "left",
+          "road": 1960,
+          "lane": 3,
+          "s": 27.9713121577879,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 2,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 13341,
+          "side": "left",
+          "road": 1960,
+          "lane": 3,
+          "s": 19.039663780458824,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 2,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 13341,
+          "side": "left",
+          "road": 1960,
+          "lane": 3,
+          "s": 9.851871006168995,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 2,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 13341,
+          "side": "left",
+          "road": 1960,
+          "lane": 3,
+          "s": 1.9404123946806568,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": 2,
+          "same_direction_driving": true,
+          "allowed": true
+        }
+      ],
+      "eligible_samples": true
+    },
+    {
+      "way": "930000003",
+      "tags": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      },
+      "refs": [
+        [
+          "930000002",
+          "left",
+          "road"
+        ]
+      ],
+      "samples": [
+        {
+          "lanelet": 930000002,
+          "side": "left",
+          "road": 2,
+          "lane": -2,
+          "s": 1.8318488597870073,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -1,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 930000002,
+          "side": "left",
+          "road": 2,
+          "lane": -2,
+          "s": 9.224589347839375,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -1,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 930000002,
+          "side": "left",
+          "road": 2,
+          "lane": -2,
+          "s": 18.465513229370135,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -1,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 930000002,
+          "side": "left",
+          "road": 2,
+          "lane": -2,
+          "s": 27.706438064575213,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -1,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 930000002,
+          "side": "left",
+          "road": 2,
+          "lane": -2,
+          "s": 35.09917449951174,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -1,
+          "same_direction_driving": true,
+          "allowed": true
+        }
+      ],
+      "eligible_samples": true
+    },
+    {
+      "way": "930000007",
+      "tags": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      },
+      "refs": [
+        [
+          "930000006",
+          "left",
+          "road"
+        ]
+      ],
+      "samples": [
+        {
+          "lanelet": 930000006,
+          "side": "left",
+          "road": 2,
+          "lane": -2,
+          "s": 103.26961135864252,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -1,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 930000006,
+          "side": "left",
+          "road": 2,
+          "lane": -2,
+          "s": 103.55219316482538,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -1,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 930000006,
+          "side": "left",
+          "road": 2,
+          "lane": -2,
+          "s": 103.90543150901789,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -1,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 930000006,
+          "side": "left",
+          "road": 2,
+          "lane": -2,
+          "s": 104.25865554809565,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -1,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 930000006,
+          "side": "left",
+          "road": 743,
+          "lane": -2,
+          "s": 0.07627269625665756,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -1,
+          "same_direction_driving": true,
+          "allowed": true
+        }
+      ],
+      "eligible_samples": true
+    },
+    {
+      "way": "930000011",
+      "tags": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      },
+      "refs": [
+        [
+          "930000009",
+          "right",
+          "road"
+        ]
+      ],
+      "samples": [
+        {
+          "lanelet": 930000009,
+          "side": "right",
+          "road": 2,
+          "lane": -1,
+          "s": 1.8318142890930376,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -2,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 930000009,
+          "side": "right",
+          "road": 2,
+          "lane": -1,
+          "s": 9.224555015563984,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -2,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 930000009,
+          "side": "right",
+          "road": 2,
+          "lane": -1,
+          "s": 18.46548271179201,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -2,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 930000009,
+          "side": "right",
+          "road": 2,
+          "lane": -1,
+          "s": 27.706407546997088,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -2,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 930000009,
+          "side": "right",
+          "road": 2,
+          "lane": -1,
+          "s": 35.099143981933615,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -2,
+          "same_direction_driving": true,
+          "allowed": true
+        }
+      ],
+      "eligible_samples": true
+    },
+    {
+      "way": "930000015",
+      "tags": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      },
+      "refs": [
+        [
+          "930000013",
+          "right",
+          "road"
+        ]
+      ],
+      "samples": [
+        {
+          "lanelet": 930000013,
+          "side": "right",
+          "road": 2,
+          "lane": -1,
+          "s": 103.24646568298334,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -2,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 930000013,
+          "side": "right",
+          "road": 2,
+          "lane": -1,
+          "s": 103.52745938301081,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -2,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 930000013,
+          "side": "right",
+          "road": 2,
+          "lane": -1,
+          "s": 103.87869811058039,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -2,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 930000013,
+          "side": "right",
+          "road": 2,
+          "lane": -1,
+          "s": 104.22993707656855,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -2,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 930000013,
+          "side": "right",
+          "road": 743,
+          "lane": -1,
+          "s": 0.07661788165571304,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -2,
+          "same_direction_driving": true,
+          "allowed": true
+        }
+      ],
+      "eligible_samples": true
+    },
+    {
+      "way": "940000002",
+      "tags": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      },
+      "refs": [
+        [
+          "940000003",
+          "right",
+          "road"
+        ]
+      ],
+      "samples": [
+        {
+          "lanelet": 940000003,
+          "side": "right",
+          "road": 11,
+          "lane": -4,
+          "s": 0.007906655780991034,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -5,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 940000003,
+          "side": "right",
+          "road": 11,
+          "lane": -4,
+          "s": 0.03775817900898071,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -5,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 940000003,
+          "side": "right",
+          "road": 11,
+          "lane": -4,
+          "s": 0.07507259398700805,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -5,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 940000003,
+          "side": "right",
+          "road": 11,
+          "lane": -4,
+          "s": 0.1123870015144548,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -5,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 940000003,
+          "side": "right",
+          "road": 11,
+          "lane": -4,
+          "s": 0.142238512635251,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -5,
+          "same_direction_driving": true,
+          "allowed": true
+        }
+      ],
+      "eligible_samples": true
+    },
+    {
+      "way": "940000005",
+      "tags": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      },
+      "refs": [
+        [
+          "940000004",
+          "left",
+          "road"
+        ]
+      ],
+      "samples": [
+        {
+          "lanelet": 940000004,
+          "side": "left",
+          "road": 11,
+          "lane": -5,
+          "s": 0.009281209670027213,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -4,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 940000004,
+          "side": "left",
+          "road": 11,
+          "lane": -5,
+          "s": 0.04457392916085334,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -4,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 940000004,
+          "side": "left",
+          "road": 11,
+          "lane": -5,
+          "s": 0.08868980407716842,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -4,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 940000004,
+          "side": "left",
+          "road": 11,
+          "lane": -5,
+          "s": 0.132805660367032,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -4,
+          "same_direction_driving": true,
+          "allowed": true
+        },
+        {
+          "lanelet": 940000004,
+          "side": "left",
+          "road": 11,
+          "lane": -5,
+          "s": 0.16281301531520379,
+          "matched": true,
+          "marking": "Broken",
+          "permission": "Both",
+          "neighbor_lane": -4,
+          "same_direction_driving": true,
+          "allowed": true
+        }
+      ],
+      "eligible_samples": true
+    }
+  ]
+}

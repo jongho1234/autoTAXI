@@ -1,0 +1,26 @@
+# Town01 lightweight-LiDAR rule detector override.
+#
+# At 22.39 m, the CARLA 64-channel/300k point LiDAR produced 1-5 raw
+# pedestrian returns per scan (median 3; empty-scene ROI 0). The upstream
+# threshold of 10 therefore cannot form a cluster before the vehicle is too
+# close. Only the evidence-backed minimum point count is changed here.
+/**:
+  ros__parameters:
+    tolerance_m: 0.7
+    voxel_leaf_size_m: 0.3
+    min_points_per_voxel: 1
+    min_points_per_cluster: 3
+    max_voxels_per_cluster: 800
+    large_cluster_voxel_count_threshold: 65
+    large_cluster_max_points_per_voxel: 10
+    use_height: false
+    input_frame: "base_link"
+
+    max_x: 200.0
+    min_x: -200.0
+    max_y: 200.0
+    min_y: -200.0
+    max_z: 4.0
+    min_z: -10.0
+    negative: false
+    processing_time_threshold_sec: 0.01

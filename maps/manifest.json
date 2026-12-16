@@ -1,0 +1,122 @@
+{
+  "map_version": "Town03 corrected_v4 runtime + base maps and legacy corrected_v2",
+  "corrected_v2_sha256": "deb678435d74ba6a83031f9ee9833ed45499ee7186a25505fb83a5a7b734c4dd",
+  "source_repository": "https://bitbucket.org/carla-simulator/autoware-contents.git",
+  "source_revision": "062f94b5322e679ee0430e2daa6995dca9f7f0ea",
+  "files": [
+    {
+      "path": "config/maps/town03_map_projector_info.yaml",
+      "bytes": 22,
+      "sha256": "a6fb6af33e164e61a075f9a79eeffa5eca3ead4435dc3de49e811525175b8307",
+      "role": "reference/signal map"
+    },
+    {
+      "path": "config/maps/town03_parking_lanes.json",
+      "bytes": 1347190,
+      "sha256": "540afe3f92d7480f7e259de9297aedd902273352a5181c43a8309c15d292f5cf",
+      "role": "reference/signal map"
+    },
+    {
+      "path": "maps/Town01_signal_draft/lanelet2_map.manifest.json",
+      "bytes": 652,
+      "sha256": "1f7f4cdc3e8855beeae542cefa136307379d61b2866233206ac46797b53ef67e",
+      "role": "reference/signal map"
+    },
+    {
+      "path": "maps/Town01_signal_draft/lanelet2_map.osm",
+      "bytes": 474449,
+      "sha256": "ea699f54bd07c95a6d34bd4f73db1237b9383322761b1047223828d6740d36ee",
+      "role": "reference/signal map"
+    },
+    {
+      "path": "maps/Town01_signal_representatives/adapter-369.manifest.json",
+      "bytes": 394,
+      "sha256": "b776674634725f889e98519dc662b3baed861fb265bd29cbc90ab7781dd8ae04",
+      "role": "reference/signal map"
+    },
+    {
+      "path": "maps/Town01_signal_representatives/adapter-370.manifest.json",
+      "bytes": 364,
+      "sha256": "7de94c62ec3aa5f9f5cf4bb30492fc436ea9b5359593fa045e0b027a4912e3b5",
+      "role": "reference/signal map"
+    },
+    {
+      "path": "maps/Town01_signal_representatives/lanelet2_map.osm",
+      "bytes": 477401,
+      "sha256": "25e78fc51334fb9380affe4b351e6848706dc815bde84a7071bbdf5b31afa35e",
+      "role": "reference/signal map"
+    },
+    {
+      "path": "maps/Town01_signal_representatives/manifest-370.json",
+      "bytes": 651,
+      "sha256": "72fc1f6aa681258120893ee5b603c03e800fd5b946ab8e3d29ee358317950251",
+      "role": "reference/signal map"
+    },
+    {
+      "path": "maps/Town01_signal_representatives/manifest.json",
+      "bytes": 1106,
+      "sha256": "2eab5bee15d340e8a448c83262183347da86b4177d423d8c2ca137d469fb57cb",
+      "role": "reference/signal map"
+    },
+    {
+      "path": "maps/Town03/lanelet2_map.osm",
+      "bytes": 2486924,
+      "sha256": "4e992d9b23915aa30fbbebe9f3f43e76646b6e3449a855d61e4b421946555221",
+      "role": "runtime base assets restored to AUTOWARE_MAP_ROOT/Town03"
+    },
+    {
+      "path": "maps/Town03/map_projector_info.yaml",
+      "bytes": 22,
+      "sha256": "a6fb6af33e164e61a075f9a79eeffa5eca3ead4435dc3de49e811525175b8307",
+      "role": "runtime base assets restored to AUTOWARE_MAP_ROOT/Town03"
+    },
+    {
+      "path": "maps/Town03/pointcloud_map.pcd",
+      "bytes": 257316815,
+      "sha256": "82d8bd1658582e6df76931e3d66325944b208a48608dc876aa1485dd44d5b1ea",
+      "role": "runtime base assets restored to AUTOWARE_MAP_ROOT/Town03"
+    },
+    {
+      "path": "maps/Town03_signal_ground_truth/lanelet2_map.manifest.json",
+      "bytes": 6290,
+      "sha256": "d59b8d647255dc7874d6414276422169d760c04398e1439bf64d99634fd0d034",
+      "role": "reference/signal map"
+    },
+    {
+      "path": "maps/Town03_signal_ground_truth/lanelet2_map.osm",
+      "bytes": 2548238,
+      "sha256": "bb3b8830d5def969b8fd108894b439833bb62b775be485584a6f70d9e85d1f9c",
+      "role": "reference/signal map"
+    },
+    {
+      "path": "maps/Town03_corrected_v2/lanelet2_map.osm",
+      "bytes": 5518508,
+      "sha256": "deb678435d74ba6a83031f9ee9833ed45499ee7186a25505fb83a5a7b734c4dd",
+      "role": "audited corrected_v2 selected at startup"
+    },
+    {
+      "path": "maps/Town03_corrected_v4/source/lanelet2_map.osm",
+      "bytes": 5528588,
+      "sha256": "ccddb416058845e1019549eeda3ceb8d673c1bdc7ca894ce1c38ec3124fffa4a",
+      "role": "audited V4 generator input"
+    },
+    {
+      "path": "maps/Town03_corrected_v4/lanelet2_map.osm",
+      "bytes": 5567354,
+      "sha256": "60523ebfc16aecb446d63fd89e1a5807ef8e238f1b3fca2cc33b0660a97e9a38",
+      "role": "exact known-working V4 runtime reference"
+    },
+    {
+      "path": "data/pull_over/updated_shoulder_segment_coverage.csv",
+      "bytes": 19903,
+      "sha256": "83ce5478ea107300eac6c84f20d3cca05c4bb14623de97fa1f4cab52e46160e6",
+      "role": "existing selector input"
+    },
+    {
+      "path": "data/pull_over/updated_shoulder_lanelet_coverage.csv",
+      "bytes": 407598,
+      "sha256": "2c79dd219e7702a609f6e58f628abff81623c8736b414ff663807af7a5934cdf",
+      "role": "existing optional coverage input"
+    }
+  ]
+}

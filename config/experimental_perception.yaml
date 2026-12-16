@@ -1,0 +1,73 @@
+# EXPERIMENTAL BASELINE only. These values are starting points for student work.
+pedestrian:
+  input_topic: /perception/object_recognition/detection/clustering/objects
+  output_topic: /experimental/perception/pedestrian/objects
+  marker_topic: /experimental/perception/pedestrian/markers
+  ego_pose_topic: /localization/kinematic_state
+  min_height_m: 1.0
+  max_height_m: 2.3
+  min_width_m: 0.15
+  max_width_m: 1.2
+  min_length_m: 0.15
+  max_length_m: 1.2
+  min_existence_probability: 0.0
+  marker_lifetime_sec: 0.5
+  log_file: /interactive_logs/experimental-perception/pedestrian.jsonl
+
+pedestrian_test_spawn:
+  # A placed person blocking the stopped Ego disappears after this long (0 = never).
+  clear_after_ego_stop_s: 5.0
+  clear_ahead_distance_m: 15.0
+  clear_lateral_distance_m: 3.0
+  ego_speed_limit_mps: 0.1
+  max_walk_speed_mps: 2.5
+  max_walk_distance_m: 8.0
+  max_spawn_lane_distance_m: 2.0
+  max_spawn_adjustment_m: 0.35
+  ahead_distance_candidates_m: [8.0, 12.0, 16.0, 20.0]
+  lane_edge_clearance_m: 0.8
+
+vehicle_test_spawn:
+  ego_speed_limit_mps: 0.1
+  max_vehicle_speed_mps: 8.0
+  max_spawn_lane_distance_m: 1.5
+  min_ego_distance_m: 5.0
+  max_vehicles: 10
+  traffic_manager_port: 8000
+  leading_distance_m: 3.0
+  blueprint: vehicle.tesla.model3
+
+camera_objects:
+  input_topic: /sensing/camera/CAM_FRONT/image_raw
+  result_topic: /experimental/perception/camera/detections
+  debug_image_topic: /experimental/perception/camera/debug_image
+  model_path: /interactive_logs/experimental-perception/models/yolov5s.onnx
+  # Optional 3-class Roboflow YOLOv5s model. Empty until held-out test confirms usefulness.
+  signal_model_path: ""
+  signal_confidence_threshold: 0.35
+  confidence_threshold: 0.30
+  nms_threshold: 0.60
+  max_processing_fps: 5.0
+  opencv_threads: 2
+  log_file: /interactive_logs/experimental-perception/camera-objects.jsonl
+
+traffic_light:
+  input_topic: /sensing/camera/CAM_FRONT/image_raw
+  result_topic: /experimental/perception/traffic_light/result
+  debug_image_topic: /experimental/perception/traffic_light/debug_image
+  # Fractions of image width/height: ignore much of the sky and road.
+  roi: [0.20, 0.0, 0.75, 0.52]
+  require_model_traffic_light: true
+  min_model_light_area_px: 3
+  max_model_light_area_fraction: 0.8
+  red_hsv_ranges:
+    - [[0, 90, 70], [12, 255, 255]]
+    - [[168, 90, 70], [180, 255, 255]]
+  yellow_hsv_ranges:
+    - [[15, 80, 90], [40, 255, 255]]
+  green_hsv_ranges:
+    - [[40, 70, 50], [95, 255, 255]]
+  min_contour_area_px: 12
+  max_contour_area_fraction: 0.015
+  min_circularity: 0.35
+  log_file: /interactive_logs/experimental-perception/traffic-light.jsonl

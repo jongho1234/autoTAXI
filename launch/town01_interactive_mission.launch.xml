@@ -1,0 +1,65 @@
+<?xml version="1.0"?>
+<launch>
+  <!-- Interactive mode deliberately keeps the CARLA bridge outside this launch.
+       The wrapper owns the single bridge/tick-owner lifecycle. -->
+  <arg name="map_path" default="/home/aw/autoware_map/Town01"/>
+  <arg name="rviz_config" default="$(find-pkg-share autoware_launch)/rviz/autoware.rviz"/>
+  <arg name="enable_route_lane_change_left" default="false"/>
+  <arg name="enable_route_lane_change_right" default="false"/>
+  <!-- Preserve the verified clustering path by default. A future LiDAR DNN
+       session may opt into CenterPoint only after its pinned model is installed. -->
+  <arg name="lidar_detection_model_type" default="clustering">
+    <choice value="clustering"/>
+    <choice value="centerpoint"/>
+  </arg>
+  <arg name="lidar_detection_model_name" default=""/>
+  <arg name="data_path" default="$(env HOME)/autoware_data/ml_models"/>
+
+  <let name="lidar_detection_model" value="$(eval &quot;'$(var lidar_detection_model_type)/$(var lidar_detection_model_name)' if '$(var lidar_detection_model_name)' else '$(var lidar_detection_model_type)'&quot;)"/>
+  <let name="use_semantic_segmentation_ptv3" value="false"/>
+  <let name="use_irregular_object_detector" value="false"/>
+  <let name="use_traffic_light_recognition" value="false"/>
+  <let name="launch_static_obstacle_avoidance" value="true"/>
+  <let name="launch_avoidance_by_lane_change_module" value="false"/>
+  <let name="launch_lane_change_right_module" value="$(var enable_route_lane_change_right)"/>
+  <let name="launch_lane_change_left_module" value="$(var enable_route_lane_change_left)"/>
+  <!-- Rain pull-over uses Autoware's Side Shift module to enter a nearby
+       road_shoulder; CARLA control/teleport is never used. -->
+  <let name="launch_side_shift_module" value="true"/>
+  <let name="launch_bidirectional_traffic_module" value="false"/>
+  <!-- Yield to circulating traffic at maps that describe a roundabout. -->
+  <let name="launch_roundabout_module" value="true"/>
+
+  <arg name="simulator_launch" default="$(find-pkg-share autoware_launch)/launch/e2e_simulator.launch.xml"/>
+  <arg name="ground_truth_rear_axle_offset" default=""/>
+  <executable cmd="python3 /project/scripts/run/carla_ground_truth_localization.py $(var ground_truth_rear_axle_offset)"
+              if="$(eval &quot;bool('$(var ground_truth_rear_axle_offset)')&quot;)" output="log"/>
+
+  <include file="$(var simulator_launch)">
+    <arg name="map_path" value="$(var map_path)"/>
+    <arg name="data_path" value="$(var data_path)"/>
+    <arg name="simulator_type" value="carla"/>
+    <arg name="launch_simulator_interface" value="false"/>
+    <arg name="vehicle_model" value="sample_vehicle"/>
+    <arg name="sensor_model" value="carla_sensor_kit"/>
+    <!-- RViz is launched below so only its publishers are safely remapped. -->
+    <arg name="rviz" value="false"/>
+  </include>
+
+  <node pkg="rviz2" exec="rviz2" name="rviz2"
+        args="-d $(var rviz_config)"
+        output="log">
+    <!-- Never let CARLA's /initialpose subscriber teleport the existing Ego. -->
+    <remap from="/initialpose" to="/interactive/start_pose"/>
+    <remap from="/planning/mission_planning/goal" to="/interactive/goal_pose"/>
+    <remap from="/rviz/routing/rough_goal" to="/interactive/goal_pose"/>
+    <!-- The project panel uses the shared command dispatcher. Any residual
+         native panel clients must never reach operation-mode servers. -->
+    <remap from="/api/operation_mode/change_to_autonomous" to="/interactive/disabled_rviz_mode/change_to_autonomous"/>
+    <remap from="/api/operation_mode/change_to_stop" to="/interactive/disabled_rviz_mode/change_to_stop"/>
+    <remap from="/api/operation_mode/change_to_local" to="/interactive/disabled_rviz_mode/change_to_local"/>
+    <remap from="/api/operation_mode/change_to_remote" to="/interactive/disabled_rviz_mode/change_to_remote"/>
+    <remap from="/api/operation_mode/enable_autoware_control" to="/interactive/disabled_rviz_mode/enable_autoware_control"/>
+    <remap from="/api/operation_mode/disable_autoware_control" to="/interactive/disabled_rviz_mode/disable_autoware_control"/>
+  </node>
+</launch>

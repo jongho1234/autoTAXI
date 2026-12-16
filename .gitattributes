@@ -1,0 +1,5 @@
+# One actual 246 MiB map object; OSM/JSON/YAML remain ordinary Git files.
+maps/Town03/pointcloud_map.pcd filter=lfs diff=lfs merge=lfs -text
+# Historical CSV evidence is checksum-bound; preserve its original CRLF bytes.
+*.csv -text whitespace=cr-at-eol
+*.osm -text

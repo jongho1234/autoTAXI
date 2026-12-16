@@ -1,0 +1,96 @@
+# ROS 2 / colcon generated output
+build/
+install/
+log/
+.colcon/
+compile_commands.json
+
+# Python bytecode, environments, and tool caches
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.cache/
+.tox/
+*.egg-info/
+htmlcov/
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*credentials*.json
+
+# Editor / OS metadata
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Runtime logs and generated state (keep the directory placeholder only)
+/logs/**
+!/logs/.gitkeep
+*.log
+*.pid
+*.sock
+*.tmp
+core
+core.*
+
+# Raw experiment output; curated small summaries belong elsewhere in results/
+/results/raw/**
+!/results/raw/.gitkeep
+
+# ROS bags and large map/sensor artifacts
+*.bag
+*.db3
+*.mcap
+*.pcd
+*.las
+*.laz
+
+# External source trees, CARLA distributions, and exported container/archive data
+/external/**
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.7z
+*.oci
+
+# Bundled runtime PCD is deliberately managed by Git LFS.
+!/maps/Town03/pointcloud_map.pcd
+
+# New experiment outputs stay local; curated existing regression data are tracked explicitly.
+/results/
+/validation/local/
+*.onnx
+*.pt
+*.mp4
+*.avi
+
+# Release: generated runtime artifacts and verification state
+/results/
+/tests/
+/validation/
+/scripts/experiments/
+/assets/models/centerpoint_tiny/*.engine
+/assets/models/centerpoint_tiny/*.json
+/assets/models/centerpoint_tiny/SHA256SUMS
+
+# These exact model sources are required by the documented fresh-GPU preparation.
+!/assets/models/centerpoint_tiny/pts_voxel_encoder_centerpoint_tiny.onnx
+!/assets/models/centerpoint_tiny/pts_backbone_neck_head_centerpoint_tiny.onnx
+
+/runtime-builds/

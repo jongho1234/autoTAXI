@@ -1,0 +1,9 @@
+{
+  "status": "SINGLE_APPROACH_E2E_PASS",
+  "evidence": "logs/startup-20260909/resume/rep369-mission1.jsonl",
+  "output_sha256": "25e78fc51334fb9380affe4b351e6848706dc815bde84a7071bbdf5b31afa35e",
+  "opendrive_id": "369",
+  "lanelet_id": 1043,
+  "regulatory_element_id": 9007399,
+  "scope": "Only signal 369 is published; the map also contains 360 and 370. No full-town perception coverage."
+}

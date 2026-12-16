@@ -1,0 +1,9 @@
+ARG AUTOWARE_READYFIX_IMAGE=self-driving-car/autoware-carla:1.9.0-readyfix
+FROM ${AUTOWARE_READYFIX_IMAGE} AS runtime
+COPY patches/patch_bootstrap.py /tmp/patch_bootstrap.py
+RUN python3 /tmp/patch_bootstrap.py
+
+# Diagnostic target only; final image excludes tracing/faulthandler timers.
+FROM runtime AS diagnostic
+COPY patches/patch_trace.py patches/trace_runtime.py /tmp/startup-patches/
+RUN python3 /tmp/startup-patches/patch_trace.py

@@ -1,0 +1,575 @@
+{
+ "schema": 1,
+ "carla_map": "Carla/Maps/Town03_Opt",
+ "input_map_sha256": "72320cc0bcd9b4df89dab571741392d01950ab63f74f2e21175ad03a86ed07ec",
+ "xodr_sha256": "abf177bcd9b66cfefb7ac4919f6456815f1384f4229f1343c8a6a90bbb7713c9",
+ "sample_step_m": 0.25,
+ "pairs": [
+  {
+   "inner": 11365,
+   "outer": 11394,
+   "inner_samples": 26,
+   "inner_bad": [],
+   "inner_bad_n": 0,
+   "inner_roads": [
+    [
+     1470,
+     -4
+    ]
+   ],
+   "inner_marks": {
+    "Broken|Both": 26
+   },
+   "outer_samples": 38,
+   "outer_bad": [
+    [
+     -21.0,
+     -11.6,
+     "Left",
+     "Broken|Both",
+     1566,
+     5
+    ],
+    [
+     -20.8,
+     -11.8,
+     "Left",
+     "Broken|Both",
+     1566,
+     5
+    ],
+    [
+     -20.4,
+     -12.5,
+     "Left",
+     "Broken|Both",
+     1566,
+     5
+    ],
+    [
+     -20.2,
+     -12.8,
+     "Left",
+     "Broken|Both",
+     1566,
+     5
+    ]
+   ],
+   "outer_bad_n": 4,
+   "outer_roads": [
+    [
+     12,
+     -5
+    ],
+    [
+     1470,
+     -5
+    ],
+    [
+     1566,
+     5
+    ]
+   ],
+   "outer_marks": {
+    "Broken|Both": 38
+   }
+  },
+  {
+   "inner": 1734,
+   "outer": 1743,
+   "inner_samples": 6,
+   "inner_bad": [],
+   "inner_bad_n": 0,
+   "inner_roads": [
+    [
+     13,
+     -4
+    ]
+   ],
+   "inner_marks": {
+    "Broken|Both": 6
+   },
+   "outer_samples": 8,
+   "outer_bad": [],
+   "outer_bad_n": 0,
+   "outer_roads": [
+    [
+     13,
+     -5
+    ]
+   ],
+   "outer_marks": {
+    "Broken|Both": 8
+   }
+  },
+  {
+   "inner": 11913,
+   "outer": 11952,
+   "inner_samples": 39,
+   "inner_bad": [],
+   "inner_bad_n": 0,
+   "inner_roads": [
+    [
+     1655,
+     -4
+    ],
+    [
+     1661,
+     -3
+    ]
+   ],
+   "inner_marks": {
+    "Broken|Both": 39
+   },
+   "outer_samples": 55,
+   "outer_bad": [],
+   "outer_bad_n": 0,
+   "outer_roads": [
+    [
+     1655,
+     -5
+    ]
+   ],
+   "outer_marks": {
+    "Broken|Both": 55
+   }
+  },
+  {
+   "inner": 1750,
+   "outer": 1757,
+   "inner_samples": 4,
+   "inner_bad": [],
+   "inner_bad_n": 0,
+   "inner_roads": [
+    [
+     14,
+     -4
+    ]
+   ],
+   "inner_marks": {
+    "Broken|Both": 4
+   },
+   "outer_samples": 6,
+   "outer_bad": [],
+   "outer_bad_n": 0,
+   "outer_roads": [
+    [
+     14,
+     -5
+    ]
+   ],
+   "outer_marks": {
+    "Broken|Both": 6
+   }
+  },
+  {
+   "inner": 12619,
+   "outer": 12656,
+   "inner_samples": 34,
+   "inner_bad": [],
+   "inner_bad_n": 0,
+   "inner_roads": [
+    [
+     1772,
+     3
+    ],
+    [
+     1786,
+     -4
+    ]
+   ],
+   "inner_marks": {
+    "Broken|Both": 34
+   },
+   "outer_samples": 50,
+   "outer_bad": [],
+   "outer_bad_n": 0,
+   "outer_roads": [
+    [
+     9,
+     -5
+    ],
+    [
+     1772,
+     4
+    ],
+    [
+     1786,
+     -5
+    ]
+   ],
+   "outer_marks": {
+    "Broken|Both": 50
+   }
+  },
+  {
+   "inner": 1714,
+   "outer": 1725,
+   "inner_samples": 11,
+   "inner_bad": [],
+   "inner_bad_n": 0,
+   "inner_roads": [
+    [
+     10,
+     -4
+    ]
+   ],
+   "inner_marks": {
+    "Broken|Both": 11
+   },
+   "outer_samples": 14,
+   "outer_bad": [],
+   "outer_bad_n": 0,
+   "outer_roads": [
+    [
+     10,
+     -5
+    ]
+   ],
+   "outer_marks": {
+    "Broken|Both": 14
+   }
+  },
+  {
+   "inner": 10447,
+   "outer": 10478,
+   "inner_samples": 30,
+   "inner_bad": [],
+   "inner_bad_n": 0,
+   "inner_roads": [
+    [
+     1206,
+     -4
+    ],
+    [
+     1214,
+     -3
+    ]
+   ],
+   "inner_marks": {
+    "Broken|Both": 30
+   },
+   "outer_samples": 42,
+   "outer_bad": [],
+   "outer_bad_n": 0,
+   "outer_roads": [
+    [
+     1206,
+     -5
+    ],
+    [
+     1214,
+     -4
+    ]
+   ],
+   "outer_marks": {
+    "Broken|Both": 42
+   }
+  },
+  {
+   "inner": 940000003,
+   "outer": 940000004,
+   "inner_samples": 2,
+   "inner_bad": [],
+   "inner_bad_n": 0,
+   "inner_roads": [
+    [
+     11,
+     -4
+    ]
+   ],
+   "inner_marks": {
+    "Broken|Both": 2
+   },
+   "outer_samples": 2,
+   "outer_bad": [],
+   "outer_bad_n": 0,
+   "outer_roads": [
+    [
+     11,
+     -5
+    ]
+   ],
+   "outer_marks": {
+    "Broken|Both": 2
+   }
+  },
+  {
+   "inner": 2548,
+   "outer": 2555,
+   "inner_samples": 2,
+   "inner_bad": [],
+   "inner_bad_n": 0,
+   "inner_roads": [
+    [
+     35,
+     -4
+    ]
+   ],
+   "inner_marks": {
+    "Broken|Both": 2
+   },
+   "outer_samples": 2,
+   "outer_bad": [],
+   "outer_bad_n": 0,
+   "outer_roads": [
+    [
+     35,
+     -5
+    ]
+   ],
+   "outer_marks": {
+    "Broken|Both": 2
+   }
+  },
+  {
+   "inner": 9735,
+   "outer": 9804,
+   "inner_samples": 68,
+   "inner_bad": [
+    [
+     15.4,
+     11.3,
+     "Right",
+     "NONE|Both",
+     1105,
+     2
+    ]
+   ],
+   "inner_bad_n": 1,
+   "inner_roads": [
+    [
+     1089,
+     3
+    ],
+    [
+     1100,
+     -4
+    ],
+    [
+     1105,
+     2
+    ],
+    [
+     1122,
+     -2
+    ]
+   ],
+   "inner_marks": {
+    "Broken|Both": 67,
+    "NONE|Both": 1
+   },
+   "outer_samples": 99,
+   "outer_bad": [
+    [
+     22.1,
+     5.8,
+     "Right",
+     "NONE|NONE",
+     1089,
+     3
+    ],
+    [
+     18.4,
+     13.2,
+     "Left",
+     "NONE|Both",
+     1105,
+     3
+    ],
+    [
+     18.2,
+     13.5,
+     "Left",
+     "NONE|Both",
+     1105,
+     3
+    ]
+   ],
+   "outer_bad_n": 3,
+   "outer_roads": [
+    [
+     1089,
+     3
+    ],
+    [
+     1089,
+     4
+    ],
+    [
+     1100,
+     -5
+    ],
+    [
+     1105,
+     3
+    ],
+    [
+     1122,
+     -3
+    ]
+   ],
+   "outer_marks": {
+    "Broken|Both": 96,
+    "NONE|NONE": 1,
+    "NONE|Both": 2
+   }
+  },
+  {
+   "inner": 2562,
+   "outer": 2569,
+   "inner_samples": 2,
+   "inner_bad": [],
+   "inner_bad_n": 0,
+   "inner_roads": [
+    [
+     36,
+     -4
+    ]
+   ],
+   "inner_marks": {
+    "Broken|Both": 2
+   },
+   "outer_samples": 4,
+   "outer_bad": [],
+   "outer_bad_n": 0,
+   "outer_roads": [
+    [
+     36,
+     -5
+    ]
+   ],
+   "outer_marks": {
+    "Broken|Both": 4
+   }
+  },
+  {
+   "inner": 2576,
+   "outer": 2583,
+   "inner_samples": 2,
+   "inner_bad": [],
+   "inner_bad_n": 0,
+   "inner_roads": [
+    [
+     37,
+     -4
+    ]
+   ],
+   "inner_marks": {
+    "Broken|Both": 2
+   },
+   "outer_samples": 4,
+   "outer_bad": [],
+   "outer_bad_n": 0,
+   "outer_roads": [
+    [
+     37,
+     -5
+    ]
+   ],
+   "outer_marks": {
+    "Broken|Both": 4
+   }
+  },
+  {
+   "inner": 11807,
+   "outer": 11874,
+   "inner_samples": 66,
+   "inner_bad": [
+    [
+     -12.2,
+     15.6,
+     "Right",
+     "NONE|Both",
+     1577,
+     -2
+    ],
+    [
+     -12.5,
+     15.3,
+     "Right",
+     "NONE|Both",
+     1577,
+     -2
+    ]
+   ],
+   "inner_bad_n": 2,
+   "inner_roads": [
+    [
+     1577,
+     -2
+    ],
+    [
+     1624,
+     -4
+    ]
+   ],
+   "inner_marks": {
+    "Broken|Both": 64,
+    "NONE|Both": 2
+   },
+   "outer_samples": 96,
+   "outer_bad": [
+    [
+     -14.4,
+     18.3,
+     "Left",
+     "NONE|Both",
+     1577,
+     -3
+    ],
+    [
+     -14.7,
+     18.0,
+     "Left",
+     "NONE|Both",
+     1577,
+     -3
+    ]
+   ],
+   "outer_bad_n": 2,
+   "outer_roads": [
+    [
+     1577,
+     -3
+    ],
+    [
+     1624,
+     -5
+    ]
+   ],
+   "outer_marks": {
+    "Broken|Both": 94,
+    "NONE|Both": 2
+   }
+  },
+  {
+   "inner": 2590,
+   "outer": 2597,
+   "inner_samples": 5,
+   "inner_bad": [],
+   "inner_bad_n": 0,
+   "inner_roads": [
+    [
+     38,
+     -4
+    ]
+   ],
+   "inner_marks": {
+    "Broken|Both": 5
+   },
+   "outer_samples": 6,
+   "outer_bad": [],
+   "outer_bad_n": 0,
+   "outer_roads": [
+    [
+     38,
+     -5
+    ]
+   ],
+   "outer_marks": {
+    "Broken|Both": 6
+   }
+  }
+ ]
+}

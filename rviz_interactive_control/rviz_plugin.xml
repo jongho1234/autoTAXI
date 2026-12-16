@@ -1,0 +1,20 @@
+<library path="rviz_interactive_control">
+  <class name="rviz_interactive_control/InteractiveControlPanel"
+         type="rviz_interactive_control::InteractiveControlPanel"
+         base_class_type="rviz_common::Panel">
+    <description>Control Autoware driving with CARLA pedestrians and vehicles placed from RViz.</description>
+  </class>
+  <class name="rviz_interactive_control/TaxiStatusPanel"
+         type="rviz_interactive_control::TaxiStatusPanel"
+         base_class_type="rviz_common::Panel">
+    <description>Static taxi status display for the interactive CARLA session.</description>
+  </class>
+  <class name="rviz_interactive_control/PassengerPickupTool"
+         type="rviz_interactive_control::PassengerPickupTool" base_class_type="rviz_common::Tool">
+    <description>Passenger pickup selection only; never sets Ego pose or route.</description>
+  </class>
+  <class name="rviz_interactive_control/PassengerDropoffTool"
+         type="rviz_interactive_control::PassengerDropoffTool" base_class_type="rviz_common::Tool">
+    <description>Passenger dropoff selection only; never sets Autoware goal.</description>
+  </class>
+</library>

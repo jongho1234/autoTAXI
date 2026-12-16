@@ -1,0 +1,37 @@
+{
+  "status": "REPRESENTATIVE_CANDIDATE_NOT_E2E_VALIDATED",
+  "source": "maps/Town01_signal_draft/lanelet2_map.osm",
+  "signals": [
+    {
+      "opendrive_id": "360",
+      "lanelet_id": 1020,
+      "regulatory_element_id": 9007219,
+      "mapping": "UNIQUE_GEOMETRIC_MATCH",
+      "e2e": "PASS in logs/traffic-light-20260909/signal-mission1.jsonl and repro2-signal-mission.jsonl"
+    },
+    {
+      "opendrive_id": "369",
+      "lanelet_id": 1043,
+      "regulatory_element_id": 9007399,
+      "road_id": 2,
+      "lane_id": -1,
+      "mapping": "UNIQUE_GEOMETRIC_MATCH",
+      "e2e": "NOT_RUN"
+    },
+    {
+      "opendrive_id": "370",
+      "lanelet_id": 1542,
+      "regulatory_element_id": 9007419,
+      "road_id": 21,
+      "lane_id": 1,
+      "mapping": "UNIQUE_GEOMETRIC_MATCH",
+      "e2e": "NOT_RUN"
+    }
+  ],
+  "mapping_source": "logs/traffic-light-20260909/reboot-mapping-audit.json",
+  "limitations": [
+    "Geometry and heading uniqueness only; lanelet graph connection not inferred",
+    "No bulb center geometry",
+    "Representative map has not been loaded into Autoware planning"
+  ]
+}

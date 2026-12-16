@@ -1,0 +1,23 @@
+{
+  "repository": "https://github.com/carla-simulator/recastnavigation.git",
+  "commit": "e23d9199687d8032b8163c4cb1cb9c8f0bc38fbe",
+  "compatibility": "CARLA0.9.15 Setup.sh uses carla branch; MSET1 / Detour7 / 32bit refs verified against active Town03_Opt.bin",
+  "files": {
+    "Detour/Include/DetourAlloc.h": "5f617c7f162069c395d7edfc59f0e06a9b6afaf6698de8fd674c80f00056ab71",
+    "Detour/Include/DetourAssert.h": "2859e197e1877d3c53f7acc455ceedbe9ce1181fe44779169a3dc16c1508b794",
+    "Detour/Include/DetourCommon.h": "24d69468f73782718855b3691ae348e50437febc7594635b37a940f1c0c8db46",
+    "Detour/Include/DetourMath.h": "f8c4e9d51a526ec5c38c01e48a035e50c6acaa1d0dd69ffa66209cb092d4cac7",
+    "Detour/Include/DetourNavMesh.h": "7f10ae6ac7df76a9e7242f5446e61ca00239f40f16dc8681233bfd44b33bcf3a",
+    "Detour/Include/DetourNavMeshBuilder.h": "0b85250d4557493892a505bbc6aa41244b494994ba6def63657952b38747be38",
+    "Detour/Include/DetourNavMeshQuery.h": "fa80858bb80c984f85ec15182c31e1757858bc86511f81fb8bb265b8fe20f6d6",
+    "Detour/Include/DetourNode.h": "7c295c61f09dff0de42bdcc873a5d698d687bb2052aca8b293425c0ef0444a9e",
+    "Detour/Include/DetourStatus.h": "7255e33173c4bdb26f4224514d098fdc5c31e19cd80263a4e56475627602ade9",
+    "Detour/Source/DetourAlloc.cpp": "ddf4d9857e9e1714daa9dd9b687ac8139085cc602359db0dba4f1dedbedc69c1",
+    "Detour/Source/DetourAssert.cpp": "3caf6f89119fab5b89f3454cfb13b3776f429c9f0e4e5c8acb3ac56ab813273c",
+    "Detour/Source/DetourCommon.cpp": "c28eb2d5fd251e1b2e24a7c03a679ff82684e51a0ce95db3cf457fda60362008",
+    "Detour/Source/DetourNavMesh.cpp": "e82c9a13cf01bea8ef0c6bcc50cef41f7604ce7343a70ef04a8bdc48be21a26a",
+    "Detour/Source/DetourNavMeshBuilder.cpp": "522924773c2a747b77c6b41cdba521ad0ed625c78e8d188645b3355d9855e43b",
+    "Detour/Source/DetourNavMeshQuery.cpp": "5f90926c5031698ec3e2c4b1458bbee36c3930712e227912feb26e612170d425",
+    "Detour/Source/DetourNode.cpp": "067ffb9a81f7315f2253ff217263acb1c01590d130e01d4de4500308d756132b"
+  }
+}

@@ -1,0 +1,12 @@
+/**:
+  ros__parameters:
+    wheel_radius: 0.349
+    wheel_width: 0.235
+    wheel_base: 2.9164
+    wheel_tread: 1.64
+    front_overhang: 1.10
+    rear_overhang: 1.36
+    left_overhang: 0.128
+    right_overhang: 0.128
+    vehicle_height: 2.5
+    max_steer_angle: 0.70

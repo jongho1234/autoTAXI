@@ -1,0 +1,267 @@
+{
+  "status": "EXPERIMENTAL_GROUND_TRUTH_MODE",
+  "carla_map": "Town03_Opt",
+  "source_sha256": "4e992d9b23915aa30fbbebe9f3f43e76646b6e3449a855d61e4b421946555221",
+  "output_sha256": "bb3b8830d5def969b8fd108894b439833bb62b775be485584a6f70d9e85d1f9c",
+  "inventory_world_id": 15889805901555011767,
+  "signals": [
+    {
+      "opendrive_id": "2018",
+      "lanelet_id": 3022,
+      "regulatory_element_id": 10201809,
+      "stop_line_id": 10201802
+    },
+    {
+      "opendrive_id": "2016",
+      "lanelet_id": 3029,
+      "regulatory_element_id": 10201609,
+      "stop_line_id": 10201602
+    },
+    {
+      "opendrive_id": "2019",
+      "lanelet_id": 1817,
+      "regulatory_element_id": 10201909,
+      "stop_line_id": 10201902
+    },
+    {
+      "opendrive_id": "2021",
+      "lanelet_id": 1824,
+      "regulatory_element_id": 10202109,
+      "stop_line_id": 10202102
+    },
+    {
+      "opendrive_id": "2022",
+      "lanelet_id": 2390,
+      "regulatory_element_id": 10202209,
+      "stop_line_id": 10202202
+    },
+    {
+      "opendrive_id": "2022",
+      "lanelet_id": 2397,
+      "regulatory_element_id": 10202219,
+      "stop_line_id": 10202212
+    },
+    {
+      "opendrive_id": "2020",
+      "lanelet_id": 2376,
+      "regulatory_element_id": 10202009,
+      "stop_line_id": 10202002
+    },
+    {
+      "opendrive_id": "2020",
+      "lanelet_id": 2383,
+      "regulatory_element_id": 10202019,
+      "stop_line_id": 10202012
+    },
+    {
+      "opendrive_id": "2029",
+      "lanelet_id": 3036,
+      "regulatory_element_id": 10202909,
+      "stop_line_id": 10202902
+    },
+    {
+      "opendrive_id": "2013",
+      "lanelet_id": 2404,
+      "regulatory_element_id": 10201309,
+      "stop_line_id": 10201302
+    },
+    {
+      "opendrive_id": "2013",
+      "lanelet_id": 2411,
+      "regulatory_element_id": 10201319,
+      "stop_line_id": 10201312
+    },
+    {
+      "opendrive_id": "2012",
+      "lanelet_id": 1048,
+      "regulatory_element_id": 10201209,
+      "stop_line_id": 10201202
+    },
+    {
+      "opendrive_id": "2012",
+      "lanelet_id": 1055,
+      "regulatory_element_id": 10201219,
+      "stop_line_id": 10201212
+    },
+    {
+      "opendrive_id": "2009",
+      "lanelet_id": 1020,
+      "regulatory_element_id": 10200909,
+      "stop_line_id": 10200902
+    },
+    {
+      "opendrive_id": "2009",
+      "lanelet_id": 1027,
+      "regulatory_element_id": 10200919,
+      "stop_line_id": 10200912
+    },
+    {
+      "opendrive_id": "2010",
+      "lanelet_id": 2638,
+      "regulatory_element_id": 10201009,
+      "stop_line_id": 10201002
+    },
+    {
+      "opendrive_id": "2011",
+      "lanelet_id": 1034,
+      "regulatory_element_id": 10201109,
+      "stop_line_id": 10201102
+    },
+    {
+      "opendrive_id": "2011",
+      "lanelet_id": 1041,
+      "regulatory_element_id": 10201119,
+      "stop_line_id": 10201112
+    },
+    {
+      "opendrive_id": "2006",
+      "lanelet_id": 5147,
+      "regulatory_element_id": 10200609,
+      "stop_line_id": 10200602
+    },
+    {
+      "opendrive_id": "2007",
+      "lanelet_id": 1006,
+      "regulatory_element_id": 10200709,
+      "stop_line_id": 10200702
+    },
+    {
+      "opendrive_id": "2007",
+      "lanelet_id": 1013,
+      "regulatory_element_id": 10200719,
+      "stop_line_id": 10200712
+    },
+    {
+      "opendrive_id": "2002",
+      "lanelet_id": 2679,
+      "regulatory_element_id": 10200209,
+      "stop_line_id": 10200202
+    },
+    {
+      "opendrive_id": "2003",
+      "lanelet_id": 1803,
+      "regulatory_element_id": 10200309,
+      "stop_line_id": 10200302
+    },
+    {
+      "opendrive_id": "2005",
+      "lanelet_id": 1810,
+      "regulatory_element_id": 10200509,
+      "stop_line_id": 10200502
+    },
+    {
+      "opendrive_id": "2004",
+      "lanelet_id": 2686,
+      "regulatory_element_id": 10200409,
+      "stop_line_id": 10200402
+    },
+    {
+      "opendrive_id": "2028",
+      "lanelet_id": 5154,
+      "regulatory_element_id": 10202809,
+      "stop_line_id": 10202802
+    },
+    {
+      "opendrive_id": "2027",
+      "lanelet_id": 5161,
+      "regulatory_element_id": 10202709,
+      "stop_line_id": 10202702
+    },
+    {
+      "opendrive_id": "2026",
+      "lanelet_id": 1796,
+      "regulatory_element_id": 10202609,
+      "stop_line_id": 10202602
+    },
+    {
+      "opendrive_id": "2017",
+      "lanelet_id": 1556,
+      "regulatory_element_id": 10201709,
+      "stop_line_id": 10201702
+    },
+    {
+      "opendrive_id": "2017",
+      "lanelet_id": 1563,
+      "regulatory_element_id": 10201719,
+      "stop_line_id": 10201712
+    },
+    {
+      "opendrive_id": "1994",
+      "lanelet_id": 2432,
+      "regulatory_element_id": 10199409,
+      "stop_line_id": 10199402
+    },
+    {
+      "opendrive_id": "1994",
+      "lanelet_id": 2439,
+      "regulatory_element_id": 10199419,
+      "stop_line_id": 10199412
+    },
+    {
+      "opendrive_id": "1996",
+      "lanelet_id": 2337,
+      "regulatory_element_id": 10199609,
+      "stop_line_id": 10199602
+    },
+    {
+      "opendrive_id": "2001",
+      "lanelet_id": 2330,
+      "regulatory_element_id": 10200109,
+      "stop_line_id": 10200102
+    },
+    {
+      "opendrive_id": "1998",
+      "lanelet_id": 5055,
+      "regulatory_element_id": 10199809,
+      "stop_line_id": 10199802
+    },
+    {
+      "opendrive_id": "1998",
+      "lanelet_id": 5140,
+      "regulatory_element_id": 10199819,
+      "stop_line_id": 10199812
+    },
+    {
+      "opendrive_id": "2000",
+      "lanelet_id": 1584,
+      "regulatory_element_id": 10200009,
+      "stop_line_id": 10200002
+    },
+    {
+      "opendrive_id": "2000",
+      "lanelet_id": 1591,
+      "regulatory_element_id": 10200019,
+      "stop_line_id": 10200012
+    },
+    {
+      "opendrive_id": "2030",
+      "lanelet_id": 2146,
+      "regulatory_element_id": 10203009,
+      "stop_line_id": 10203002
+    },
+    {
+      "opendrive_id": "2025",
+      "lanelet_id": 3805,
+      "regulatory_element_id": 10202509,
+      "stop_line_id": 10202502
+    },
+    {
+      "opendrive_id": "2025",
+      "lanelet_id": 3812,
+      "regulatory_element_id": 10202519,
+      "stop_line_id": 10202512
+    }
+  ],
+  "excluded_opendrive_ids": [
+    "2031",
+    "2008",
+    "2024",
+    "2023",
+    "1997",
+    "1995",
+    "1999",
+    "2015",
+    "2014"
+  ],
+  "fit_residual_degrees": 2.5648514321522514e-09
+}

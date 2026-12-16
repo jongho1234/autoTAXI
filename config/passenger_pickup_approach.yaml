@@ -1,0 +1,11 @@
+# Explicit controlled simulator approach, NOT boarding/legal certification.
+passenger_pickup_approach:
+  enabled: true
+  map_sha256: 119179adb3d2c14b039d6c51b4be51246298674c8ad9f505ca6306d2ed3d29d0
+  vehicle_sha256: 127157d232d3aef87d75a404eeb406e1d9f6ae6ebbe1d40fa6e1b3397b89c78f
+  shoulder_lanelet: '10204921'
+  rightmost_road_lanelet: '1647'
+  maximum_speed_mps: 1.0
+  maximum_request_distance_m: 50.0
+  allow_boarding: false
+  allow_dropoff: false

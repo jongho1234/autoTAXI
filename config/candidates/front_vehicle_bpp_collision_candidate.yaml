@@ -1,0 +1,14 @@
+# Candidate override only. Not loaded by the current session or default launch.
+# Apply only in a separately reviewed session after model and sensor validation.
+/**:
+  ros__parameters:
+    lane_change:
+      target_object:
+        # Keep uncertain objects as collision targets. This does not relabel
+        # UNKNOWN as CAR; it makes BPP conservatively check them as obstacles.
+        unknown: true
+      collision_check:
+        # Check all predicted trajectories, not only the maximum-confidence one.
+        use_all_predicted_paths: true
+        # Include the current-lane lead in the lane-change collision set too.
+        check_current_lanes: true

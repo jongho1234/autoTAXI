@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<launch>
+  <!-- Integration candidate: not a validated autonomous or L4 checkpoint.
+       Initial straight-lane mission only; traffic recognition is not yet configured.
+       Keep the separately verified CARLA bridge as the only tick owner. -->
+  <arg name="map_path" default="/home/aw/autoware_map/Town01"/>
+  <arg name="rviz" default="false"/>
+  <let name="lidar_detection_model" value="clustering"/>
+  <let name="use_semantic_segmentation_ptv3" value="false"/>
+  <let name="use_irregular_object_detector" value="false"/>
+  <let name="use_traffic_light_recognition" value="false"/>
+  <let name="launch_static_obstacle_avoidance" value="false"/>
+  <let name="launch_avoidance_by_lane_change_module" value="false"/>
+  <let name="launch_lane_change_right_module" value="false"/>
+  <let name="launch_lane_change_left_module" value="false"/>
+  <let name="launch_side_shift_module" value="false"/>
+  <let name="launch_bidirectional_traffic_module" value="false"/>
+  <include file="$(find-pkg-share autoware_launch)/launch/e2e_simulator.launch.xml">
+    <arg name="map_path" value="$(var map_path)"/>
+    <arg name="simulator_type" value="carla"/>
+    <arg name="launch_simulator_interface" value="false"/>
+    <arg name="vehicle_model" value="sample_vehicle"/>
+    <arg name="sensor_model" value="carla_sensor_kit"/>
+    <arg name="rviz" value="$(var rviz)"/>
+  </include>
+</launch>

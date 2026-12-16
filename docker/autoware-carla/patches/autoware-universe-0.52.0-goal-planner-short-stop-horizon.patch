@@ -1,0 +1,137 @@
+diff --git a/planning/behavior_path_planner/autoware_behavior_path_goal_planner_module/include/autoware/behavior_path_goal_planner_module/goal_planner_module.hpp b/planning/behavior_path_planner/autoware_behavior_path_goal_planner_module/include/autoware/behavior_path_goal_planner_module/goal_planner_module.hpp
+index 20a99b5..dd7d599 100644
+--- a/planning/behavior_path_planner/autoware_behavior_path_goal_planner_module/include/autoware/behavior_path_goal_planner_module/goal_planner_module.hpp
++++ b/planning/behavior_path_planner/autoware_behavior_path_goal_planner_module/include/autoware/behavior_path_goal_planner_module/goal_planner_module.hpp
+@@ -396,7 +396,8 @@ private:
+   PathWithLaneId generateStopPath(
+     const PullOverContextData & context_data, const std::string & detail);
+   PathWithLaneId generateFeasibleStopPath(
+-    const PathWithLaneId & path, const std::string & detail) const;
++    const PathWithLaneId & path, const std::string & detail,
++    bool limit_approach_when_stop_is_outside_path = false) const;
+ 
+   void keepStoppedWithCurrentPath(
+     const PullOverContextData & ctx_data, PathWithLaneId & path) const;
+diff --git a/planning/behavior_path_planner/autoware_behavior_path_goal_planner_module/include/autoware/behavior_path_goal_planner_module/util.hpp b/planning/behavior_path_planner/autoware_behavior_path_goal_planner_module/include/autoware/behavior_path_goal_planner_module/util.hpp
+index 480d62d..e266f8d 100644
+--- a/planning/behavior_path_planner/autoware_behavior_path_goal_planner_module/include/autoware/behavior_path_goal_planner_module/util.hpp
++++ b/planning/behavior_path_planner/autoware_behavior_path_goal_planner_module/include/autoware/behavior_path_goal_planner_module/util.hpp
+@@ -54,6 +54,9 @@ using autoware_utils::Segment2d;
+ 
+ using SegmentRtree = boost::geometry::index::rtree<Segment2d, boost::geometry::index::rstar<16>>;
+ 
++void limitPullOverApproachSpeed(
++  PathWithLaneId & path, double current_speed, double approach_speed, double deceleration);
++
+ lanelet::BoundingBox2d polygon_to_boundingbox(const Polygon2d & polygon);
+ 
+ SegmentRtree extract_uncrossable_segments(
+diff --git a/planning/behavior_path_planner/autoware_behavior_path_goal_planner_module/src/goal_planner_module.cpp b/planning/behavior_path_planner/autoware_behavior_path_goal_planner_module/src/goal_planner_module.cpp
+index 428e5ba..90d0b1e 100644
+--- a/planning/behavior_path_planner/autoware_behavior_path_goal_planner_module/src/goal_planner_module.cpp
++++ b/planning/behavior_path_planner/autoware_behavior_path_goal_planner_module/src/goal_planner_module.cpp
+@@ -2018,8 +2018,8 @@ PathWithLaneId GoalPlannerModule::generateStopPath(
+   const bool is_stopped = std::abs(current_vel) < parameters_.th_stopped_velocity;
+   const double buffer = is_stopped ? parameters_.stopping_distance_buffer : 0.0;
+   if (min_stop_distance && ego_to_stop_distance + buffer < *min_stop_distance) {
+-    const auto feasible_stop_path =
+-      generateFeasibleStopPath(getPreviousModuleOutput().path, detail);
++    const auto feasible_stop_path = generateFeasibleStopPath(
++      getPreviousModuleOutput().path, detail, true);
+     const auto decel_start_point = autoware::motion_utils::calcLongitudinalOffsetPoint(
+       feasible_stop_path.points, stop_pose.position, -min_stop_distance.value());
+     if (decel_start_point) {
+@@ -2060,7 +2060,8 @@ PathWithLaneId GoalPlannerModule::generateStopPath(
+ }
+ 
+ PathWithLaneId GoalPlannerModule::generateFeasibleStopPath(
+-  const PathWithLaneId & path, const std::string & detail) const
++  const PathWithLaneId & path, const std::string & detail,
++  const bool limit_approach_when_stop_is_outside_path) const
+ {
+   autoware_utils::ScopedTimeTrack st(__func__, *time_keeper_);
+ 
+@@ -2078,6 +2079,20 @@ PathWithLaneId GoalPlannerModule::generateFeasibleStopPath(
+     autoware::motion_utils::insertStopPoint(current_pose, *min_stop_distance, stop_path.points);
+   if (stop_idx) {
+     stop_pose_ = PoseWithDetail(stop_path.points.at(*stop_idx).point.pose, detail);
++  } else if (limit_approach_when_stop_is_outside_path && stop_path.points.size() >= 2) {
++    const auto remaining = calcSignedArcLengthFromEgo(path, path.points.back().point.pose);
++    if (0.0 < remaining && remaining < *min_stop_distance) {
++      // Keep requesting deceleration when the jerk-limited stop cannot be
++      // inserted in this horizon. The downstream smoother still applies the
++      // normal limits. Existing stops and reverse targets retain priority.
++      goal_planner_utils::limitPullOverApproachSpeed(
++        stop_path, planner_data_->self_odometry->twist.twist.linear.x,
++        parameters_.pull_over_velocity,
++        std::abs(parameters_.maximum_deceleration));
++      RCLCPP_INFO_THROTTLE(
++        getLogger(), *clock_, 1000, "GP_DIAG approach_speed_limited stop_m=%.3f horizon_m=%.3f",
++        *min_stop_distance, remaining);
++    }
+   }
+ 
+   return stop_path;
+diff --git a/planning/behavior_path_planner/autoware_behavior_path_goal_planner_module/src/util.cpp b/planning/behavior_path_planner/autoware_behavior_path_goal_planner_module/src/util.cpp
+index 83d7b51..f176da1 100644
+--- a/planning/behavior_path_planner/autoware_behavior_path_goal_planner_module/src/util.cpp
++++ b/planning/behavior_path_planner/autoware_behavior_path_goal_planner_module/src/util.cpp
+@@ -57,6 +57,28 @@ using autoware_utils::create_marker_color;
+ using autoware_utils::create_marker_scale;
+ using autoware_utils::create_point;
+ 
++void limitPullOverApproachSpeed(
++  PathWithLaneId & path, const double current_speed, const double approach_speed,
++  const double deceleration)
++{
++  if (!std::isfinite(current_speed) || !std::isfinite(approach_speed) ||
++      !std::isfinite(deceleration) || deceleration <= 0.0 || path.points.empty() ||
++      current_speed <= 0.0 || approach_speed <= 0.0) {
++    return;
++  }
++  const double target = std::min(current_speed, approach_speed);
++  double distance_to_end = 0.0;
++  auto previous = path.points.back().point.pose.position;
++  for (auto it = path.points.rbegin(); it != path.points.rend(); ++it) {
++    const auto & point = it->point.pose.position;
++    distance_to_end += std::hypot(point.x - previous.x, point.y - previous.y);
++    previous = point;
++    const auto limit = static_cast<float>(
++      std::min(current_speed, std::sqrt(target * target + 2.0 * deceleration * distance_to_end)));
++    it->point.longitudinal_velocity_mps = std::min(it->point.longitudinal_velocity_mps, limit);
++  }
++}
++
+ lanelet::BoundingBox2d polygon_to_boundingbox(const Polygon2d & polygon)
+ {
+   double min_x = std::numeric_limits<double>::max();
+diff --git a/planning/behavior_path_planner/autoware_behavior_path_goal_planner_module/test/test_util.cpp b/planning/behavior_path_planner/autoware_behavior_path_goal_planner_module/test/test_util.cpp
+index 52d530b..56ad87a 100644
+--- a/planning/behavior_path_planner/autoware_behavior_path_goal_planner_module/test/test_util.cpp
++++ b/planning/behavior_path_planner/autoware_behavior_path_goal_planner_module/test/test_util.cpp
+@@ -405,3 +405,25 @@ TEST_F(TestUtilWithMap, isLateralAccelerationAcceptableNearStart_SharpCurvature)
+       << "Expected true for path with sharp curvature near start pose at low velocity";
+   }
+ }
++
++
++TEST(PullOverApproachSpeed, RetainsExistingStopsAndNeverRaisesSpeed)
++{
++  using autoware::behavior_path_planner::goal_planner_utils::limitPullOverApproachSpeed;
++  autoware_internal_planning_msgs::msg::PathWithLaneId path;
++  path.points.resize(4);
++  path.points[0].point.longitudinal_velocity_mps = 16.6667F;
++  path.points[1].point.longitudinal_velocity_mps = 1.0F;
++  path.points[2].point.longitudinal_velocity_mps = 0.0F;
++  path.points[3].point.longitudinal_velocity_mps = -1.0F;
++  path.points[1].point.pose.position.x = 2.0;
++  path.points[2].point.pose.position.x = 3.0;
++  path.points[3].point.pose.position.x = 8.0;
++  limitPullOverApproachSpeed(path, 7.895, 3.0, 1.0);
++  EXPECT_FLOAT_EQ(path.points[0].point.longitudinal_velocity_mps, 5.0F);
++  EXPECT_FLOAT_EQ(path.points[1].point.longitudinal_velocity_mps, 1.0F);
++  EXPECT_FLOAT_EQ(path.points[2].point.longitudinal_velocity_mps, 0.0F);
++  EXPECT_FLOAT_EQ(path.points[3].point.longitudinal_velocity_mps, -1.0F);
++  limitPullOverApproachSpeed(path, 2.0, 3.0, 1.0);
++  EXPECT_FLOAT_EQ(path.points[0].point.longitudinal_velocity_mps, 2.0F);
++}

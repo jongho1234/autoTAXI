@@ -1,0 +1,65 @@
+# Road routing: C = D + alpha*N + beta*M, in distance-equivalent meters.
+dynamic_routing:
+  traffic_source: carla  # simulation ground truth; never a perception substitute
+  # Provisional engineering values, NOT calibrated/optimized traffic weights.
+  cost_weights:
+    # cost = distance + a * vehicles / max(road length, min_road_length_m) + b * lane changes
+    vehicle_density_m2_per_vehicle: 1300.0
+    min_road_length_m: 30.0
+    lane_change_m_per_change: 20.0
+  spatial_search:
+    max_states: 30000
+    max_seconds: 2.0
+    reevaluate_distance_m: 2.0
+  ground_truth_timeout_s: 6.0
+  # The repaired copy remains available for the road diagram; candidate
+  # searches use the map actually loaded by Autoware.
+  repair_verified_town03_gaps: true
+  enable_dynamic_reroute_by_default: true
+  # General road Goals are computed and Native-validated before the first set_route.
+  initial_goal_dijkstra: true
+  alternative_max_candidates: 256
+  display_alternative_max_seconds: 0.25
+  # Active corrected_v2 evidence: source Road30/display Edge40 -> Edge57
+  # detour is 3.082x distance AND cost (287.628 -> 886.477m). A meaningful
+  # 3805 -> 1986 alternative is 1.007x (852.999 -> 858.762m). Reject only
+  # candidates that more than double BOTH metrics; traffic-cost advantages
+  # may still justify a longer route. This is display policy, not a Cost edit.
+  alternative_quality_filter:
+    enabled: true
+    max_distance_ratio: 2.0
+    max_cost_ratio: 2.0
+  # Compare paths to the goal; Interactive's static waypoints are not mandatory.
+  respect_interactive_waypoints: false
+  excluded_transitions: [[2346, 11640]]
+  reroute:
+    max_stopped_speed_mps: 0.1
+    max_acceleration_mps2: 0.5
+    stable_stop_duration_s: 1.0
+    localization_timeout_s: 2.0
+    response_timeout_s: 10.0
+    trajectory_timeout_s: 10.0
+    cooldown_s: 10.0
+    different_candidate_retry_s: 1.0
+    min_improvement_ratio: 0.0
+    # Operator-selected default ON; all Native/BPP/RTC/Coordinator gates remain mandatory.
+    allow_moving_reroute: true
+    reroute_available_timeout_s: 1.0
+    trajectory_corridor_tolerance_m: 1.0
+    goal_match_tolerance_m: 1.0
+  nearest_lane_max_distance_m: 5.0
+  reroute_min_improvement_ratio: 0.0
+  update_period_s: 0.5
+  ground_truth_period_s: 2.0
+  congestion:
+    moderate_count: 2
+    moderate_penalty_m: 25.0
+    high_count: 4
+    high_penalty_m: 60.0
+  obstacle:
+    # Explicit blocked/partial manual obstacles are exclusions in the new model;
+    # ordinary CARLA vehicles remain traffic inputs, not hard road exclusions.
+    partial_block_policy: exclude
+    partial_block_penalty_m: 100.0
+  visualization:
+    label_size_m: 9.0

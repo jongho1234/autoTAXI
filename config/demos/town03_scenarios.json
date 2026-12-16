@@ -1,0 +1,714 @@
+{
+  "map": "Town03_Opt",
+  "physical_stop_mps": 0.1,
+  "scenarios": {
+    "1": {
+      "guide": "목적지를 북쪽 출구 바깥 차로 (8, 57) 근처에 북쪽 방향으로 찍고 Drive를 누르세요",
+      "ring_traffic": {
+        "lanelet_map": "/home/aw/autoware_map/Town03/lanelet2_map.osm",
+        "speed_mps": 5,
+        "closing_speed_mps": 8.5,
+        "closing_gap_m": 8
+      },
+      "actors": [
+        {
+          "name": "ring_south",
+          "type": "vehicle.tesla.model3",
+          "pose": [
+            8.128,
+            -22.122,
+            0,
+            20.2
+          ]
+        },
+        {
+          "name": "ring_north_west",
+          "type": "vehicle.tesla.model3",
+          "pose": [
+            -16.945,
+            16.024,
+            0,
+            -133.4
+          ]
+        }
+      ]
+    },
+    "2": {
+      "timeout_s": 360,
+      "rain": {
+        "precipitation": 60.0,
+        "precipitation_deposits": 60.0,
+        "wetness": 80.0,
+        "cloudiness": 80.0
+      },
+      "rain_after_pickup_m": 3.0,
+      "wet_hold_s": 3.0,
+      "traffic_speed_mps": 3.0,
+      "actors": [
+        {
+          "name": "traffic_01",
+          "type": "vehicle.tesla.model3",
+          "pose": [
+            -2.954,
+            183.5104,
+            0.0,
+            -91.4135
+          ]
+        },
+        {
+          "name": "traffic_02",
+          "type": "vehicle.tesla.model3",
+          "pose": [
+            -77.7151,
+            157.5877,
+            0.0,
+            -272.6077
+          ]
+        },
+        {
+          "name": "traffic_03",
+          "type": "vehicle.tesla.model3",
+          "pose": [
+            23.7473,
+            193.4063,
+            0.0,
+            -1.4396
+          ]
+        },
+        {
+          "name": "traffic_04",
+          "type": "vehicle.tesla.model3",
+          "pose": [
+            6.8892,
+            156.7627,
+            0.0,
+            88.5865
+          ]
+        },
+        {
+          "name": "traffic_05",
+          "type": "vehicle.tesla.model3",
+          "pose": [
+            31.283,
+            207.2213,
+            0.0,
+            178.5604
+          ]
+        },
+        {
+          "name": "traffic_06",
+          "type": "vehicle.tesla.model3",
+          "pose": [
+            -24.3043,
+            135.2922,
+            0.0,
+            -1.2273
+          ]
+        },
+        {
+          "name": "traffic_07",
+          "type": "vehicle.tesla.model3",
+          "pose": [
+            42.8413,
+            192.9265,
+            0.0,
+            -1.4396
+          ]
+        },
+        {
+          "name": "traffic_08",
+          "type": "vehicle.tesla.model3",
+          "pose": [
+            -99.6192,
+            140.4065,
+            0.1905,
+            178.7727
+          ]
+        },
+        {
+          "name": "traffic_09",
+          "type": "vehicle.tesla.model3",
+          "pose": [
+            55.6753,
+            206.6084,
+            0.0,
+            178.5604
+          ]
+        },
+        {
+          "name": "traffic_10",
+          "type": "vehicle.tesla.model3",
+          "pose": [
+            -88.6911,
+            119.5653,
+            -0.1249,
+            -89.8437
+          ]
+        },
+        {
+          "name": "traffic_11",
+          "type": "vehicle.tesla.model3",
+          "pose": [
+            -1.0977,
+            116.8566,
+            0.0,
+            -91.4135
+          ]
+        },
+        {
+          "name": "traffic_12",
+          "type": "vehicle.tesla.model3",
+          "pose": [
+            62.2352,
+            192.4391,
+            0.0,
+            -1.4396
+          ]
+        },
+        {
+          "name": "traffic_13",
+          "type": "vehicle.tesla.model3",
+          "pose": [
+            -88.6466,
+            103.2661,
+            -0.4435,
+            -89.8437
+          ]
+        },
+        {
+          "name": "traffic_14",
+          "type": "vehicle.tesla.model3",
+          "pose": [
+            -74.6242,
+            95.0482,
+            -0.6321,
+            -269.8438
+          ]
+        },
+        {
+          "name": "traffic_15",
+          "type": "vehicle.tesla.model3",
+          "pose": [
+            9.0327,
+            101.7469,
+            0.0,
+            88.5865
+          ]
+        },
+        {
+          "name": "traffic_16",
+          "type": "vehicle.tesla.model3",
+          "pose": [
+            -1.8287,
+            87.2321,
+            0.0,
+            -91.4135
+          ]
+        },
+        {
+          "name": "traffic_17",
+          "type": "vehicle.tesla.model3",
+          "pose": [
+            -2.2567,
+            69.8851,
+            0.0,
+            -91.4135
+          ]
+        },
+        {
+          "name": "traffic_18",
+          "type": "vehicle.tesla.model3",
+          "pose": [
+            103.9916,
+            191.3898,
+            0.0,
+            -1.4396
+          ]
+        },
+        {
+          "name": "traffic_19",
+          "type": "vehicle.tesla.model3",
+          "pose": [
+            -88.5405,
+            64.3676,
+            -0.7868,
+            -89.8437
+          ]
+        },
+        {
+          "name": "traffic_20",
+          "type": "vehicle.tesla.model3",
+          "pose": [
+            7.9416,
+            57.5287,
+            0.0,
+            88.5865
+          ]
+        },
+        {
+          "name": "traffic_21",
+          "type": "vehicle.tesla.model3",
+          "pose": [
+            -78.087,
+            81.239,
+            -0.847,
+            90.16
+          ]
+        },
+        {
+          "name": "traffic_22",
+          "type": "vehicle.tesla.model3",
+          "pose": [
+            -74.485,
+            44.049,
+            -0.489,
+            90.16
+          ]
+        },
+        {
+          "name": "traffic_23",
+          "type": "vehicle.tesla.model3",
+          "pose": [
+            -77.947,
+            30.24,
+            -0.286,
+            90.16
+          ]
+        },
+        {
+          "name": "traffic_24",
+          "type": "vehicle.tesla.model3",
+          "pose": [
+            -54.751,
+            2.899,
+            0.0,
+            179.71
+          ]
+        },
+        {
+          "name": "traffic_25",
+          "type": "vehicle.tesla.model3",
+          "pose": [
+            56.96,
+            4.13,
+            0.036,
+            179.14
+          ]
+        },
+        {
+          "name": "traffic_26",
+          "type": "vehicle.tesla.model3",
+          "pose": [
+            117.402,
+            205.057,
+            0.0,
+            178.56
+          ]
+        },
+        {
+          "name": "traffic_27",
+          "type": "vehicle.tesla.model3",
+          "pose": [
+            -148.971,
+            72.4,
+            0.332,
+            -90.03
+          ]
+        },
+        {
+          "name": "traffic_28",
+          "type": "vehicle.tesla.model3",
+          "pose": [
+            128.574,
+            190.772,
+            0.0,
+            -1.44
+          ]
+        },
+        {
+          "name": "traffic_29",
+          "type": "vehicle.tesla.model3",
+          "pose": [
+            -117.493,
+            3.221,
+            0.0,
+            179.71
+          ]
+        },
+        {
+          "name": "traffic_30",
+          "type": "vehicle.tesla.model3",
+          "pose": [
+            -148.99,
+            36.0,
+            0.012,
+            -90.03
+          ]
+        },
+        {
+          "name": "traffic_31",
+          "type": "vehicle.tesla.model3",
+          "pose": [
+            105.98,
+            3.397,
+            0.13,
+            179.14
+          ]
+        },
+        {
+          "name": "traffic_32",
+          "type": "vehicle.tesla.model3",
+          "pose": [
+            -10.018,
+            -51.428,
+            0.0,
+            -89.64
+          ]
+        },
+        {
+          "name": "traffic_33",
+          "type": "vehicle.tesla.model3",
+          "pose": [
+            -74.25,
+            -41.997,
+            0.354,
+            90.16
+          ]
+        },
+        {
+          "name": "traffic_34",
+          "type": "vehicle.tesla.model3",
+          "pose": [
+            -88.265,
+            -36.743,
+            0.228,
+            -89.84
+          ]
+        },
+        {
+          "name": "traffic_35",
+          "type": "vehicle.tesla.model3",
+          "pose": [
+            5.008,
+            -55.387,
+            0.0,
+            90.36
+          ]
+        },
+        {
+          "name": "traffic_36",
+          "type": "vehicle.tesla.model3",
+          "pose": [
+            127.078,
+            3.082,
+            0.078,
+            179.14
+          ]
+        },
+        {
+          "name": "traffic_37",
+          "type": "vehicle.tesla.model3",
+          "pose": [
+            -114.854,
+            -35.794,
+            0.0,
+            -134.68
+          ]
+        },
+        {
+          "name": "traffic_38",
+          "type": "vehicle.tesla.model3",
+          "pose": [
+            -84.723,
+            -51.931,
+            0.635,
+            -89.84
+          ]
+        },
+        {
+          "name": "traffic_39",
+          "type": "vehicle.tesla.model3",
+          "pose": [
+            178.764,
+            193.9,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "name": "traffic_40",
+          "type": "vehicle.tesla.model3",
+          "pose": [
+            -9.9,
+            -70.059,
+            0.0,
+            -89.64
+          ]
+        }
+      ]
+    },
+    "3": {
+      "actors": [
+        {
+          "name": "obstacle_1",
+          "type": "vehicle.tesla.model3",
+          "pose": [
+            242.851,
+            30.0,
+            0.0,
+            88.61
+          ]
+        },
+        {
+          "name": "obstacle_2",
+          "type": "vehicle.tesla.model3",
+          "pose": [
+            247.446,
+            75,
+            0.0,
+            88.61
+          ]
+        },
+        {
+          "name": "obstacle_3",
+          "type": "vehicle.tesla.model3",
+          "pose": [
+            245.039,
+            120.0,
+            0.0,
+            88.61
+          ]
+        },
+        {
+          "name": "obstacle_4",
+          "type": "vehicle.tesla.model3",
+          "pose": [
+            245.579,
+            165.149,
+            0.0,
+            105.41
+          ]
+        },
+        {
+          "name": "blocker",
+          "type": "vehicle.tesla.model3",
+          "pose": [
+            243.945,
+            75.0,
+            0.0,
+            88.61
+          ],
+          "variant": "blocked"
+        }
+      ]
+    },
+    "4": {
+      "actors": [
+        {
+          "name": "road56_down_1",
+          "type": "vehicle.tesla.model3",
+          "pose": [
+            -5.114,
+            95.975,
+            0,
+            -91.41
+          ]
+        },
+        {
+          "name": "road56_down_2",
+          "type": "vehicle.tesla.model3",
+          "pose": [
+            -5.287,
+            88.977,
+            0,
+            -91.41
+          ]
+        },
+        {
+          "name": "road56_down_3",
+          "type": "vehicle.tesla.model3",
+          "pose": [
+            -5.459,
+            81.979,
+            0,
+            -91.41
+          ]
+        },
+        {
+          "name": "road56_down_4",
+          "type": "vehicle.tesla.model3",
+          "pose": [
+            -5.632,
+            74.981,
+            0,
+            -91.41
+          ]
+        },
+        {
+          "name": "road56_down_5",
+          "type": "vehicle.tesla.model3",
+          "pose": [
+            -5.805,
+            67.983,
+            0,
+            -91.41
+          ]
+        },
+        {
+          "name": "road56_up_1",
+          "type": "vehicle.tesla.model3",
+          "pose": [
+            8.323,
+            72.998,
+            0,
+            88.59
+          ]
+        },
+        {
+          "name": "road56_up_2",
+          "type": "vehicle.tesla.model3",
+          "pose": [
+            8.496,
+            79.996,
+            0,
+            88.59
+          ]
+        },
+        {
+          "name": "road56_up_3",
+          "type": "vehicle.tesla.model3",
+          "pose": [
+            8.669,
+            86.994,
+            0,
+            88.59
+          ]
+        },
+        {
+          "name": "road56_up_4",
+          "type": "vehicle.tesla.model3",
+          "pose": [
+            8.841,
+            93.992,
+            0,
+            88.59
+          ]
+        },
+        {
+          "name": "road56_up_5",
+          "type": "vehicle.tesla.model3",
+          "pose": [
+            9.014,
+            100.99,
+            0,
+            88.59
+          ]
+        }
+      ]
+    },
+    "5": {
+      "actors": [
+        {
+          "name": "road9_down_1",
+          "type": "vehicle.tesla.model3",
+          "pose": [
+            -88.628,
+            96.5,
+            -0.598,
+            -89.84
+          ]
+        },
+        {
+          "name": "road9_down_2",
+          "type": "vehicle.tesla.model3",
+          "pose": [
+            -88.609,
+            89.5,
+            -0.746,
+            -89.84
+          ]
+        },
+        {
+          "name": "road9_down_3",
+          "type": "vehicle.tesla.model3",
+          "pose": [
+            -88.59,
+            82.5,
+            -0.837,
+            -89.84
+          ]
+        },
+        {
+          "name": "road9_down_4",
+          "type": "vehicle.tesla.model3",
+          "pose": [
+            -88.571,
+            75.5,
+            -0.866,
+            -89.84
+          ]
+        },
+        {
+          "name": "road9_down_5",
+          "type": "vehicle.tesla.model3",
+          "pose": [
+            -88.552,
+            68.5,
+            -0.834,
+            -89.84
+          ]
+        },
+        {
+          "name": "road9_up_1",
+          "type": "vehicle.tesla.model3",
+          "pose": [
+            -74.47,
+            38.5,
+            -0.407,
+            90.16
+          ]
+        },
+        {
+          "name": "road9_up_2",
+          "type": "vehicle.tesla.model3",
+          "pose": [
+            -74.489,
+            45.5,
+            -0.51,
+            90.16
+          ]
+        },
+        {
+          "name": "road9_up_3",
+          "type": "vehicle.tesla.model3",
+          "pose": [
+            -74.508,
+            52.5,
+            -0.612,
+            90.16
+          ]
+        },
+        {
+          "name": "road9_up_4",
+          "type": "vehicle.tesla.model3",
+          "pose": [
+            -74.527,
+            59.5,
+            -0.715,
+            90.16
+          ]
+        },
+        {
+          "name": "road9_up_5",
+          "type": "vehicle.tesla.model3",
+          "pose": [
+            -74.546,
+            66.5,
+            -0.814,
+            90.16
+          ]
+        }
+      ]
+    }
+  }
+}

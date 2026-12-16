@@ -1,0 +1,148 @@
+{
+  "carla_map": "Carla/Maps/Town03_Opt",
+  "evidence_path": "config/maps/town03_lane_change_evidence/verified_permission_pairs.json",
+  "evidence_sha256": "6d69093f8588a5d1a11c16b1267c9c618a2f8f54b8f5d3267b1ad664648c6edb",
+  "expected_pair_count": 13,
+  "input_map_sha256": "034db9cde7fa58af1ae4f06e65950e6c728ecb95121d043b45d17ba11bf7dc85",
+  "max_boundary_length_difference_m": 0.05,
+  "max_boundary_separation_m": 0.05,
+  "minimum_dense_samples_per_direction": 40,
+  "minimum_lanelet_boundary_m": 10.0,
+  "approved_lanelet_pairs": [
+    [1174, 1293],
+    [3223, 3410],
+    [3597, 3784],
+    [4051, 4290],
+    [4529, 4768],
+    [4883, 4970],
+    [5055, 5140],
+    [10151, 10158]
+  ],
+  "endpoint_snaps": [
+    {
+      "pair_lanelets": [1174, 1293],
+      "way": 7932,
+      "end": "last",
+      "from_node": 1178,
+      "to_node": 1058,
+      "max_move_m": 0.002,
+      "lanelet": 7971,
+      "role": "left"
+    },
+    {
+      "pair_lanelets": [1174, 1293],
+      "way": 8104,
+      "end": "last",
+      "from_node": 1178,
+      "to_node": 1058,
+      "max_move_m": 0.002,
+      "lanelet": 8147,
+      "role": "left"
+    },
+    {
+      "pair_lanelets": [3223, 3410],
+      "way": 7430,
+      "end": "first",
+      "from_node": 3409,
+      "to_node": 3221,
+      "max_move_m": 0.002,
+      "lanelet": 7473,
+      "role": "left"
+    },
+    {
+      "pair_lanelets": [3597, 3784],
+      "way": 3411,
+      "end": "first",
+      "from_node": 3413,
+      "to_node": 3601,
+      "max_move_m": 0.002,
+      "lanelet": 3597,
+      "role": "right"
+    },
+    {
+      "pair_lanelets": [3597, 3784],
+      "way": 7339,
+      "end": "last",
+      "from_node": 3413,
+      "to_node": 3601,
+      "max_move_m": 0.002,
+      "lanelet": 7383,
+      "role": "right"
+    },
+    {
+      "pair_lanelets": [4883, 4970],
+      "way": 6683,
+      "end": "last",
+      "from_node": 4887,
+      "to_node": 4799,
+      "max_move_m": 0.002,
+      "lanelet": 6720,
+      "role": "left"
+    },
+    {
+      "pair_lanelets": [4883, 4970],
+      "way": 6577,
+      "end": "last",
+      "from_node": 4887,
+      "to_node": 4799,
+      "max_move_m": 0.002,
+      "lanelet": 6616,
+      "role": "left"
+    },
+    {
+      "pair_lanelets": [4883, 4970],
+      "way": 13278,
+      "end": "first",
+      "from_node": 4969,
+      "to_node": 4881,
+      "max_move_m": 0.05,
+      "lanelet": 13341,
+      "role": "left"
+    },
+    {
+      "pair_lanelets": [5055, 5140],
+      "way": 13046,
+      "end": "last",
+      "from_node": 5059,
+      "to_node": 4973,
+      "max_move_m": 0.05,
+      "lanelet": 13077,
+      "role": "left"
+    },
+    {
+      "pair_lanelets": [5055, 5140],
+      "way": 13146,
+      "end": "last",
+      "from_node": 5059,
+      "to_node": 4973,
+      "max_move_m": 0.05,
+      "lanelet": 13211,
+      "role": "left"
+    },
+    {
+      "pair_lanelets": [5055, 5140],
+      "way": 6454,
+      "end": "first",
+      "from_node": 5139,
+      "to_node": 5053,
+      "max_move_m": 0.002,
+      "lanelet": 6493,
+      "role": "left"
+    },
+    {
+      "pair_lanelets": [5055, 5140],
+      "way": 6722,
+      "end": "first",
+      "from_node": 5139,
+      "to_node": 5053,
+      "max_move_m": 0.002,
+      "lanelet": 6761,
+      "role": "left"
+    }
+  ],
+  "pair_policy": "only saved pairs with full-map lanelet alignment, CARLA Broken/Both marking, same-direction driving neighbor, both-direction dense 0.25m CARLA checks, and no failures; short intervals remain prohibited",
+  "runtime_xodr_sha256": "abf177bcd9b66cfefb7ac4919f6456815f1384f4229f1343c8a6a90bbb7713c9",
+  "schema": 1,
+  "world_id": 16956618951176068495,
+  "xodr_path": "config/maps/town03_lane_change_evidence/runtime_Town03.xodr"
+}

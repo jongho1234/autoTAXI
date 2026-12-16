@@ -1,0 +1,9 @@
+# Passenger-only planning. Does not enable NPC/vehicle/door execution.
+passenger_service:
+  enabled: false
+  max_walk_distance_m: 150.0
+  selection_policy: vehicle_feasibility_first
+  prefer_same_side: true
+  allow_unverified_road_crossing: false
+  allow_verified_road_crossing: false  # Crossing execution is not implemented.
+  require_obstacle_evidence: true

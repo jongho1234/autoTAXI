@@ -1,0 +1,93 @@
+# Explicit opt-in candidate from front34 static regression; baseline otherwise unchanged.
+default_sensor_kit_name: carla_sensor_kit_description
+sensor_mappings:
+  velodyne_top_base_link:
+    carla_type: sensor.lidar.ray_cast
+    id: top
+    ros_config:
+      # CARLA's ray-cast data are expressed at the spawned actor origin.
+      # The actor is spawned at the calibrated mount frame; the real VLP-16
+      # child frame is +0.0377 m above it and must not be claimed here.
+      frame_id: velodyne_top_base_link
+      topic_base: /sensing/lidar/top
+      topic_suffix: /pointcloud_before_sync
+      # Gate slightly above the 10 Hz sensor_tick so rounding never drops a scan.
+      frequency_hz: 12
+      qos_profile: best_effort
+    parameters:
+      range: 100
+      # 128 beams over the road-facing 30 deg, about a VLS-128. With 64 beams a car at
+      # 45 m returned 8 points and CenterPoint lost it; avoidance at speed needs more.
+      channels: 128
+      points_per_second: 2304000
+      upper_fov: 5.0
+      lower_fov: -25.0
+      rotation_frequency: 20
+      noise_stddev: 0.0
+      dropoff_general_rate: 0.0
+      sensor_tick: 0.1
+      # Region kept by the bridge, in metres from the LiDAR. Drops building walls far
+      # from the road and anything higher than about 4 m above the (sloping) road.
+      # Localization uses CARLA; NDT matching would need the buildings back.
+      roi_x_min: -80.0  # see a fast car behind before starting to change lanes
+      roi_x_max: 100.0
+      roi_y_abs: 40.0
+      roi_z_max: 2.2
+      roi_z_slope: 0.06
+  CAM_FRONT/camera_link:
+    carla_type: sensor.camera.rgb
+    id: CAM_FRONT
+    ros_config:
+      frame_id: CAM_FRONT/camera_optical_link
+      topic_image: /sensing/camera/CAM_FRONT/image_raw
+      topic_info: /sensing/camera/CAM_FRONT/camera_info
+      frequency_hz: 12
+      qos_profile: reliable
+    parameters:
+      image_size_x: 1080
+      image_size_y: 720
+      fov: 120.0
+      sensor_tick: 0.1
+  tamagawa/imu_link:
+    carla_type: sensor.other.imu
+    id: imu
+    ros_config:
+      frame_id: tamagawa/imu_link
+      topic: /sensing/imu/tamagawa/imu_raw
+      frequency_hz: 50
+      qos_profile: reliable
+    parameters:
+      noise_accel_stddev_x: 0.0
+      noise_accel_stddev_y: 0.0
+      noise_accel_stddev_z: 0.0
+      noise_gyro_stddev_x: 0.0
+      noise_gyro_stddev_y: 0.0
+      noise_gyro_stddev_z: 0.0
+  gnss_link:
+    carla_type: sensor.other.gnss
+    id: gnss
+    ros_config:
+      frame_id: map
+      topic: /sensing/gnss/pose_with_covariance
+      frequency_hz: 2
+      qos_profile: reliable
+    parameters:
+      noise_alt_stddev: 0.0
+      noise_lat_stddev: 0.0
+      noise_lon_stddev: 0.0
+      noise_alt_bias: 0.0
+      noise_lat_bias: 0.0
+      noise_lon_bias: 0.0
+    covariance:
+      position_variance: 0.01
+      orientation_variance: 1.0
+normalization:
+  strip_suffixes:
+  - _base_link
+  - _link
+  - /camera_link
+enabled_sensors:
+- velodyne_top_base_link
+- CAM_FRONT/camera_link
+- tamagawa/imu_link
+- gnss_link

@@ -1,0 +1,8 @@
+# New stationary virtual flow only. Legacy walking/door settings are preserved.
+virtual_passenger_service:
+  enabled: true  # Explicit user opt-in; safety/admission gates remain mandatory.
+  max_board_distance_m: 50.0  # Passenger virtual boarding policy; independent of travel distance.
+  max_dropoff_distance_m: 50.0
+  distance_reference: ego_actor_origin_3d
+  pickup_search_radius_m: 50.0
+  dropoff_search_radius_m: 50.0

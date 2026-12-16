@@ -1,0 +1,86 @@
+diff --git a/planning/behavior_path_planner/autoware_behavior_path_goal_planner_module/src/goal_planner_module.cpp b/planning/behavior_path_planner/autoware_behavior_path_goal_planner_module/src/goal_planner_module.cpp
+--- a/planning/behavior_path_planner/autoware_behavior_path_goal_planner_module/src/goal_planner_module.cpp
++++ b/planning/behavior_path_planner/autoware_behavior_path_goal_planner_module/src/goal_planner_module.cpp
+@@ -1948,6 +1948,46 @@
+     return PathWithLaneId{};
+   }
+ 
++  // Use the original shoulder goal so selecting a new candidate cannot move the approach window.
++  const auto station = [&](const Pose & pose) {
++    return autoware::experimental::lanelet2_utils::get_arc_coordinates(current_lanes, pose)
++      .length;
++  };
++  const auto goal_station = station(route_handler->getOriginalGoalPose());
++  const auto ego_station = station(current_pose);
++  const auto apply_approach_profile = [&](PathWithLaneId path) {
++    constexpr double approach_distance = 50.0;
++    const auto & closest_start = context_data.lane_parking_response.closest_start_pose;
++    const double entry_station = context_data.pull_over_path_opt
++      ? station(context_data.pull_over_path_opt->start_pose())
++      : closest_start ? station(*closest_start)
++                      : goal_station - std::abs(parameters_.approximate_pull_over_distance);
++    constexpr double approach_deceleration = 0.75;  // m/s²
++    const auto remaining = goal_station - ego_station;
++    if (!utils::checkOriginalGoalIsInShoulder(route_handler) ||
++        !std::isfinite(remaining) || remaining <= 0.0 || remaining > approach_distance ||
++        !std::isfinite(current_vel) || current_vel < 0.0) {
++      return path;
++    }
++    for (auto & p : path.points) {
++      const auto point_station = station(p.point.pose);
++      const auto ahead = point_station - ego_station;
++      if (!std::isfinite(ahead) || ahead < 0.0 || p.point.longitudinal_velocity_mps <= 0.0F) {
++        continue;
++      }
++      const auto planned_speed_sq = pull_over_velocity * pull_over_velocity +
++        2.0 * approach_deceleration * std::max(0.0, entry_station - point_station);
++      // Move the ramp one control horizon ahead. Anchoring the cap to the
++      // current speed at every refresh never requests deceleration at Ego.
++      const auto lookahead = std::min(current_vel * 0.5, std::max(0.0, remaining));
++      const auto reachable_speed_sq =
++        current_vel * current_vel - 2.0 * approach_deceleration * (ahead + lookahead);
++      const auto limit = static_cast<float>(std::sqrt(std::max(planned_speed_sq, reachable_speed_sq)));
++      p.point.longitudinal_velocity_mps = std::min(p.point.longitudinal_velocity_mps, limit);
++    }
++    return path;
++  };
++
+   // Generate reference_path to extend the previous path.
+   // If pull_over_path is ARC_BACKWARD, generate path to the start_pose of the pull_over_path,
+   // otherwise, generate path to the goal_pose.
+@@ -2007,7 +2047,7 @@
+     set_blinker_decel_start_pose(decel_pose, std::nullopt);
+     const auto feasible_stop_path =
+       generateFeasibleStopPath(getPreviousModuleOutput().path, detail);
+-    return feasible_stop_path;
++    return apply_approach_profile(feasible_stop_path);
+   }
+   const Pose stop_pose = stop_pose_opt.value();
+ 
+@@ -2030,7 +2070,7 @@
+                           .point.pose;
+       set_blinker_decel_start_pose(std::make_optional<Pose>(pose), stop_pose);
+     }
+-    return feasible_stop_path;
++    return apply_approach_profile(feasible_stop_path);
+   }
+ 
+   // slow down for turn signal, insert stop point to stop_pose
+@@ -2042,7 +2082,7 @@
+   // slow down before the search area.
+   if (decel_pose) {
+     decelerateBeforeSearchStart(*decel_pose, stop_path);
+-    return stop_path;
++    return apply_approach_profile(std::move(stop_path));
+   }
+ 
+   // if already passed the decel pose, set pull_over_velocity to stop_path.
+@@ -2056,7 +2096,7 @@
+     p.point.longitudinal_velocity_mps =
+       std::min(p.point.longitudinal_velocity_mps, static_cast<float>(pull_over_velocity));
+   }
+-  return stop_path;
++  return apply_approach_profile(std::move(stop_path));
+ }
+ 
+ PathWithLaneId GoalPlannerModule::generateFeasibleStopPath(

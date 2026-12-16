@@ -1,0 +1,41 @@
+# Candidate-only complete copy of the Town03 BPP configuration.
+# Generated from config/maps/town03_behavior_path_planner.param.yaml; only
+# three collision-safety values are added/overridden. Not loaded by default.
+/**:
+  ros__parameters:
+    traffic_light_signal_timeout: 1.0
+    cyclic_timeout: 0.9
+    enable_traffic_signal_timeout: false
+    planning_hz: 10.0
+    backward_path_length: 5.0
+    forward_path_length: 150.0  # 300 m wraps onto itself on loop roads and cuts the drivable area
+    backward_length_buffer_for_end_of_pull_over: 5.0
+    backward_length_buffer_for_end_of_pull_out: 5.0
+    minimum_pull_over_length: 16.0
+    refine_goal_search_radius_range: 0.0
+    turn_signal_intersection_search_distance: 30.0
+    turn_signal_intersection_angle_threshold_deg: 15.0
+    turn_signal_roundabout_on_entry: "Left"
+    turn_signal_roundabout_entry_indicator_persistence: true
+    turn_signal_roundabout_on_exit: "Right"
+    turn_signal_roundabout_search_distance: 30.0
+    turn_signal_roundabout_angle_threshold_deg: 15.0
+    turn_signal_roundabout_backward_depth: 50
+    turn_signal_minimum_search_distance: 10.0
+    turn_signal_path_backward_length: 100.0
+    turn_signal_search_time: 3.0
+    turn_signal_shift_length_threshold: 0.3
+    turn_signal_remaining_shift_length_threshold: 0.1
+    turn_signal_remaining_distance_to_bound_threshold: 1.3
+    turn_signal_on_swerving: true
+    enable_akima_spline_first: false
+    enable_cog_on_centerline: false
+    input_path_interval: 2.0
+    output_path_interval: 2.0
+    allow_area: false
+    lane_change:
+      target_object:
+        unknown: true
+      collision_check:
+        use_all_predicted_paths: true
+        check_current_lanes: true

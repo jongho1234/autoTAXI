@@ -1,0 +1,55 @@
+# ODD v1 candidate policy for the Town01 baseline, not a validated safety envelope.
+# Existing project: CARLA 0.9.15 / Autoware 1.9.0 / ROS 2 Jazzy. Do not downgrade.
+schema_version: 1
+policy_id: town01-baseline-odd-v1
+carla:
+  host: 127.0.0.1
+  port: 2000
+  rpc_timeout_s: 1.0
+  poll_period_s: 0.2
+  ego_role: ego_vehicle
+  map_name: Town01
+  synchronous_mode: true
+  fixed_delta_seconds: 0.05
+weather:
+  # Candidate stricter ClearNoon bounds; check on target simulator before claiming PASS.
+  min_sun_altitude_deg: 10.0
+  max_cloudiness: 20.0
+  max_precipitation: 0.0
+  max_wetness: 0.0
+  max_fog_density: 5.0
+motion:
+  target_speed_mps: 5.0        # Existing verifier target = 18 km/h
+  warning_speed_mps: 5.5
+  maximum_speed_mps: 8.333333333333334 # Existing upper bound = 30 km/h
+  warning_lateral_error_m: 0.5
+  maximum_lateral_error_m: 1.0
+  maximum_heading_error_deg: 45.0
+  stopped_speed_mps: 0.1
+  stop_hold_sim_s: 1.0
+health:
+  warning_wall_s: 0.75
+  failure_wall_s: 2.0
+  maximum_ros_stamp_age_s: 2.0
+  maximum_future_stamp_s: 0.5
+  healthy_hold_wall_s: 1.0
+  degraded_max_wall_s: 3.0
+  status_period_wall_s: 0.2
+  status_timeout_wall_s: 1.0
+  stop_retry_wall_s: 1.0
+  service_timeout_wall_s: 2.0
+profiles:
+  short:
+    allowed_road_lanes: [[1, 1]]
+    allow_junction: false
+    # CARLA coordinates, NOT ROS map coordinates. Proposed bounds around existing start/goal.
+    bounds_xy_m: [225.0, 265.0, -2.0, 6.0] # xmin, xmax, ymin, ymax
+    max_other_vehicles: 0
+  corner:
+    allowed_road_lanes: [[0, 1], [11, -1], [8, 1]]
+    allow_junction: true # Only whitelisted road/lane IDs, NOT all intersections.
+    bounds_xy_m: [345.0, 399.0, -2.0, 106.0]
+    max_other_vehicles: 0
+# Other vehicles, arbitrary static props, traffic-light missions and new routes are not
+# covered by these baseline profiles. Pedestrian count is not restricted; the remaining
+# map, weather, sensor and speed ODD checks still apply.

@@ -1,0 +1,3356 @@
+{
+  "protected_nonroad_boundary_ways": [
+    "1007",
+    "1021",
+    "1035",
+    "1049",
+    "1175",
+    "1543",
+    "1557",
+    "1571",
+    "1585",
+    "1599",
+    "1613",
+    "1627",
+    "1641",
+    "1655",
+    "1669",
+    "1683",
+    "1697",
+    "1790",
+    "1797",
+    "1804",
+    "1811",
+    "1818",
+    "1825",
+    "1832",
+    "1987",
+    "2140",
+    "2147",
+    "2154",
+    "2161",
+    "2168",
+    "2247",
+    "2324",
+    "2331",
+    "2363",
+    "2377",
+    "2391",
+    "2405",
+    "2419",
+    "2433",
+    "2447",
+    "2461",
+    "2475",
+    "2489",
+    "2503",
+    "2517",
+    "2598",
+    "2639",
+    "2680",
+    "2687",
+    "2694",
+    "2701",
+    "2722",
+    "2743",
+    "2750",
+    "2799",
+    "2806",
+    "2864",
+    "3224",
+    "3598",
+    "3792",
+    "3806",
+    "4776",
+    "4790",
+    "4884",
+    "5056",
+    "5141",
+    "5148",
+    "5155",
+    "5162",
+    "5169",
+    "5176",
+    "5183",
+    "5314",
+    "5445",
+    "5720",
+    "5734",
+    "6050",
+    "6064",
+    "6617",
+    "6624",
+    "6903",
+    "6910",
+    "7089",
+    "7096",
+    "7203",
+    "7561",
+    "7575",
+    "7671",
+    "7685",
+    "7931",
+    "8011",
+    "8432",
+    "8439",
+    "8453",
+    "8467",
+    "9156",
+    "9170",
+    "10152",
+    "10166",
+    "10180",
+    "10194",
+    "10555",
+    "10562",
+    "10948",
+    "10962",
+    "11174",
+    "11188",
+    "11195",
+    "11232",
+    "11323",
+    "11330",
+    "12029",
+    "12046",
+    "12367",
+    "12374",
+    "12576",
+    "12657",
+    "12664",
+    "12749",
+    "12756",
+    "12911",
+    "12918",
+    "13145",
+    "13277",
+    "10203100",
+    "10203192",
+    "10203298",
+    "10203404",
+    "10203618",
+    "10204066",
+    "10204300",
+    "10204488",
+    "10204676",
+    "10204682",
+    "10204688",
+    "10204804",
+    "10204920",
+    "10205008",
+    "10205096",
+    "10205138",
+    "10205180",
+    "10205272",
+    "10205364",
+    "10205472",
+    "10205580",
+    "10205688",
+    "10205796",
+    "10206114",
+    "10206432",
+    "10206500",
+    "10206568",
+    "10206600",
+    "10206632",
+    "10206756",
+    "10206880",
+    "10206970",
+    "10207060",
+    "10207222",
+    "10207384",
+    "10207460",
+    "10207536",
+    "10207690",
+    "10207844",
+    "10207864",
+    "10207884",
+    "10207890",
+    "10207896",
+    "10207904",
+    "10207912",
+    "10207986",
+    "10208060",
+    "10208140",
+    "10208220",
+    "10208318",
+    "10208416",
+    "10208422",
+    "10208476",
+    "10208530",
+    "10208544",
+    "10208545",
+    "10208559",
+    "10208560",
+    "10208566",
+    "10208572",
+    "10208638",
+    "10208704",
+    "10208868",
+    "10209356",
+    "10209844",
+    "10209890",
+    "10209936",
+    "10210562",
+    "10210563",
+    "10211189",
+    "10211190",
+    "10211220",
+    "10211250",
+    "10211356",
+    "10211462",
+    "10211538",
+    "10211614",
+    "10211696",
+    "10211778",
+    "10211876",
+    "10211974",
+    "10212324",
+    "10212674",
+    "10212680",
+    "10212686",
+    "10212687",
+    "10212701",
+    "10212702",
+    "10212716",
+    "10212717",
+    "10212723",
+    "10212724",
+    "10212804",
+    "10212884",
+    "10212950",
+    "10213016",
+    "10213096",
+    "10213176",
+    "10213232",
+    "10213288",
+    "10213344",
+    "10213400",
+    "10213464",
+    "10213520",
+    "10213576",
+    "10213646",
+    "10213716",
+    "10213774",
+    "10213832",
+    "10213906",
+    "10213980",
+    "10214062",
+    "10214144",
+    "10214194",
+    "10214244",
+    "10214326",
+    "10214408",
+    "10214470",
+    "10214532",
+    "10214542",
+    "10214543",
+    "10214553",
+    "10214554",
+    "10214580",
+    "10214581",
+    "10214651",
+    "10214721",
+    "10214777",
+    "10214833",
+    "10214915",
+    "10214997",
+    "10215035",
+    "10215067",
+    "10215113",
+    "10215159",
+    "10215205",
+    "10215251",
+    "10215259",
+    "10215260",
+    "10215314",
+    "10215368",
+    "10215376",
+    "10215377",
+    "10215385",
+    "10215429",
+    "10215473",
+    "10215515",
+    "10215557",
+    "10215643",
+    "10215729",
+    "10215809",
+    "10215889",
+    "930000004",
+    "930000005",
+    "930000008",
+    "930000019",
+    "930000020",
+    "930000022",
+    "930000028",
+    "930000030"
+  ],
+  "roundabout_lanelets": [
+    1714,
+    1725,
+    1734,
+    1743,
+    1750,
+    1757,
+    2548,
+    2555,
+    2562,
+    2569,
+    2576,
+    2583,
+    2590,
+    2597,
+    9735,
+    9804,
+    10447,
+    10478,
+    10485,
+    10492,
+    11365,
+    11394,
+    11401,
+    11807,
+    11874,
+    11913,
+    11952,
+    11959,
+    11966,
+    12455,
+    12462,
+    12619,
+    12656
+  ],
+  "runtime_input_sha256": "800714fc48721a0549032fbe30757e2ba82fe7b7dcf5ff7f9a8d19a2f76ec16c",
+  "runtime_xodr_sha256": "abf177bcd9b66cfefb7ac4919f6456815f1384f4229f1343c8a6a90bbb7713c9",
+  "schema": 1,
+  "scope": "Attributes only; all native routing relations and geometry must be preserved",
+  "skipped_style_updates": {
+    "1001": "MIXED_OR_UNSPECIFIED_PAINT",
+    "10043": "UNCONFIRMED_PROJECTION",
+    "10044": "UNCONFIRMED_PROJECTION",
+    "1007": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "10100": "UNCONFIRMED_PROJECTION",
+    "10101": "UNCONFIRMED_PROJECTION",
+    "10146": "MIXED_OR_UNSPECIFIED_PAINT",
+    "1015": "MIXED_OR_UNSPECIFIED_PAINT",
+    "10152": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "10160": "MIXED_OR_UNSPECIFIED_PAINT",
+    "10166": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "10180": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "10187": "MIXED_OR_UNSPECIFIED_PAINT",
+    "10194": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "10201": "MIXED_OR_UNSPECIFIED_PAINT",
+    "10202": "MIXED_OR_UNSPECIFIED_PAINT",
+    "1021": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "10246": "MIXED_OR_UNSPECIFIED_PAINT",
+    "10247": "MIXED_OR_UNSPECIFIED_PAINT",
+    "1029": "MIXED_OR_UNSPECIFIED_PAINT",
+    "1035": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "1042": "PRESERVE_EXISTING_CHANGE_BOUNDARY",
+    "1043": "MIXED_OR_UNSPECIFIED_PAINT",
+    "10448": "MIXED_OR_UNSPECIFIED_PAINT",
+    "10486": "NONUNIFORM_OPENDRIVE_SECTION",
+    "1049": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "10493": "MIXED_OR_UNSPECIFIED_PAINT",
+    "10494": "MIXED_OR_UNSPECIFIED_PAINT",
+    "10525": "MIXED_OR_UNSPECIFIED_PAINT",
+    "10555": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "10556": "MIXED_OR_UNSPECIFIED_PAINT",
+    "10562": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "10563": "MIXED_OR_UNSPECIFIED_PAINT",
+    "10569": "MIXED_OR_UNSPECIFIED_PAINT",
+    "1057": "MIXED_OR_UNSPECIFIED_PAINT",
+    "10570": "MIXED_OR_UNSPECIFIED_PAINT",
+    "10622": "MIXED_OR_UNSPECIFIED_PAINT",
+    "10623": "MIXED_OR_UNSPECIFIED_PAINT",
+    "10663": "MIXED_OR_UNSPECIFIED_PAINT",
+    "10664": "MIXED_OR_UNSPECIFIED_PAINT",
+    "10704": "MIXED_OR_UNSPECIFIED_PAINT",
+    "10705": "MIXED_OR_UNSPECIFIED_PAINT",
+    "10757": "MIXED_OR_UNSPECIFIED_PAINT",
+    "10758": "MIXED_OR_UNSPECIFIED_PAINT",
+    "10796": "MIXED_OR_UNSPECIFIED_PAINT",
+    "10797": "MIXED_OR_UNSPECIFIED_PAINT",
+    "10849": "MIXED_OR_UNSPECIFIED_PAINT",
+    "10850": "MIXED_OR_UNSPECIFIED_PAINT",
+    "10900": "MIXED_OR_UNSPECIFIED_PAINT",
+    "10901": "MIXED_OR_UNSPECIFIED_PAINT",
+    "10941": "MIXED_OR_UNSPECIFIED_PAINT",
+    "10942": "MIXED_OR_UNSPECIFIED_PAINT",
+    "10948": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "10955": "MIXED_OR_UNSPECIFIED_PAINT",
+    "10956": "MIXED_OR_UNSPECIFIED_PAINT",
+    "10962": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "10969": "MIXED_OR_UNSPECIFIED_PAINT",
+    "10970": "MIXED_OR_UNSPECIFIED_PAINT",
+    "11032": "MIXED_OR_UNSPECIFIED_PAINT",
+    "11033": "MIXED_OR_UNSPECIFIED_PAINT",
+    "11073": "MIXED_OR_UNSPECIFIED_PAINT",
+    "11074": "MIXED_OR_UNSPECIFIED_PAINT",
+    "11106": "MIXED_OR_UNSPECIFIED_PAINT",
+    "11107": "MIXED_OR_UNSPECIFIED_PAINT",
+    "11167": "MIXED_OR_UNSPECIFIED_PAINT",
+    "11168": "MIXED_OR_UNSPECIFIED_PAINT",
+    "11174": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "11182": "MIXED_OR_UNSPECIFIED_PAINT",
+    "11188": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "11195": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "11196": "NONUNIFORM_OPENDRIVE_SECTION",
+    "11232": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "11233": "NONUNIFORM_OPENDRIVE_SECTION",
+    "11261": "MIXED_OR_UNSPECIFIED_PAINT",
+    "11262": "MIXED_OR_UNSPECIFIED_PAINT",
+    "11288": "MIXED_OR_UNSPECIFIED_PAINT",
+    "11289": "MIXED_OR_UNSPECIFIED_PAINT",
+    "11323": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "11324": "MIXED_OR_UNSPECIFIED_PAINT",
+    "11330": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "11331": "MIXED_OR_UNSPECIFIED_PAINT",
+    "11366": "MIXED_OR_UNSPECIFIED_PAINT",
+    "11403": "MIXED_OR_UNSPECIFIED_PAINT",
+    "11462": "MIXED_OR_UNSPECIFIED_PAINT",
+    "11463": "MIXED_OR_UNSPECIFIED_PAINT",
+    "11533": "UNCONFIRMED_PROJECTION",
+    "11534": "UNCONFIRMED_PROJECTION",
+    "11604": "UNCONFIRMED_PROJECTION",
+    "11605": "UNCONFIRMED_PROJECTION",
+    "11641": "MIXED_OR_UNSPECIFIED_PAINT",
+    "11642": "MIXED_OR_UNSPECIFIED_PAINT",
+    "11679": "MIXED_OR_UNSPECIFIED_PAINT",
+    "1175": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "11808": "MIXED_OR_UNSPECIFIED_PAINT",
+    "11914": "MIXED_OR_UNSPECIFIED_PAINT",
+    "11960": "NONUNIFORM_OPENDRIVE_SECTION",
+    "11967": "MIXED_OR_UNSPECIFIED_PAINT",
+    "11968": "MIXED_OR_UNSPECIFIED_PAINT",
+    "11999": "MIXED_OR_UNSPECIFIED_PAINT",
+    "12029": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "12046": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "12066": "MIXED_OR_UNSPECIFIED_PAINT",
+    "12079": "MIXED_OR_UNSPECIFIED_PAINT",
+    "12107": "MIXED_OR_UNSPECIFIED_PAINT",
+    "12134": "MIXED_OR_UNSPECIFIED_PAINT",
+    "12195": "MIXED_OR_UNSPECIFIED_PAINT",
+    "12196": "MIXED_OR_UNSPECIFIED_PAINT",
+    "12238": "MIXED_OR_UNSPECIFIED_PAINT",
+    "12239": "MIXED_OR_UNSPECIFIED_PAINT",
+    "12281": "MIXED_OR_UNSPECIFIED_PAINT",
+    "12282": "MIXED_OR_UNSPECIFIED_PAINT",
+    "12324": "MIXED_OR_UNSPECIFIED_PAINT",
+    "12325": "MIXED_OR_UNSPECIFIED_PAINT",
+    "12367": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "12368": "MIXED_OR_UNSPECIFIED_PAINT",
+    "12374": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "12375": "MIXED_OR_UNSPECIFIED_PAINT",
+    "12456": "NONUNIFORM_OPENDRIVE_SECTION",
+    "12463": "MIXED_OR_UNSPECIFIED_PAINT",
+    "12464": "MIXED_OR_UNSPECIFIED_PAINT",
+    "12517": "MIXED_OR_UNSPECIFIED_PAINT",
+    "12576": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "12620": "MIXED_OR_UNSPECIFIED_PAINT",
+    "12657": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "12658": "MIXED_OR_UNSPECIFIED_PAINT",
+    "12664": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "12665": "MIXED_OR_UNSPECIFIED_PAINT",
+    "12671": "MIXED_OR_UNSPECIFIED_PAINT",
+    "12672": "MIXED_OR_UNSPECIFIED_PAINT",
+    "12708": "MIXED_OR_UNSPECIFIED_PAINT",
+    "12709": "MIXED_OR_UNSPECIFIED_PAINT",
+    "12749": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "12750": "MIXED_OR_UNSPECIFIED_PAINT",
+    "12756": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "12757": "MIXED_OR_UNSPECIFIED_PAINT",
+    "12763": "MIXED_OR_UNSPECIFIED_PAINT",
+    "12764": "MIXED_OR_UNSPECIFIED_PAINT",
+    "12800": "MIXED_OR_UNSPECIFIED_PAINT",
+    "12801": "MIXED_OR_UNSPECIFIED_PAINT",
+    "12837": "MIXED_OR_UNSPECIFIED_PAINT",
+    "12838": "MIXED_OR_UNSPECIFIED_PAINT",
+    "12874": "MIXED_OR_UNSPECIFIED_PAINT",
+    "12875": "MIXED_OR_UNSPECIFIED_PAINT",
+    "12911": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "12912": "MIXED_OR_UNSPECIFIED_PAINT",
+    "12918": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "12919": "MIXED_OR_UNSPECIFIED_PAINT",
+    "12925": "MIXED_OR_UNSPECIFIED_PAINT",
+    "12926": "MIXED_OR_UNSPECIFIED_PAINT",
+    "12966": "MIXED_OR_UNSPECIFIED_PAINT",
+    "12967": "MIXED_OR_UNSPECIFIED_PAINT",
+    "13045": "MIXED_OR_UNSPECIFIED_PAINT",
+    "13046": "MIXED_OR_UNSPECIFIED_PAINT",
+    "13079": "MIXED_OR_UNSPECIFIED_PAINT",
+    "13145": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "13213": "MIXED_OR_UNSPECIFIED_PAINT",
+    "13277": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "1537": "MIXED_OR_UNSPECIFIED_PAINT",
+    "1543": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "1551": "MIXED_OR_UNSPECIFIED_PAINT",
+    "1557": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "1565": "MIXED_OR_UNSPECIFIED_PAINT",
+    "1571": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "1579": "MIXED_OR_UNSPECIFIED_PAINT",
+    "1585": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "1599": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "1606": "PRESERVE_EXISTING_CHANGE_BOUNDARY",
+    "1613": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "1627": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "1641": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "1655": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "1669": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "1683": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "1697": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "1758": "MIXED_OR_UNSPECIFIED_PAINT",
+    "1768": "MIXED_OR_UNSPECIFIED_PAINT",
+    "1790": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "1797": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "1804": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "1811": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "1818": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "1825": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "1832": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "1987": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "2140": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "2147": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "2154": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "2161": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "2168": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "2247": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "2324": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "2331": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "2338": "MIXED_OR_UNSPECIFIED_PAINT",
+    "2348": "MIXED_OR_UNSPECIFIED_PAINT",
+    "2357": "MIXED_OR_UNSPECIFIED_PAINT",
+    "2363": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "2371": "MIXED_OR_UNSPECIFIED_PAINT",
+    "2377": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "2385": "MIXED_OR_UNSPECIFIED_PAINT",
+    "2391": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "2399": "MIXED_OR_UNSPECIFIED_PAINT",
+    "2405": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "2419": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "2433": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "2447": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "2461": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "2475": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "2489": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "2503": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "2517": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "2598": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "2639": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "2680": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "2687": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "2694": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "2701": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "2715": "NONUNIFORM_OPENDRIVE_SECTION",
+    "2722": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "2743": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "2750": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "2757": "MIXED_OR_UNSPECIFIED_PAINT",
+    "2758": "NONUNIFORM_OPENDRIVE_SECTION",
+    "2764": "MIXED_OR_UNSPECIFIED_PAINT",
+    "2765": "NONUNIFORM_OPENDRIVE_SECTION",
+    "2771": "MIXED_OR_UNSPECIFIED_PAINT",
+    "2778": "MIXED_OR_UNSPECIFIED_PAINT",
+    "2785": "MIXED_OR_UNSPECIFIED_PAINT",
+    "2792": "MIXED_OR_UNSPECIFIED_PAINT",
+    "2799": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "2806": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "2813": "MIXED_OR_UNSPECIFIED_PAINT",
+    "2814": "MIXED_OR_UNSPECIFIED_PAINT",
+    "2864": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "3038": "MIXED_OR_UNSPECIFIED_PAINT",
+    "3224": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "3412": "MIXED_OR_UNSPECIFIED_PAINT",
+    "3598": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "3786": "MIXED_OR_UNSPECIFIED_PAINT",
+    "3792": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "3806": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "3814": "MIXED_OR_UNSPECIFIED_PAINT",
+    "4292": "MIXED_OR_UNSPECIFIED_PAINT",
+    "4770": "MIXED_OR_UNSPECIFIED_PAINT",
+    "4776": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "4784": "MIXED_OR_UNSPECIFIED_PAINT",
+    "4790": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "4798": "MIXED_OR_UNSPECIFIED_PAINT",
+    "4884": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "4972": "MIXED_OR_UNSPECIFIED_PAINT",
+    "5056": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "5141": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "5148": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "5155": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "5162": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "5169": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "5176": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "5183": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "5184": "MIXED_OR_UNSPECIFIED_PAINT",
+    "5314": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "5315": "MIXED_OR_UNSPECIFIED_PAINT",
+    "5445": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "5452": "MIXED_OR_UNSPECIFIED_PAINT",
+    "5459": "MIXED_OR_UNSPECIFIED_PAINT",
+    "5466": "MIXED_OR_UNSPECIFIED_PAINT",
+    "5473": "MIXED_OR_UNSPECIFIED_PAINT",
+    "5480": "MIXED_OR_UNSPECIFIED_PAINT",
+    "5487": "MIXED_OR_UNSPECIFIED_PAINT",
+    "5494": "MIXED_OR_UNSPECIFIED_PAINT",
+    "5501": "UNCONFIRMED_PROJECTION",
+    "5502": "UNCONFIRMED_PROJECTION",
+    "5548": "UNCONFIRMED_PROJECTION",
+    "5549": "UNCONFIRMED_PROJECTION",
+    "5607": "UNCONFIRMED_PROJECTION",
+    "5608": "UNCONFIRMED_PROJECTION",
+    "5666": "UNCONFIRMED_PROJECTION",
+    "5667": "UNCONFIRMED_PROJECTION",
+    "5713": "MIXED_OR_UNSPECIFIED_PAINT",
+    "5714": "MIXED_OR_UNSPECIFIED_PAINT",
+    "5720": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "5728": "MIXED_OR_UNSPECIFIED_PAINT",
+    "5734": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "5741": "MIXED_OR_UNSPECIFIED_PAINT",
+    "5742": "MIXED_OR_UNSPECIFIED_PAINT",
+    "5780": "MIXED_OR_UNSPECIFIED_PAINT",
+    "5781": "MIXED_OR_UNSPECIFIED_PAINT",
+    "5835": "MIXED_OR_UNSPECIFIED_PAINT",
+    "5836": "MIXED_OR_UNSPECIFIED_PAINT",
+    "5890": "MIXED_OR_UNSPECIFIED_PAINT",
+    "5891": "MIXED_OR_UNSPECIFIED_PAINT",
+    "5931": "MIXED_OR_UNSPECIFIED_PAINT",
+    "5932": "MIXED_OR_UNSPECIFIED_PAINT",
+    "5988": "MIXED_OR_UNSPECIFIED_PAINT",
+    "5989": "MIXED_OR_UNSPECIFIED_PAINT",
+    "6043": "MIXED_OR_UNSPECIFIED_PAINT",
+    "6044": "MIXED_OR_UNSPECIFIED_PAINT",
+    "6050": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "6057": "MIXED_OR_UNSPECIFIED_PAINT",
+    "6058": "MIXED_OR_UNSPECIFIED_PAINT",
+    "6064": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "6071": "MIXED_OR_UNSPECIFIED_PAINT",
+    "6072": "MIXED_OR_UNSPECIFIED_PAINT",
+    "6112": "MIXED_OR_UNSPECIFIED_PAINT",
+    "6113": "MIXED_OR_UNSPECIFIED_PAINT",
+    "6169": "MIXED_OR_UNSPECIFIED_PAINT",
+    "6170": "MIXED_OR_UNSPECIFIED_PAINT",
+    "6212": "MIXED_OR_UNSPECIFIED_PAINT",
+    "6213": "MIXED_OR_UNSPECIFIED_PAINT",
+    "6267": "MIXED_OR_UNSPECIFIED_PAINT",
+    "6268": "MIXED_OR_UNSPECIFIED_PAINT",
+    "6318": "MIXED_OR_UNSPECIFIED_PAINT",
+    "6319": "MIXED_OR_UNSPECIFIED_PAINT",
+    "6359": "MIXED_OR_UNSPECIFIED_PAINT",
+    "6360": "MIXED_OR_UNSPECIFIED_PAINT",
+    "6400": "MIXED_OR_UNSPECIFIED_PAINT",
+    "6401": "MIXED_OR_UNSPECIFIED_PAINT",
+    "6453": "MIXED_OR_UNSPECIFIED_PAINT",
+    "6454": "MIXED_OR_UNSPECIFIED_PAINT",
+    "6494": "MIXED_OR_UNSPECIFIED_PAINT",
+    "6495": "MIXED_OR_UNSPECIFIED_PAINT",
+    "6535": "MIXED_OR_UNSPECIFIED_PAINT",
+    "6536": "MIXED_OR_UNSPECIFIED_PAINT",
+    "6576": "MIXED_OR_UNSPECIFIED_PAINT",
+    "6577": "MIXED_OR_UNSPECIFIED_PAINT",
+    "6617": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "6618": "MIXED_OR_UNSPECIFIED_PAINT",
+    "6624": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "6625": "MIXED_OR_UNSPECIFIED_PAINT",
+    "6631": "MIXED_OR_UNSPECIFIED_PAINT",
+    "6632": "MIXED_OR_UNSPECIFIED_PAINT",
+    "6682": "MIXED_OR_UNSPECIFIED_PAINT",
+    "6683": "MIXED_OR_UNSPECIFIED_PAINT",
+    "6721": "MIXED_OR_UNSPECIFIED_PAINT",
+    "6722": "MIXED_OR_UNSPECIFIED_PAINT",
+    "6762": "MIXED_OR_UNSPECIFIED_PAINT",
+    "6763": "MIXED_OR_UNSPECIFIED_PAINT",
+    "6817": "MIXED_OR_UNSPECIFIED_PAINT",
+    "6818": "MIXED_OR_UNSPECIFIED_PAINT",
+    "6860": "MIXED_OR_UNSPECIFIED_PAINT",
+    "6861": "MIXED_OR_UNSPECIFIED_PAINT",
+    "6903": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "6904": "MIXED_OR_UNSPECIFIED_PAINT",
+    "6910": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "6911": "MIXED_OR_UNSPECIFIED_PAINT",
+    "6917": "MIXED_OR_UNSPECIFIED_PAINT",
+    "6918": "MIXED_OR_UNSPECIFIED_PAINT",
+    "6960": "MIXED_OR_UNSPECIFIED_PAINT",
+    "6961": "MIXED_OR_UNSPECIFIED_PAINT",
+    "7003": "MIXED_OR_UNSPECIFIED_PAINT",
+    "7004": "MIXED_OR_UNSPECIFIED_PAINT",
+    "7046": "MIXED_OR_UNSPECIFIED_PAINT",
+    "7047": "MIXED_OR_UNSPECIFIED_PAINT",
+    "7089": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "7090": "MIXED_OR_UNSPECIFIED_PAINT",
+    "7096": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "7097": "MIXED_OR_UNSPECIFIED_PAINT",
+    "7103": "MIXED_OR_UNSPECIFIED_PAINT",
+    "7104": "MIXED_OR_UNSPECIFIED_PAINT",
+    "7146": "MIXED_OR_UNSPECIFIED_PAINT",
+    "7147": "MIXED_OR_UNSPECIFIED_PAINT",
+    "7189": "MIXED_OR_UNSPECIFIED_PAINT",
+    "7190": "MIXED_OR_UNSPECIFIED_PAINT",
+    "7203": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "7210": "MIXED_OR_UNSPECIFIED_PAINT",
+    "7211": "MIXED_OR_UNSPECIFIED_PAINT",
+    "7251": "MIXED_OR_UNSPECIFIED_PAINT",
+    "7252": "MIXED_OR_UNSPECIFIED_PAINT",
+    "7294": "MIXED_OR_UNSPECIFIED_PAINT",
+    "7295": "MIXED_OR_UNSPECIFIED_PAINT",
+    "7339": "MIXED_OR_UNSPECIFIED_PAINT",
+    "7340": "MIXED_OR_UNSPECIFIED_PAINT",
+    "7384": "MIXED_OR_UNSPECIFIED_PAINT",
+    "7385": "MIXED_OR_UNSPECIFIED_PAINT",
+    "7429": "MIXED_OR_UNSPECIFIED_PAINT",
+    "7430": "MIXED_OR_UNSPECIFIED_PAINT",
+    "7474": "MIXED_OR_UNSPECIFIED_PAINT",
+    "7475": "MIXED_OR_UNSPECIFIED_PAINT",
+    "7513": "MIXED_OR_UNSPECIFIED_PAINT",
+    "7514": "MIXED_OR_UNSPECIFIED_PAINT",
+    "7554": "MIXED_OR_UNSPECIFIED_PAINT",
+    "7555": "MIXED_OR_UNSPECIFIED_PAINT",
+    "7561": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "7568": "MIXED_OR_UNSPECIFIED_PAINT",
+    "7569": "MIXED_OR_UNSPECIFIED_PAINT",
+    "7575": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "7582": "MIXED_OR_UNSPECIFIED_PAINT",
+    "7583": "MIXED_OR_UNSPECIFIED_PAINT",
+    "7623": "MIXED_OR_UNSPECIFIED_PAINT",
+    "7624": "MIXED_OR_UNSPECIFIED_PAINT",
+    "7664": "MIXED_OR_UNSPECIFIED_PAINT",
+    "7665": "MIXED_OR_UNSPECIFIED_PAINT",
+    "7671": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "7678": "MIXED_OR_UNSPECIFIED_PAINT",
+    "7679": "MIXED_OR_UNSPECIFIED_PAINT",
+    "7685": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "7692": "MIXED_OR_UNSPECIFIED_PAINT",
+    "7693": "MIXED_OR_UNSPECIFIED_PAINT",
+    "7731": "MIXED_OR_UNSPECIFIED_PAINT",
+    "7732": "MIXED_OR_UNSPECIFIED_PAINT",
+    "7792": "MIXED_OR_UNSPECIFIED_PAINT",
+    "7793": "MIXED_OR_UNSPECIFIED_PAINT",
+    "7853": "MIXED_OR_UNSPECIFIED_PAINT",
+    "7854": "MIXED_OR_UNSPECIFIED_PAINT",
+    "7890": "MIXED_OR_UNSPECIFIED_PAINT",
+    "7891": "MIXED_OR_UNSPECIFIED_PAINT",
+    "7931": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "7932": "MIXED_OR_UNSPECIFIED_PAINT",
+    "7972": "MIXED_OR_UNSPECIFIED_PAINT",
+    "7973": "MIXED_OR_UNSPECIFIED_PAINT",
+    "8011": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "8012": "MIXED_OR_UNSPECIFIED_PAINT",
+    "8050": "MIXED_OR_UNSPECIFIED_PAINT",
+    "8051": "MIXED_OR_UNSPECIFIED_PAINT",
+    "8103": "MIXED_OR_UNSPECIFIED_PAINT",
+    "8104": "MIXED_OR_UNSPECIFIED_PAINT",
+    "8148": "MIXED_OR_UNSPECIFIED_PAINT",
+    "8149": "MIXED_OR_UNSPECIFIED_PAINT",
+    "8189": "MIXED_OR_UNSPECIFIED_PAINT",
+    "8190": "MIXED_OR_UNSPECIFIED_PAINT",
+    "8244": "MIXED_OR_UNSPECIFIED_PAINT",
+    "8245": "MIXED_OR_UNSPECIFIED_PAINT",
+    "8297": "MIXED_OR_UNSPECIFIED_PAINT",
+    "8298": "MIXED_OR_UNSPECIFIED_PAINT",
+    "8338": "MIXED_OR_UNSPECIFIED_PAINT",
+    "8339": "MIXED_OR_UNSPECIFIED_PAINT",
+    "8379": "MIXED_OR_UNSPECIFIED_PAINT",
+    "8380": "MIXED_OR_UNSPECIFIED_PAINT",
+    "8432": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "8433": "MIXED_OR_UNSPECIFIED_PAINT",
+    "8439": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "8440": "MIXED_OR_UNSPECIFIED_PAINT",
+    "8446": "UNCONFIRMED_PROJECTION",
+    "8447": "MIXED_OR_UNSPECIFIED_PAINT",
+    "8453": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "8460": "MIXED_OR_UNSPECIFIED_PAINT",
+    "8461": "MIXED_OR_UNSPECIFIED_PAINT",
+    "8467": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "8474": "MIXED_OR_UNSPECIFIED_PAINT",
+    "8475": "MIXED_OR_UNSPECIFIED_PAINT",
+    "8525": "MIXED_OR_UNSPECIFIED_PAINT",
+    "8526": "MIXED_OR_UNSPECIFIED_PAINT",
+    "8574": "MIXED_OR_UNSPECIFIED_PAINT",
+    "8575": "MIXED_OR_UNSPECIFIED_PAINT",
+    "8609": "MIXED_OR_UNSPECIFIED_PAINT",
+    "8610": "MIXED_OR_UNSPECIFIED_PAINT",
+    "8644": "MIXED_OR_UNSPECIFIED_PAINT",
+    "8645": "MIXED_OR_UNSPECIFIED_PAINT",
+    "8693": "MIXED_OR_UNSPECIFIED_PAINT",
+    "8694": "MIXED_OR_UNSPECIFIED_PAINT",
+    "8740": "MIXED_OR_UNSPECIFIED_PAINT",
+    "8741": "MIXED_OR_UNSPECIFIED_PAINT",
+    "8797": "MIXED_OR_UNSPECIFIED_PAINT",
+    "8798": "MIXED_OR_UNSPECIFIED_PAINT",
+    "8860": "MIXED_OR_UNSPECIFIED_PAINT",
+    "8861": "MIXED_OR_UNSPECIFIED_PAINT",
+    "8901": "MIXED_OR_UNSPECIFIED_PAINT",
+    "8902": "MIXED_OR_UNSPECIFIED_PAINT",
+    "8966": "MIXED_OR_UNSPECIFIED_PAINT",
+    "8967": "MIXED_OR_UNSPECIFIED_PAINT",
+    "9011": "MIXED_OR_UNSPECIFIED_PAINT",
+    "9012": "MIXED_OR_UNSPECIFIED_PAINT",
+    "9084": "MIXED_OR_UNSPECIFIED_PAINT",
+    "9085": "MIXED_OR_UNSPECIFIED_PAINT",
+    "9091": "MIXED_OR_UNSPECIFIED_PAINT",
+    "9092": "MIXED_OR_UNSPECIFIED_PAINT",
+    "9098": "UNCONFIRMED_PROJECTION",
+    "9099": "UNCONFIRMED_PROJECTION",
+    "9156": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "9170": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "9177": "MIXED_OR_UNSPECIFIED_PAINT",
+    "9178": "MIXED_OR_UNSPECIFIED_PAINT",
+    "9184": "MIXED_OR_UNSPECIFIED_PAINT",
+    "9185": "MIXED_OR_UNSPECIFIED_PAINT",
+    "9191": "MIXED_OR_UNSPECIFIED_PAINT",
+    "9192": "MIXED_OR_UNSPECIFIED_PAINT",
+    "9236": "MIXED_OR_UNSPECIFIED_PAINT",
+    "9237": "MIXED_OR_UNSPECIFIED_PAINT",
+    "9293": "MIXED_OR_UNSPECIFIED_PAINT",
+    "9294": "MIXED_OR_UNSPECIFIED_PAINT",
+    "930000004": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "930000005": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "930000008": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "930000010": "MIXED_OR_UNSPECIFIED_PAINT",
+    "930000012": "MIXED_OR_UNSPECIFIED_PAINT",
+    "930000014": "MIXED_OR_UNSPECIFIED_PAINT",
+    "930000028": "PRESERVE_SHOULDER_OR_OTHER_NONROAD_BOUNDARY",
+    "9354": "MIXED_OR_UNSPECIFIED_PAINT",
+    "9355": "MIXED_OR_UNSPECIFIED_PAINT",
+    "9397": "UNCONFIRMED_PROJECTION",
+    "9398": "UNCONFIRMED_PROJECTION",
+    "9460": "UNCONFIRMED_PROJECTION",
+    "9461": "UNCONFIRMED_PROJECTION",
+    "9531": "UNCONFIRMED_PROJECTION",
+    "9532": "UNCONFIRMED_PROJECTION",
+    "9604": "UNCONFIRMED_PROJECTION",
+    "9605": "UNCONFIRMED_PROJECTION",
+    "9667": "UNCONFIRMED_PROJECTION",
+    "9668": "UNCONFIRMED_PROJECTION",
+    "9736": "UNCONFIRMED_PROJECTION",
+    "9737": "UNCONFIRMED_PROJECTION",
+    "9805": "MIXED_OR_UNSPECIFIED_PAINT",
+    "9806": "MIXED_OR_UNSPECIFIED_PAINT",
+    "9874": "UNCONFIRMED_PROJECTION",
+    "9875": "UNCONFIRMED_PROJECTION",
+    "9943": "UNCONFIRMED_PROJECTION",
+    "9944": "UNCONFIRMED_PROJECTION",
+    "9988": "UNCONFIRMED_PROJECTION",
+    "9989": "UNCONFIRMED_PROJECTION"
+  },
+  "source_v4_sha256": "ccddb416058845e1019549eeda3ceb8d673c1bdc7ca894ce1c38ec3124fffa4a",
+  "way_updates": {
+    "10145": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "10159": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "10173": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "10174": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "10188": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "10293": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "10294": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "10300": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "10307": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "10308": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "10330": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "10331": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "10353": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "10354": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "10360": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "10367": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "10368": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "10392": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "10393": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "10417": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "10418": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "10448": {
+      "before": {},
+      "reason": "EXPLICIT_ROUNDABOUT_NO_CHANGE_POLICY",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no"
+      }
+    },
+    "10449": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "10479": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "10480": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "10486": {
+      "before": {},
+      "reason": "EXPLICIT_ROUNDABOUT_NO_CHANGE_POLICY",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no"
+      }
+    },
+    "10487": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "10524": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "1056": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "11337": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "11338": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "11366": {
+      "before": {},
+      "reason": "EXPLICIT_ROUNDABOUT_NO_CHANGE_POLICY",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no"
+      }
+    },
+    "11367": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "11395": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "11396": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "11402": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "11455": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "11456": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid_solid",
+        "type": "line_thin"
+      }
+    },
+    "11678": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "11741": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "11742": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "1176": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "11808": {
+      "before": {},
+      "reason": "EXPLICIT_ROUNDABOUT_NO_CHANGE_POLICY",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no"
+      }
+    },
+    "11809": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "11875": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "11876": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "11914": {
+      "before": {},
+      "reason": "EXPLICIT_ROUNDABOUT_NO_CHANGE_POLICY",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no"
+      }
+    },
+    "11915": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "11953": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "11954": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "11960": {
+      "before": {},
+      "reason": "EXPLICIT_ROUNDABOUT_NO_CHANGE_POLICY",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no"
+      }
+    },
+    "11961": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "11998": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "12030": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid_solid",
+        "type": "line_thin"
+      }
+    },
+    "12047": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid_solid",
+        "type": "line_thin"
+      }
+    },
+    "12065": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "12072": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "12080": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "12106": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "12164": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "12381": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "12382": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "12388": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "12395": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "12396": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "12422": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "12423": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "12449": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "12450": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "12456": {
+      "before": {},
+      "reason": "EXPLICIT_ROUNDABOUT_NO_CHANGE_POLICY",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no"
+      }
+    },
+    "12457": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "12516": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "12569": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "12570": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "12577": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "12583": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "12584": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "12620": {
+      "before": {},
+      "reason": "EXPLICIT_ROUNDABOUT_NO_CHANGE_POLICY",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no"
+      }
+    },
+    "12621": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "13078": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "13146": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "13212": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "13278": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "1593": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "1607": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "1621": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "1635": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "1649": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "1663": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "1677": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "1691": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "1704": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "1705": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "1715": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "1716": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "1726": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "1727": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "1735": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "1736": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "1744": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "1745": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "1751": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "1752": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "1759": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "1767": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "1776": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "1777": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "1783": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "1784": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "1791": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid_solid",
+        "type": "line_thin"
+      }
+    },
+    "1798": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid_solid",
+        "type": "line_thin"
+      }
+    },
+    "1805": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid_solid",
+        "type": "line_thin"
+      }
+    },
+    "1812": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid_solid",
+        "type": "line_thin"
+      }
+    },
+    "1819": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid_solid",
+        "type": "line_thin"
+      }
+    },
+    "1826": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid_solid",
+        "type": "line_thin"
+      }
+    },
+    "1833": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid_solid",
+        "type": "line_thin"
+      }
+    },
+    "1988": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid_solid",
+        "type": "line_thin"
+      }
+    },
+    "2141": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid_solid",
+        "type": "line_thin"
+      }
+    },
+    "2148": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid_solid",
+        "type": "line_thin"
+      }
+    },
+    "2155": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid_solid",
+        "type": "line_thin"
+      }
+    },
+    "2162": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid_solid",
+        "type": "line_thin"
+      }
+    },
+    "2169": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid_solid",
+        "type": "line_thin"
+      }
+    },
+    "2248": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid_solid",
+        "type": "line_thin"
+      }
+    },
+    "2325": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid_solid",
+        "type": "line_thin"
+      }
+    },
+    "2332": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid_solid",
+        "type": "line_thin"
+      }
+    },
+    "2339": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "2347": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "2413": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "2427": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "2441": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "2455": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "2469": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "2483": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "2497": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "2511": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "2524": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "2525": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "2533": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "2534": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "2542": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "2543": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "2549": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "2550": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "2556": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "2557": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "2563": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "2564": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "2570": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "2571": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "2577": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "2578": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "2584": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "2585": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "2591": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "2592": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "2599": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid_solid",
+        "type": "line_thin"
+      }
+    },
+    "2640": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid_solid",
+        "type": "line_thin"
+      }
+    },
+    "2681": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid_solid",
+        "type": "line_thin"
+      }
+    },
+    "2688": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid_solid",
+        "type": "line_thin"
+      }
+    },
+    "2695": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid_solid",
+        "type": "line_thin"
+      }
+    },
+    "2702": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid_solid",
+        "type": "line_thin"
+      }
+    },
+    "2709": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "2723": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "2729": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "2730": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "2736": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "2737": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "2744": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "2751": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "2772": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "2779": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "2786": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "2793": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "2800": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "2807": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "2851": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "2857": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "2865": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "3009": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "3010": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid_solid",
+        "type": "line_thin"
+      }
+    },
+    "3016": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "3017": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid_solid",
+        "type": "line_thin"
+      }
+    },
+    "3023": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "3024": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid_solid",
+        "type": "line_thin"
+      }
+    },
+    "3030": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "3031": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid_solid",
+        "type": "line_thin"
+      }
+    },
+    "3037": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "3225": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "3411": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "3599": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "3800": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid_solid",
+        "type": "line_thin"
+      }
+    },
+    "3813": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "4052": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "4053": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "4291": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "4530": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "4531": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "4797": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "4885": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "4971": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "5057": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "5142": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid_solid",
+        "type": "line_thin"
+      }
+    },
+    "5149": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid_solid",
+        "type": "line_thin"
+      }
+    },
+    "5156": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid_solid",
+        "type": "line_thin"
+      }
+    },
+    "5163": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid_solid",
+        "type": "line_thin"
+      }
+    },
+    "5170": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid_solid",
+        "type": "line_thin"
+      }
+    },
+    "5177": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid_solid",
+        "type": "line_thin"
+      }
+    },
+    "5446": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "5453": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "5460": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "5467": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "5474": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "5481": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "5488": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "5495": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "5727": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "7196": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "7197": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "9149": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "9150": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "9163": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "9164": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "930000003": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "930000007": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "930000011": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "930000015": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "dashed",
+        "type": "line_thin"
+      }
+    },
+    "930000026": {
+      "before": {},
+      "reason": "UNIFORM_RUNTIME_AND_FULL_OPENDRIVE_SECTION",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no",
+        "subtype": "solid",
+        "type": "line_thin"
+      }
+    },
+    "9667": {
+      "before": {},
+      "reason": "EXPLICIT_ROUNDABOUT_NO_CHANGE_POLICY",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no"
+      }
+    },
+    "9668": {
+      "before": {},
+      "reason": "EXPLICIT_ROUNDABOUT_NO_CHANGE_POLICY",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no"
+      }
+    },
+    "9736": {
+      "before": {},
+      "reason": "EXPLICIT_ROUNDABOUT_NO_CHANGE_POLICY",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no"
+      }
+    },
+    "9737": {
+      "before": {},
+      "reason": "EXPLICIT_ROUNDABOUT_NO_CHANGE_POLICY",
+      "set": {
+        "lane_change": "no",
+        "lane_change:left": "no",
+        "lane_change:right": "no"
+      }
+    }
+  }
+}

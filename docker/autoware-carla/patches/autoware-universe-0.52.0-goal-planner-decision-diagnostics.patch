@@ -1,0 +1,185 @@
+diff --git a/planning/behavior_path_planner/autoware_behavior_path_goal_planner_module/src/decision_state.cpp b/planning/behavior_path_planner/autoware_behavior_path_goal_planner_module/src/decision_state.cpp
+index 6359af3..f11c892 100644
+--- a/planning/behavior_path_planner/autoware_behavior_path_goal_planner_module/src/decision_state.cpp
++++ b/planning/behavior_path_planner/autoware_behavior_path_goal_planner_module/src/decision_state.cpp
+@@ -83,12 +83,14 @@ PathDecisionState PathDecisionStateController::get_next_state(
+ 
+   // while upstream module path has stopline, goal_planner remains NOT_DECIDED
+   if (upstream_module_has_stopline) {
++    RCLCPP_INFO(logger_, "GP_DIAG decision=not_decided reason=upstream_stopline");
+     next_state.state = PathDecisionState::DecisionKind::NOT_DECIDED;
+     return next_state;
+   }
+ 
+   // if path is not safe, not decided
+   if (!pull_over_path_opt) {
++    RCLCPP_INFO(logger_, "GP_DIAG decision=not_decided reason=no_selected_path");
+     next_state.state = PathDecisionState::DecisionKind::NOT_DECIDED;
+     return next_state;
+   }
+@@ -97,6 +99,9 @@ PathDecisionState PathDecisionStateController::get_next_state(
+   // If it is dangerous against dynamic objects before approval, do not determine the path.
+   // This eliminates a unsafe path to be approved
+   if (!next_state.is_stable_safe) {
++    RCLCPP_INFO(
++      logger_, "GP_DIAG decision=not_decided reason=safety_not_stable current_safe=%d dynamic=%zu",
++      is_current_safe, dynamic_target_objects.objects.size());
+     RCLCPP_DEBUG(
+       logger_,
+       "[DecidingPathStatus]: NOT_DECIDED. path is not safe against dynamic objects before "
+@@ -116,6 +121,7 @@ PathDecisionState PathDecisionStateController::get_next_state(
+   if (!goal_searcher.isSafeGoalWithMarginScaleFactor(
+         modified_goal, hysteresis_factor, occupancy_grid_map, planner_data,
+         static_target_objects)) {
++    RCLCPP_INFO(logger_, "GP_DIAG decision=not_decided reason=goal_margin_check");
+     if (is_deciding) {
+       RCLCPP_INFO(logger_, "[DecidingPathStatus]: DECIDING->NOT_DECIDED. goal is not safe");
+     }
+@@ -135,6 +141,7 @@ PathDecisionState PathDecisionStateController::get_next_state(
+         /*extract_static_objects=*/false, parameters.maximum_deceleration,
+         parameters.object_recognition_collision_check_max_extra_stopping_margin,
+         parameters.collision_check_outer_margin_factor, ego_polygons_expanded, true)) {
++    RCLCPP_INFO(logger_, "GP_DIAG decision=not_decided reason=path_object_collision");
+     if (is_deciding) {
+       RCLCPP_INFO(
+         logger_, "[DecidingPathStatus]: DECIDING->NOT_DECIDED. path has collision with objects");
+@@ -181,6 +188,9 @@ PathDecisionState PathDecisionStateController::get_next_state(
+     current_path.points, current_pose.position, ego_segment_idx,
+     pull_over_path.start_pose().position, start_pose_segment_idx);
+   if (dist_to_parking_start_pose > parameters.decide_path_distance) {
++    RCLCPP_INFO(
++      logger_, "GP_DIAG decision=not_decided reason=start_distance start_s=%.3f threshold=%.3f",
++      dist_to_parking_start_pose, parameters.decide_path_distance);
+     next_state.state = PathDecisionState::DecisionKind::NOT_DECIDED;
+     return next_state;
+   }
+diff --git a/planning/behavior_path_planner/autoware_behavior_path_goal_planner_module/src/goal_planner_module.cpp b/planning/behavior_path_planner/autoware_behavior_path_goal_planner_module/src/goal_planner_module.cpp
+index 075d788..428e5ba 100644
+--- a/planning/behavior_path_planner/autoware_behavior_path_goal_planner_module/src/goal_planner_module.cpp
++++ b/planning/behavior_path_planner/autoware_behavior_path_goal_planner_module/src/goal_planner_module.cpp
+@@ -355,8 +355,9 @@ void LaneParkingPlanner::onTimer()
+       response_.closest_start_pose = closest_start_pose;
+     }
+     RCLCPP_INFO(
+-      getLogger(), "generated %lu pull over path candidates",
+-      response_.pull_over_path_candidates.size());
++      getLogger(), "GP_DIAG generation goals=%zu paths=%zu has_start=%d",
++      goal_candidates.size(), response_.pull_over_path_candidates.size(),
++      closest_start_pose.has_value());
+     response_.sorted_bezier_indices_opt = std::move(sorted_indices_opt);
+     response_.lane_change_state = lane_change_state_req;
+     response_.original_upstream_module_output = upstream_module_output;
+@@ -1296,6 +1297,8 @@ std::optional<PullOverPath> GoalPlannerModule::selectPullOverPath(
+     }
+   }
+ 
++  const size_t goal_safe_count = sorted_path_indices.size();
++
+   // STEP1-2: Remove paths which do not have enough distance
+   const double prev_path_front_to_goal_dist = calcSignedArcLength(
+     prev_module_output_path.points, prev_module_output_path.points.front().point.pose.position,
+@@ -1322,6 +1325,8 @@ std::optional<PullOverPath> GoalPlannerModule::selectPullOverPath(
+       }),
+     sorted_path_indices.end());
+ 
++  const size_t distance_ok_count = sorted_path_indices.size();
++
+   // STEP1-3: Filter by lateral acceleration near start pose
+   const double velocity_for_filtering =
+     std::max(planner_data_->self_odometry->twist.twist.linear.x, parameters_.pull_over_velocity);
+@@ -1347,6 +1352,8 @@ std::optional<PullOverPath> GoalPlannerModule::selectPullOverPath(
+   // possible
+   const double collision_check_margin =
+     parameters_.object_recognition_collision_check_hard_margins.back();
++  size_t object_rejections = 0;
++  size_t grid_rejections = 0;
+   for (const size_t i : sorted_path_indices) {
+     const auto & path = pull_over_path_candidates[i];
+     const PathWithLaneId & parking_path = path.parking_path();
+@@ -1358,15 +1365,29 @@ std::optional<PullOverPath> GoalPlannerModule::selectPullOverPath(
+           parameters_.object_recognition_collision_check_max_extra_stopping_margin,
+           parameters_.collision_check_outer_margin_factor, debug_data_.ego_polygons_expanded,
+           true)) {
++      ++object_rejections;
+       continue;
+     }
+     if (
+       parameters_.use_occupancy_grid_for_path_collision_check &&
+       checkOccupancyGridCollision(parking_path, occupancy_grid_map_)) {
++      ++grid_rejections;
+       continue;
+     }
++    RCLCPP_INFO(
++      getLogger(),
++      "GP_DIAG selected path=%zu goal=%ld start_xy=(%.3f,%.3f) goal_xy=(%.3f,%.3f)",
++      path.id(), static_cast<long>(path.goal_id()), path.start_pose().position.x,
++      path.start_pose().position.y, path.modified_goal_pose().position.x,
++      path.modified_goal_pose().position.y);
+     return path;
+   }
++  RCLCPP_INFO(
++    getLogger(),
++    "GP_DIAG no_selected_path input=%zu goal_safe=%zu distance_ok=%zu lateral_ok=%zu "
++    "object_rejections=%zu grid_rejections=%zu",
++    pull_over_path_candidates.size(), goal_safe_count, distance_ok_count,
++    sorted_path_indices.size(), object_rejections, grid_rejections);
+   return {};
+ }
+ 
+@@ -1590,6 +1611,11 @@ BehaviorModuleOutput GoalPlannerModule::planPullOver(PullOverContextData & conte
+       : !context_data.pull_over_path_opt                                     ? "no static safe path"
+       : !is_stable_safe                                                      ? "dynamic object risk"
+                                                                              : "too far goal";
++    RCLCPP_INFO(
++      getLogger(), "GP_DIAG output=stop decision=%d detail=%s goals=%zu paths=%zu selected=%d",
++      static_cast<int>(current_state.state), detail.c_str(), goal_candidates_.size(),
++      context_data.lane_parking_response.pull_over_path_candidates.size(),
++      context_data.pull_over_path_opt.has_value());
+     auto stop_output = planPullOverAsCandidate(context_data, detail);
+     const bool started_deceleration_for_blinker =
+       blinker_before_pull_over_ &&
+@@ -1605,6 +1631,7 @@ BehaviorModuleOutput GoalPlannerModule::planPullOver(PullOverContextData & conte
+     return stop_output;
+   }
+ 
++  RCLCPP_INFO(getLogger(), "GP_DIAG output=decided");
+   auto decided_output = planPullOverAsOutput(context_data);
+   setTurnSignalInfo(context_data, decided_output);
+   return decided_output;
+@@ -2253,12 +2280,16 @@ bool GoalPlannerModule::hasEnoughDistance(
+   const double eps_vel = 0.01;
+   const bool is_stopped = std::abs(current_vel) < eps_vel;
+   if (is_separated_path && is_stopped && distance_to_start < distance_to_restart) {
++    RCLCPP_INFO_THROTTLE(
++      getLogger(), *clock_, 200, "GP_DIAG restart_distance start_s=%.3f required_m=%.3f",
++      distance_to_start, distance_to_restart);
+     return false;
+   }
+ 
+   const auto current_to_stop_distance = calcFeasibleDecelDistance(
+     planner_data_, parameters_.maximum_deceleration, parameters_.maximum_jerk, 0.0);
+   if (!current_to_stop_distance) {
++    RCLCPP_INFO_THROTTLE(getLogger(), *clock_, 200, "GP_DIAG deceleration_solution_unavailable");
+     return false;
+   }
+ 
+@@ -2272,6 +2303,11 @@ bool GoalPlannerModule::hasEnoughDistance(
+   const bool is_low_velocity = std::abs(current_vel) < parameters_.low_velocity_threshold;
+   const double buffer = is_low_velocity ? parameters_.stopping_distance_buffer : 0.0;
+   if (distance_to_start + buffer < *current_to_stop_distance) {
++    RCLCPP_INFO_THROTTLE(
++      getLogger(), *clock_, 200,
++      "GP_DIAG %s start_s=%.3f stop_m=%.3f buffer_m=%.3f ego_v=%.3f",
++      distance_to_start < 0.0 ? "start_behind_ego" : "insufficient_braking_distance",
++      distance_to_start, *current_to_stop_distance, buffer, current_vel);
+     return false;
+   }
+ 
+@@ -2583,6 +2619,7 @@ std::pair<bool, utils::path_safety_checker::CollisionCheckDebugMap> GoalPlannerM
+   CollisionCheckDebugMap collision_check{};
+ 
+   if (!found_pull_over_path || !pull_over_path_opt) {
++    RCLCPP_INFO(getLogger(), "GP_DIAG safety=false reason=no_current_path");
+     return {false, collision_check};
+   }
+   const auto & pull_over_path = pull_over_path_opt.value();
