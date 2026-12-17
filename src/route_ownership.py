@@ -604,6 +604,14 @@ class RouteOwnership:
                 (not record.get('observed_uuid') or new==record['observed_uuid']) and
                 self._native_point_goal_identity(record,msg,self.settings()))
             if record['action']=='change':matched=matched and record.get('source_uuid')==m.get('active_uuid')
+            if (not matched and exact_header and bool(msg.segments) and new!=record.get('source_uuid')
+                    and not record.get('observed_uuid') and (expected is None or expected==sections)
+                    and all(p.primitive_type=='lane' for v in msg.segments for p in (v.preferred_primitive,*v.primitives))
+                    and record['action']=='set' and record.get('point_goal_modification_allowed') is True):
+                # Close to the pickup the planner can nudge the Goal before this depth-1 topic
+                # shows the original. Our own request stamp still identifies the Route.
+                matched=self._goal_nudged(record['point_goal_request'],msg.goal_pose)
+                if matched:record.pop('point_goal_identity_error',None)
         if not matched and self._early_goal_refinement(s,record,msg,new,sections):matched=True
         if not matched:
             j['last_rejected_observation']=dict(route=_plain(msg),identity_error='UNAPPROVED_PICKUP_ROUTE')

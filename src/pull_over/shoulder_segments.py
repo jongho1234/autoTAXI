@@ -217,6 +217,16 @@ class ShoulderMap:
             total += self.rows[lid]['length_m']
         return total
 
+    def at_station(self, lanelet_id, station):
+        """Centreline point this many metres into a shoulder, None beyond its end."""
+        line = self.rows[str(lanelet_id)]['centre']
+        for a, b in zip(line, line[1:]):
+            length = math.dist(a[:2], b[:2])
+            if length > 1e-9 and station <= length:
+                return tuple(a[i]+(b[i]-a[i])*max(0., station)/length for i in range(3))
+            station -= length
+        return None
+
     def along(self, lanelet_id, point):
         """(offset from the shoulder centreline, distance along it) of a point, in metres."""
         best, station = (math.inf, 0.), 0.

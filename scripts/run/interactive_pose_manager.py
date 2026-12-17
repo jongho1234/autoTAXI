@@ -903,6 +903,17 @@ class InteractivePoseManager(Node):
                 # And one 2.2 m short of it, for someone standing within the door swing.
                 short=(level[0]-2.2*math.cos(yaw),level[1]-2.2*math.sin(yaw),level[2])
                 options+=list(catalog.candidates(short,50.,scope,cancel,deadline))
+        # Pulling over needs about 20 m of shoulder before the stop. Less, and the
+        # Goal Planner finds no path and the car waits on the road for ever.
+        run_in=20.;shoulders=sites.shoulders
+        for lid in sorted({str(c.lanelet_id) for c in options}):
+            before=shoulders.shoulder_before(lid)
+            if before<run_in:
+                reachable=shoulders.at_station(lid,run_in+.3-before)
+                if reachable is not None:
+                    options+=list(catalog.candidates(reachable,50.,scope,cancel,deadline))
+        options=[c for c in options if run_in<=shoulders.shoulder_before(str(c.lanelet_id))
+                 +shoulders.along(c.lanelet_id,c.rear_axle_pose[:2])[1]]
         def clear_of_passenger(c):
             # Someone waiting on the shoulder itself: stop 2 m short, never beside or past them.
             x,y,_,yaw=c.rear_axle_pose
