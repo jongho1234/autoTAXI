@@ -159,7 +159,7 @@ flowchart TB
 
 | 구분 | 결과 |
 |---|---|
-| 단위 테스트 (Python) | 602 통과, 2 예상된 실패(알려진 결함) |
+| 단위 테스트 (Python) | 604 통과, 2 예상된 실패(알려진 결함) |
 | C++ 테스트 (차선 변경, RViz 패널) | 통과 |
 | 통합 테스트 (CARLA 주행) | 9개 항목 중 8개 PASS, 시나리오 4는 2회 중 1회 FAIL. 충돌 0회 |
 
@@ -202,6 +202,7 @@ autoTAXI/
 ├── docker/                      Autoware 실행 이미지
 ├── tests/                       단위·통합 테스트
 ├── validation/                  검토한 시험 결과
+├── taxi                         켜기·끄기 명령
 ├── docs/                        기술 문서 (archive/는 이전 기록)
 └── 실행방법.md                  조작과 시연 순서
 ```
@@ -271,21 +272,15 @@ docker create --name carla_0915 --init --gpus all --privileged --network host \
 ### 실행
 
 ```bash
-AUTOWARE_MAP_ROOT="$HOME/autoware_data/maps" CARLA_RENDER_MODE=gui \
-INTERACTIVE_MAP=Town03 TOWN03_MAP_VARIANT=corrected_v4 INTERACTIVE_SIGNAL_MODE=carla \
-EGO_VEHICLE_MODEL=vehicle.ford.crown INTERACTIVE_LOCALIZATION_MODE=carla_ground_truth \
-./scripts/run/interactive_persistent_demo_v4.sh start
+./taxi          # 켜기
+./taxi 상태     # 상태 보기
+./taxi 정지     # 차만 세우기
+./taxi 끄기     # 전체 종료
 ```
 
 첫 실행은 `third_party/v4_overlays`와 RViz 패널을 빌드하느라 오래 걸립니다. 이때 인터넷이 필요합니다. 다음부터는 약 3분입니다.
 
-```bash
-./scripts/run/interactive_persistent_demo_v4.sh status   # 상태
-./scripts/run/interactive_persistent_demo_v4.sh hold     # 차만 세우기
-./scripts/run/interactive_persistent_demo_v4.sh stop     # 전체 종료
-```
-
-코드나 설정은 반드시 `stop`한 뒤에 고치세요. 켜진 상태에서 고치면 무결성 검사 때문에 이후 명령이 실패합니다.
+코드나 설정은 반드시 `./taxi 끄기`를 한 뒤에 고치세요. 켜진 상태에서 고치면 무결성 검사 때문에 이후 명령이 실패합니다.
 
 조작과 시연 순서는 [실행방법.md](실행방법.md), 오류 해결은 [docs/troubleshooting.md](docs/troubleshooting.md)에 있습니다.
 

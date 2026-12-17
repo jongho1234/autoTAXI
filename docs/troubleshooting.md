@@ -3,7 +3,7 @@
 로그는 `logs/interactive-persistent-current/`에 있습니다. 먼저 상태를 확인하세요.
 
 ```bash
-./scripts/run/interactive_persistent_demo_v4.sh status
+./taxi 상태
 ./scripts/test/run_integration_tests.sh startup   # 노드, 토픽, 지도, LiDAR, CenterPoint 점검
 ```
 
@@ -31,7 +31,7 @@
 | 시나리오 차량 일부가 늦게 나타남 | 내 차와 가까운 자리는 비워 두고 기다림 | 정상입니다. 자리가 비면 배치됩니다 |
 | 비가 그쳤는데 출발하지 않음 | 정상 판정에는 강수뿐 아니라 노면 젖음, 구름도 포함됨 | `./scripts/run/weather_control.sh clear` |
 | 교차로 안에서 비 때문에 멈춘 뒤 출발하지 못함 | 우회전 직전 강우의 알려진 한계 | 시작 위치를 다시 지정 |
-| `stop`을 눌렀더니 전부 꺼짐 | `stop`은 세션 전체 종료 | 차만 세울 때는 `hold` |
+| `taxi 끄기`를 했더니 전부 꺼짐 | `끄기`는 세션 전체 종료 | 차만 세울 때는 `taxi 정지` |
 
 ## 테스트
 
