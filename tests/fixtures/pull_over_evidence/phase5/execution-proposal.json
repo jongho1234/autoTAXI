@@ -1,0 +1,19 @@
+{
+  "request_id": "phase5-disabled",
+  "candidate_id": "SH-10204921",
+  "state": "PREPARED_DISABLED",
+  "execution_authorized": false,
+  "executor": "shared Drive/STOP Coordinator only; no independent ROS mode call",
+  "map_sha256": "deb678435d74ba6a83031f9ee9833ed45499ee7186a25505fb83a5a7b734c4dd",
+  "vehicle_config_sha256": "127157d232d3aef87d75a404eeb406e1d9f6ae6ebbe1d40fa6e1b3397b89c78f",
+  "path_sha256": "51b167be1caad33643f60a5f4f7a929165ea4832d520f15432793ad38fd930d4",
+  "verification_scope": "isolated empty-scene, initial pose to final stop, sampled footprint with 0.15m margin",
+  "pending": [
+    "coordinator deployment and ROS adapter validation",
+    "live route acceptance",
+    "real obstacle safety",
+    "stopping legality",
+    "physical HOLD verification"
+  ],
+  "note": "Hashes identify inputs; this is not proof they match a future loaded map or scene."
+}

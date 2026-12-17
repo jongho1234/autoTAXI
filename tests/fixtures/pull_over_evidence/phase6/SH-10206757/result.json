@@ -1,0 +1,18 @@
+{
+  "domain": 83,
+  "live_domain": 37,
+  "process_exit": null,
+  "received": {
+    "output": 27,
+    "goal_candidate": 27
+  },
+  "obstacles": "synthetic empty, real safety NOT_PROVEN",
+  "route_lanelets": [
+    2246
+  ],
+  "allow_modification": true,
+  "goal_variant": "shoulder",
+  "map_sha256": "deb678435d74ba6a83031f9ee9833ed45499ee7186a25505fb83a5a7b734c4dd",
+  "vehicle_sha256": "127157d232d3aef87d75a404eeb406e1d9f6ae6ebbe1d40fa6e1b3397b89c78f",
+  "parameters_sha256": "e19065a862c1918f5d312693d448bc08f8fcc88bfcf8b84fb9ff6ddc5108d5ce"
+}

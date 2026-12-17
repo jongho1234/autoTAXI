@@ -1,0 +1,28 @@
+{
+  "source_sha256": "deb678435d74ba6a83031f9ee9833ed45499ee7186a25505fb83a5a7b734c4dd",
+  "output_sha256": "2de16b00f6f063f646dff92655cca57fd2712a44a8f4351c60f83230ebdfe868",
+  "added_ways": [
+    941000001,
+    941000002
+  ],
+  "added_lanelet": 941000003,
+  "nodes_added": 0,
+  "nodes_moved": 0,
+  "reused_boundary_nodes": [
+    [
+      "11230",
+      "2867"
+    ],
+    [
+      "11229",
+      "2866"
+    ]
+  ],
+  "physical_road": "CARLA81/-2",
+  "direct_following": false,
+  "chain": [
+    11231,
+    941000003,
+    3008
+  ]
+}

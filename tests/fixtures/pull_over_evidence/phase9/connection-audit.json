@@ -1,0 +1,1066 @@
+{
+  "map": "Carla/Maps/Town03_Opt",
+  "map_sha256": "deb678435d74ba6a83031f9ee9833ed45499ee7186a25505fb83a5a7b734c4dd",
+  "xodr_sha256": "abf177bcd9b66cfefb7ac4919f6456815f1384f4229f1343c8a6a90bbb7713c9",
+  "lanelets": {
+    "2812": {
+      "attributes": {
+        "speed_limit": "60 km/h",
+        "subtype": "road",
+        "type": "lanelet"
+      },
+      "following": [
+        11231
+      ],
+      "samples": [
+        {
+          "lanelet": [
+            136.60187091842522,
+            -58.91749926482429,
+            -0.0017370125278830528
+          ],
+          "carla": {
+            "road": 51,
+            "lane": -1,
+            "section": 0,
+            "s": 0.13380809128286453,
+            "ros": [
+              136.60202026367188,
+              -58.97557830810547,
+              0.0
+            ],
+            "yaw_ros": -3.1390197736606678,
+            "width": 3.5,
+            "lane_type": "Driving",
+            "is_junction": false,
+            "junction_id": -1,
+            "left": "Solid",
+            "right": "NONE",
+            "lane_change": "NONE"
+          }
+        },
+        {
+          "lanelet": [
+            121.14207384891714,
+            -58.95726453876504,
+            -0.0014437492936849594
+          ],
+          "carla": {
+            "road": 52,
+            "lane": -1,
+            "section": 0,
+            "s": 15.21364688873293,
+            "ros": [
+              121.14222717285156,
+              -59.015350341796875,
+              0.0
+            ],
+            "yaw_ros": -3.1390197736606678,
+            "width": 3.5,
+            "lane_type": "Driving",
+            "is_junction": false,
+            "junction_id": -1,
+            "left": "Solid",
+            "right": "Solid",
+            "lane_change": "NONE"
+          }
+        },
+        {
+          "lanelet": [
+            105.6822767794879,
+            -58.99702925983422,
+            -0.0011504865251481533
+          ],
+          "carla": {
+            "road": 1431,
+            "lane": -1,
+            "section": 0,
+            "s": 0.10380168259145828,
+            "ros": [
+              105.68212890625,
+              -59.05512619018555,
+              0.0
+            ],
+            "yaw_ros": 3.1441650008867006,
+            "width": 3.5,
+            "lane_type": "Driving",
+            "is_junction": true,
+            "junction_id": 1427,
+            "left": "Solid",
+            "right": "Solid",
+            "lane_change": "NONE"
+          }
+        }
+      ]
+    },
+    "11231": {
+      "attributes": {
+        "speed_limit": "60 km/h",
+        "subtype": "road",
+        "type": "lanelet"
+      },
+      "following": [],
+      "samples": [
+        {
+          "lanelet": [
+            105.6822767794879,
+            -58.99702925983422,
+            -0.0011504865251481533
+          ],
+          "carla": {
+            "road": 1431,
+            "lane": -1,
+            "section": 0,
+            "s": 0.10380168259145828,
+            "ros": [
+              105.68212890625,
+              -59.05512619018555,
+              0.0
+            ],
+            "yaw_ros": 3.1441650008867006,
+            "width": 3.5,
+            "lane_type": "Driving",
+            "is_junction": true,
+            "junction_id": 1427,
+            "left": "Solid",
+            "right": "Solid",
+            "lane_change": "NONE"
+          }
+        },
+        {
+          "lanelet": [
+            98.34751178634323,
+            -58.17857118627908,
+            -0.0010256017558276653
+          ],
+          "carla": {
+            "road": 1431,
+            "lane": -1,
+            "section": 0,
+            "s": 8.1101765036583,
+            "ros": [
+              98.3498764038086,
+              -58.203826904296875,
+              0.0
+            ],
+            "yaw_ros": 2.8128051769952265,
+            "width": 3.5,
+            "lane_type": "Driving",
+            "is_junction": true,
+            "junction_id": 1427,
+            "left": "Solid",
+            "right": "Solid",
+            "lane_change": "NONE"
+          }
+        },
+        {
+          "lanelet": [
+            91.37134249544357,
+            -54.48141301728032,
+            -0.000888975802809
+          ],
+          "carla": {
+            "road": 81,
+            "lane": -2,
+            "section": 0,
+            "s": 0.10410396754743667,
+            "ros": [
+              91.37516021728516,
+              -54.47586441040039,
+              0.0
+            ],
+            "yaw_ros": 2.5395557944053904,
+            "width": 3.5,
+            "lane_type": "Driving",
+            "is_junction": false,
+            "junction_id": -1,
+            "left": "Solid",
+            "right": "Solid",
+            "lane_change": "NONE"
+          }
+        }
+      ]
+    },
+    "3008": {
+      "attributes": {
+        "speed_limit": "60 km/h",
+        "subtype": "road",
+        "type": "lanelet"
+      },
+      "following": [
+        2728
+      ],
+      "samples": [
+        {
+          "lanelet": [
+            90.9896914137083,
+            -54.21916843029473,
+            -0.0008812705054879189
+          ],
+          "carla": {
+            "road": 60,
+            "lane": -2,
+            "section": 0,
+            "s": 0.10367760062219711,
+            "ros": [
+              90.99348449707031,
+              -54.21360397338867,
+              0.0
+            ],
+            "yaw_ros": 2.5395557944053904,
+            "width": 3.5,
+            "lane_type": "Driving",
+            "is_junction": false,
+            "junction_id": -1,
+            "left": "Solid",
+            "right": "Solid",
+            "lane_change": "NONE"
+          }
+        },
+        {
+          "lanelet": [
+            63.810272417575334,
+            -59.409090380253126,
+            -0.0005979831330478191
+          ],
+          "carla": {
+            "road": 60,
+            "lane": -2,
+            "section": 0,
+            "s": 38.807314991950925,
+            "ros": [
+              63.880699157714844,
+              -59.30169677734375,
+              0.0
+            ],
+            "yaw_ros": -1.6256799489617402,
+            "width": 3.5,
+            "lane_type": "Driving",
+            "is_junction": false,
+            "junction_id": -1,
+            "left": "Solid",
+            "right": "Solid",
+            "lane_change": "NONE"
+          }
+        },
+        {
+          "lanelet": [
+            90.86241816851674,
+            -65.97416378263942,
+            -0.00099096167832613
+          ],
+          "carla": {
+            "road": 60,
+            "lane": -2,
+            "section": 0,
+            "s": 79.13242673873896,
+            "ros": [
+              90.9254379272461,
+              -66.0583724975586,
+              0.0
+            ],
+            "yaw_ros": 0.6423990628753711,
+            "width": 3.5,
+            "lane_type": "Driving",
+            "is_junction": false,
+            "junction_id": -1,
+            "left": "Solid",
+            "right": "Solid",
+            "lane_change": "NONE"
+          }
+        }
+      ]
+    },
+    "2323": {
+      "attributes": {
+        "speed_limit": "60 km/h",
+        "subtype": "road",
+        "type": "lanelet"
+      },
+      "following": [
+        6317,
+        6630,
+        6720
+      ],
+      "samples": [
+        {
+          "lanelet": [
+            -148.34830300967872,
+            -113.35913484055823,
+            -0.0027396068908274174
+          ],
+          "carla": {
+            "road": 1679,
+            "lane": -1,
+            "section": 0,
+            "s": 20.43563467264173,
+            "ros": [
+              -148.50473022460938,
+              -113.41395568847656,
+              0.0
+            ],
+            "yaw_ros": -1.382214028422805,
+            "width": 3.5,
+            "lane_type": "Driving",
+            "is_junction": true,
+            "junction_id": 1669,
+            "left": "SolidSolid",
+            "right": "Solid",
+            "lane_change": "NONE"
+          }
+        },
+        {
+          "lanelet": [
+            -139.43121493990017,
+            -129.89004546577513,
+            -0.002855791710317135
+          ],
+          "carla": {
+            "road": 23,
+            "lane": -1,
+            "section": 0,
+            "s": 18.01685279607771,
+            "ros": [
+              -139.55477905273438,
+              -130.02999877929688,
+              0.0
+            ],
+            "yaw_ros": -0.7509282036182802,
+            "width": 3.5,
+            "lane_type": "Driving",
+            "is_junction": false,
+            "junction_id": -1,
+            "left": "SolidSolid",
+            "right": "Solid",
+            "lane_change": "NONE"
+          }
+        },
+        {
+          "lanelet": [
+            -98.02889256489877,
+            -136.05692431376963,
+            -0.00221451697871089
+          ],
+          "carla": {
+            "road": 239,
+            "lane": -1,
+            "section": 0,
+            "s": 0.09971508383752914,
+            "ros": [
+              -98.02533721923828,
+              -136.18826293945312,
+              0.0
+            ],
+            "yaw_ros": 6.305818448019734,
+            "width": 3.5,
+            "lane_type": "Driving",
+            "is_junction": true,
+            "junction_id": 238,
+            "left": "SolidSolid",
+            "right": "Solid",
+            "lane_change": "NONE"
+          }
+        }
+      ]
+    }
+  },
+  "continuity_samples": [
+    {
+      "distance": 0.0,
+      "waypoint": {
+        "road": 81,
+        "lane": -2,
+        "section": 0,
+        "s": 0.10410396754743667,
+        "ros": [
+          91.37516021728516,
+          -54.47586441040039,
+          0.0
+        ],
+        "yaw_ros": 2.5395557944053904,
+        "width": 3.5,
+        "lane_type": "Driving",
+        "is_junction": false,
+        "junction_id": -1,
+        "left": "Solid",
+        "right": "Solid",
+        "lane_change": "NONE"
+      }
+    },
+    {
+      "distance": 0.2,
+      "waypoint": {
+        "road": 81,
+        "lane": -2,
+        "section": 0,
+        "s": 0.30410396754743446,
+        "ros": [
+          91.21031951904297,
+          -54.36259841918945,
+          0.0
+        ],
+        "yaw_ros": 2.5395557944053904,
+        "width": 3.5,
+        "lane_type": "Driving",
+        "is_junction": false,
+        "junction_id": -1,
+        "left": "Solid",
+        "right": "Solid",
+        "lane_change": "NONE"
+      }
+    },
+    {
+      "distance": 0.4,
+      "waypoint": {
+        "road": 60,
+        "lane": -2,
+        "section": 0,
+        "s": 0.040680611646298215,
+        "ros": [
+          91.04540252685547,
+          -54.24928283691406,
+          0.0
+        ],
+        "yaw_ros": 2.5395557944053904,
+        "width": 3.5,
+        "lane_type": "Driving",
+        "is_junction": false,
+        "junction_id": -1,
+        "left": "Solid",
+        "right": "Solid",
+        "lane_change": "NONE"
+      }
+    },
+    {
+      "distance": 0.6000000000000001,
+      "waypoint": {
+        "road": 60,
+        "lane": -2,
+        "section": 0,
+        "s": 0.240680611646296,
+        "ros": [
+          90.88056945800781,
+          -54.136016845703125,
+          0.0
+        ],
+        "yaw_ros": 2.5395557944053904,
+        "width": 3.5,
+        "lane_type": "Driving",
+        "is_junction": false,
+        "junction_id": -1,
+        "left": "Solid",
+        "right": "Solid",
+        "lane_change": "NONE"
+      }
+    },
+    {
+      "distance": 0.8,
+      "waypoint": {
+        "road": 60,
+        "lane": -2,
+        "section": 0,
+        "s": 0.4406806116462938,
+        "ros": [
+          90.71572875976562,
+          -54.02275085449219,
+          0.0
+        ],
+        "yaw_ros": 2.5395557944053904,
+        "width": 3.5,
+        "lane_type": "Driving",
+        "is_junction": false,
+        "junction_id": -1,
+        "left": "Solid",
+        "right": "Solid",
+        "lane_change": "NONE"
+      }
+    },
+    {
+      "distance": 1.0,
+      "waypoint": {
+        "road": 60,
+        "lane": -2,
+        "section": 0,
+        "s": 0.6406806116462915,
+        "ros": [
+          90.55089569091797,
+          -53.909488677978516,
+          0.0
+        ],
+        "yaw_ros": 2.5395557944053904,
+        "width": 3.5,
+        "lane_type": "Driving",
+        "is_junction": false,
+        "junction_id": -1,
+        "left": "Solid",
+        "right": "Solid",
+        "lane_change": "NONE"
+      }
+    },
+    {
+      "distance": 1.2000000000000002,
+      "waypoint": {
+        "road": 60,
+        "lane": -2,
+        "section": 0,
+        "s": 0.8406806116462893,
+        "ros": [
+          90.38605499267578,
+          -53.79622268676758,
+          0.0
+        ],
+        "yaw_ros": 2.5395557944053904,
+        "width": 3.5,
+        "lane_type": "Driving",
+        "is_junction": false,
+        "junction_id": -1,
+        "left": "Solid",
+        "right": "Solid",
+        "lane_change": "NONE"
+      }
+    },
+    {
+      "distance": 1.4000000000000001,
+      "waypoint": {
+        "road": 60,
+        "lane": -2,
+        "section": 0,
+        "s": 1.040680611646287,
+        "ros": [
+          90.22122192382812,
+          -53.682960510253906,
+          0.0
+        ],
+        "yaw_ros": 2.5395557944053904,
+        "width": 3.5,
+        "lane_type": "Driving",
+        "is_junction": false,
+        "junction_id": -1,
+        "left": "Solid",
+        "right": "Solid",
+        "lane_change": "NONE"
+      }
+    },
+    {
+      "distance": 1.6,
+      "waypoint": {
+        "road": 60,
+        "lane": -2,
+        "section": 0,
+        "s": 1.2406806116462847,
+        "ros": [
+          90.05638122558594,
+          -53.56969451904297,
+          0.0
+        ],
+        "yaw_ros": 2.5395557944053904,
+        "width": 3.5,
+        "lane_type": "Driving",
+        "is_junction": false,
+        "junction_id": -1,
+        "left": "Solid",
+        "right": "Solid",
+        "lane_change": "NONE"
+      }
+    }
+  ],
+  "opendrive_roads": {
+    "23": {
+      "attrs": {
+        "name": "Road 23",
+        "length": "5.9809999999999945e+1",
+        "id": "23",
+        "junction": "-1"
+      },
+      "link": "<link>\n            <predecessor elementType=\"junction\" elementId=\"1669\" />\n            <successor elementType=\"junction\" elementId=\"238\" />\n        </link>\n        ",
+      "lanes": [
+        {
+          "id": "5",
+          "type": "sidewalk",
+          "link": null
+        },
+        {
+          "id": "4",
+          "type": "shoulder",
+          "link": null
+        },
+        {
+          "id": "3",
+          "type": "shoulder",
+          "link": null
+        },
+        {
+          "id": "2",
+          "type": "parking",
+          "link": null
+        },
+        {
+          "id": "1",
+          "type": "driving",
+          "link": null
+        },
+        {
+          "id": "0",
+          "type": "none",
+          "link": null
+        },
+        {
+          "id": "-1",
+          "type": "driving",
+          "link": null
+        },
+        {
+          "id": "-2",
+          "type": "parking",
+          "link": null
+        },
+        {
+          "id": "-3",
+          "type": "shoulder",
+          "link": null
+        },
+        {
+          "id": "-4",
+          "type": "shoulder",
+          "link": null
+        },
+        {
+          "id": "-5",
+          "type": "sidewalk",
+          "link": null
+        }
+      ]
+    },
+    "51": {
+      "attrs": {
+        "name": "Road 51",
+        "length": "3.7999999999999545e-1",
+        "id": "51",
+        "junction": "-1"
+      },
+      "link": "<link>\n            <predecessor elementType=\"road\" elementId=\"50\" contactPoint=\"end\" />\n            <successor elementType=\"road\" elementId=\"52\" contactPoint=\"start\" />\n        </link>\n        ",
+      "lanes": [
+        {
+          "id": "6",
+          "type": "sidewalk",
+          "link": "<link>\n                            <predecessor id=\"7\" />\n                            <successor id=\"6\" />\n                        </link>\n                        "
+        },
+        {
+          "id": "5",
+          "type": "sidewalk",
+          "link": "<link>\n                            <predecessor id=\"6\" />\n                            <successor id=\"5\" />\n                        </link>\n                        "
+        },
+        {
+          "id": "4",
+          "type": "sidewalk",
+          "link": "<link>\n                            <predecessor id=\"5\" />\n                            <successor id=\"4\" />\n                        </link>\n                        "
+        },
+        {
+          "id": "3",
+          "type": "shoulder",
+          "link": "<link>\n                            <predecessor id=\"4\" />\n                            <successor id=\"3\" />\n                        </link>\n                        "
+        },
+        {
+          "id": "2",
+          "type": "parking",
+          "link": "<link>\n                            <predecessor id=\"3\" />\n                            <successor id=\"2\" />\n                        </link>\n                        "
+        },
+        {
+          "id": "1",
+          "type": "driving",
+          "link": "<link>\n                            <predecessor id=\"1\" />\n                            <successor id=\"1\" />\n                        </link>\n                        "
+        },
+        {
+          "id": "0",
+          "type": "none",
+          "link": null
+        },
+        {
+          "id": "-1",
+          "type": "driving",
+          "link": "<link>\n                            <predecessor id=\"-1\" />\n                            <successor id=\"-1\" />\n                        </link>\n                        "
+        },
+        {
+          "id": "-2",
+          "type": "none",
+          "link": null
+        },
+        {
+          "id": "-3",
+          "type": "parking",
+          "link": "<link>\n                            <predecessor id=\"-3\" />\n                            <successor id=\"-2\" />\n                        </link>\n                        "
+        },
+        {
+          "id": "-4",
+          "type": "shoulder",
+          "link": "<link>\n                            <predecessor id=\"-4\" />\n                            <successor id=\"-3\" />\n                        </link>\n                        "
+        },
+        {
+          "id": "-5",
+          "type": "sidewalk",
+          "link": "<link>\n                            <predecessor id=\"-5\" />\n                            <successor id=\"-4\" />\n                        </link>\n                        "
+        },
+        {
+          "id": "-6",
+          "type": "sidewalk",
+          "link": "<link>\n                            <predecessor id=\"-6\" />\n                            <successor id=\"-5\" />\n                        </link>\n                        "
+        },
+        {
+          "id": "-7",
+          "type": "sidewalk",
+          "link": "<link>\n                            <predecessor id=\"-7\" />\n                            <successor id=\"-6\" />\n                        </link>\n                        "
+        }
+      ]
+    },
+    "52": {
+      "attrs": {
+        "name": "Road 52",
+        "length": "3.0569999999999993e+1",
+        "id": "52",
+        "junction": "-1"
+      },
+      "link": "<link>\n            <predecessor elementType=\"road\" elementId=\"51\" contactPoint=\"end\" />\n            <successor elementType=\"junction\" elementId=\"1427\" />\n        </link>\n        ",
+      "lanes": [
+        {
+          "id": "6",
+          "type": "sidewalk",
+          "link": "<link>\n                            <predecessor id=\"6\" />\n                        </link>\n                        "
+        },
+        {
+          "id": "5",
+          "type": "sidewalk",
+          "link": "<link>\n                            <predecessor id=\"5\" />\n                        </link>\n                        "
+        },
+        {
+          "id": "4",
+          "type": "sidewalk",
+          "link": "<link>\n                            <predecessor id=\"4\" />\n                        </link>\n                        "
+        },
+        {
+          "id": "3",
+          "type": "shoulder",
+          "link": "<link>\n                            <predecessor id=\"3\" />\n                        </link>\n                        "
+        },
+        {
+          "id": "2",
+          "type": "parking",
+          "link": "<link>\n                            <predecessor id=\"2\" />\n                        </link>\n                        "
+        },
+        {
+          "id": "1",
+          "type": "driving",
+          "link": "<link>\n                            <predecessor id=\"1\" />\n                        </link>\n                        "
+        },
+        {
+          "id": "0",
+          "type": "none",
+          "link": null
+        },
+        {
+          "id": "-1",
+          "type": "driving",
+          "link": "<link>\n                            <predecessor id=\"-1\" />\n                        </link>\n                        "
+        },
+        {
+          "id": "-2",
+          "type": "parking",
+          "link": "<link>\n                            <predecessor id=\"-3\" />\n                        </link>\n                        "
+        },
+        {
+          "id": "-3",
+          "type": "shoulder",
+          "link": "<link>\n                            <predecessor id=\"-4\" />\n                        </link>\n                        "
+        },
+        {
+          "id": "-4",
+          "type": "sidewalk",
+          "link": "<link>\n                            <predecessor id=\"-5\" />\n                        </link>\n                        "
+        },
+        {
+          "id": "-5",
+          "type": "sidewalk",
+          "link": "<link>\n                            <predecessor id=\"-6\" />\n                        </link>\n                        "
+        },
+        {
+          "id": "-6",
+          "type": "sidewalk",
+          "link": "<link>\n                            <predecessor id=\"-7\" />\n                        </link>\n                        "
+        }
+      ]
+    },
+    "60": {
+      "attrs": {
+        "name": "Road 60",
+        "length": "7.9164340329119881e+1",
+        "id": "60",
+        "junction": "-1"
+      },
+      "link": "<link>\n            <predecessor elementType=\"road\" elementId=\"81\" contactPoint=\"end\" />\n            <successor elementType=\"road\" elementId=\"45\" contactPoint=\"start\" />\n        </link>\n        ",
+      "lanes": [
+        {
+          "id": "0",
+          "type": "none",
+          "link": null
+        },
+        {
+          "id": "-1",
+          "type": "shoulder",
+          "link": "<link>\n                            <predecessor id=\"-1\" />\n                            <successor id=\"-1\" />\n                        </link>\n                        "
+        },
+        {
+          "id": "-2",
+          "type": "driving",
+          "link": "<link>\n                            <predecessor id=\"-2\" />\n                            <successor id=\"-2\" />\n                        </link>\n                        "
+        },
+        {
+          "id": "-3",
+          "type": "parking",
+          "link": "<link>\n                            <predecessor id=\"-3\" />\n                            <successor id=\"-3\" />\n                        </link>\n                        "
+        },
+        {
+          "id": "-4",
+          "type": "shoulder",
+          "link": "<link>\n                            <predecessor id=\"-4\" />\n                            <successor id=\"-4\" />\n                        </link>\n                        "
+        },
+        {
+          "id": "-5",
+          "type": "sidewalk",
+          "link": "<link>\n                            <predecessor id=\"-5\" />\n                            <successor id=\"-5\" />\n                        </link>\n                        "
+        },
+        {
+          "id": "-6",
+          "type": "sidewalk",
+          "link": "<link>\n                            <predecessor id=\"-6\" />\n                            <successor id=\"-6\" />\n                        </link>\n                        "
+        },
+        {
+          "id": "-7",
+          "type": "sidewalk",
+          "link": "<link>\n                            <predecessor id=\"-7\" />\n                            <successor id=\"-7\" />\n                        </link>\n                        "
+        }
+      ]
+    },
+    "81": {
+      "attrs": {
+        "name": "Road 81",
+        "length": "4.6342335590115624e-1",
+        "id": "81",
+        "junction": "-1"
+      },
+      "link": "<link>\n            <predecessor elementType=\"junction\" elementId=\"1427\" />\n            <successor elementType=\"road\" elementId=\"60\" contactPoint=\"start\" />\n        </link>\n        ",
+      "lanes": [
+        {
+          "id": "0",
+          "type": "none",
+          "link": null
+        },
+        {
+          "id": "-1",
+          "type": "shoulder",
+          "link": "<link>\n                            <successor id=\"-1\" />\n                        </link>\n                        "
+        },
+        {
+          "id": "-2",
+          "type": "driving",
+          "link": "<link>\n                            <successor id=\"-2\" />\n                        </link>\n                        "
+        },
+        {
+          "id": "-3",
+          "type": "parking",
+          "link": "<link>\n                            <successor id=\"-3\" />\n                        </link>\n                        "
+        },
+        {
+          "id": "-4",
+          "type": "shoulder",
+          "link": "<link>\n                            <successor id=\"-4\" />\n                        </link>\n                        "
+        },
+        {
+          "id": "-5",
+          "type": "sidewalk",
+          "link": "<link>\n                            <successor id=\"-5\" />\n                        </link>\n                        "
+        },
+        {
+          "id": "-6",
+          "type": "sidewalk",
+          "link": "<link>\n                            <successor id=\"-6\" />\n                        </link>\n                        "
+        },
+        {
+          "id": "-7",
+          "type": "sidewalk",
+          "link": "<link>\n                            <successor id=\"-7\" />\n                        </link>\n                        "
+        }
+      ]
+    },
+    "239": {
+      "attrs": {
+        "name": "Road 239",
+        "length": "2.7746474690084405e+1",
+        "id": "239",
+        "junction": "238"
+      },
+      "link": "<link>\n            <predecessor elementType=\"road\" elementId=\"23\" contactPoint=\"end\" />\n            <successor elementType=\"road\" elementId=\"4\" contactPoint=\"end\" />\n        </link>\n        ",
+      "lanes": [
+        {
+          "id": "0",
+          "type": "none",
+          "link": null
+        },
+        {
+          "id": "-1",
+          "type": "driving",
+          "link": "<link>\n                            <predecessor id=\"-1\" />\n                            <successor id=\"2\" />\n                        </link>\n                        "
+        }
+      ]
+    },
+    "1431": {
+      "attrs": {
+        "name": "Road 1431",
+        "length": "1.6420433381065166e+1",
+        "id": "1431",
+        "junction": "1427"
+      },
+      "link": "<link>\n            <predecessor elementType=\"road\" elementId=\"52\" contactPoint=\"end\" />\n            <successor elementType=\"road\" elementId=\"81\" contactPoint=\"start\" />\n        </link>\n        ",
+      "lanes": [
+        {
+          "id": "0",
+          "type": "none",
+          "link": null
+        },
+        {
+          "id": "-1",
+          "type": "driving",
+          "link": "<link>\n                            <predecessor id=\"-1\" />\n                            <successor id=\"-2\" />\n                        </link>\n                        "
+        },
+        {
+          "id": "-2",
+          "type": "parking",
+          "link": "<link>\n                            <predecessor id=\"-2\" />\n                            <successor id=\"-3\" />\n                        </link>\n                        "
+        },
+        {
+          "id": "-3",
+          "type": "shoulder",
+          "link": "<link>\n                            <predecessor id=\"-3\" />\n                            <successor id=\"-4\" />\n                        </link>\n                        "
+        },
+        {
+          "id": "-4",
+          "type": "sidewalk",
+          "link": "<link>\n                            <predecessor id=\"-4\" />\n                            <successor id=\"-5\" />\n                        </link>\n                        "
+        },
+        {
+          "id": "-5",
+          "type": "sidewalk",
+          "link": "<link>\n                            <predecessor id=\"-5\" />\n                            <successor id=\"-6\" />\n                        </link>\n                        "
+        },
+        {
+          "id": "-6",
+          "type": "sidewalk",
+          "link": "<link>\n                            <predecessor id=\"-6\" />\n                            <successor id=\"-7\" />\n                        </link>\n                        "
+        }
+      ]
+    },
+    "1679": {
+      "attrs": {
+        "name": "Road 1679",
+        "length": "2.0490000000000009e+1",
+        "id": "1679",
+        "junction": "1669"
+      },
+      "link": "<link>\n            <predecessor elementType=\"road\" elementId=\"22\" contactPoint=\"end\" />\n            <successor elementType=\"road\" elementId=\"23\" contactPoint=\"start\" />\n        </link>\n        ",
+      "lanes": [
+        {
+          "id": "0",
+          "type": "none",
+          "link": null
+        },
+        {
+          "id": "-1",
+          "type": "driving",
+          "link": "<link>\n                            <predecessor id=\"-1\" />\n                            <successor id=\"-1\" />\n                        </link>\n                        "
+        },
+        {
+          "id": "-2",
+          "type": "parking",
+          "link": "<link>\n                            <predecessor id=\"-2\" />\n                            <successor id=\"-2\" />\n                        </link>\n                        "
+        },
+        {
+          "id": "-3",
+          "type": "shoulder",
+          "link": "<link>\n                            <predecessor id=\"-3\" />\n                            <successor id=\"-3\" />\n                        </link>\n                        "
+        }
+      ]
+    }
+  },
+  "counterfactual": {
+    "2812": {
+      "before_count": 2,
+      "after_hypothetical_edge_count": 281,
+      "can_reach_11231": true,
+      "targets": {
+        "1647": {
+          "before": false,
+          "hypothetical_after": false
+        },
+        "1675": {
+          "before": false,
+          "hypothetical_after": false
+        },
+        "2700": {
+          "before": false,
+          "hypothetical_after": false
+        },
+        "5175": {
+          "before": false,
+          "hypothetical_after": false
+        }
+      }
+    },
+    "2323": {
+      "before_count": 272,
+      "after_hypothetical_edge_count": 281,
+      "can_reach_11231": true,
+      "targets": {
+        "1647": {
+          "before": false,
+          "hypothetical_after": false
+        },
+        "1675": {
+          "before": false,
+          "hypothetical_after": false
+        },
+        "2700": {
+          "before": false,
+          "hypothetical_after": false
+        },
+        "5175": {
+          "before": false,
+          "hypothetical_after": false
+        }
+      }
+    }
+  },
+  "ego": [
+    {
+      "id": 119,
+      "type": "vehicle.ford.crown",
+      "speed": 9.601150452454021e-08,
+      "carla": {
+        "road": 23,
+        "lane": -1,
+        "section": 0,
+        "s": 1.8545231223106562,
+        "ros": [
+          -148.06259155273438,
+          -115.3855972290039,
+          0.0
+        ],
+        "yaw_ros": -1.318180450540722,
+        "width": 3.5,
+        "lane_type": "Driving",
+        "is_junction": false,
+        "junction_id": -1,
+        "left": "SolidSolid",
+        "right": "Solid",
+        "lane_change": "NONE"
+      }
+    }
+  ]
+}

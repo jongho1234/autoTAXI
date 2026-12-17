@@ -1,0 +1,5 @@
+# Install inside the ROS/Autoware image; ROS messages and Lanelet2 come from it.
+pytest==7.4.4
+PyYAML==6.0.1
+numpy==1.26.4
+shapely==2.1.2

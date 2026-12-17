@@ -1,0 +1,14 @@
+{
+  "candidate_id": "SH-10206757",
+  "map_sha256": "deb678435d74ba6a83031f9ee9833ed45499ee7186a25505fb83a5a7b734c4dd",
+  "vehicle_sha256": "127157d232d3aef87d75a404eeb406e1d9f6ae6ebbe1d40fa6e1b3397b89c78f",
+  "files": {
+    "static-validation.json": "9723e032ae5076fabcac2611908a797e0d97c82d37c50790a24cc59a9fbae21a",
+    "output-raw.csv": "4214c82dee50cc8582b078209566421fa0981a6b470acbcd6d2f1928b8443da2",
+    "input-goal.json": "2ce2dc99f80a2b8b8f1a1bcfb0d403989124231d92b55c35e202bba8d49a5055",
+    "result.json": "7fb048a40a3a652481e6a6ce4c6df7bd8b0e4ba00dd758f4279ebd637d32688c",
+    "bounds.json": "7992c67c9decd8c074e2790e1768ccbfdb08fd0f3e1236af6ea34989df109abe",
+    "selection-evidence.json": "f018a67a53b837e558a4fcfc83a1b0ae3c34cc337330507a9ad49487bc8b3bb9",
+    "params.yaml": "e19065a862c1918f5d312693d448bc08f8fcc88bfcf8b84fb9ff6ddc5108d5ce"
+  }
+}

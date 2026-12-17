@@ -1,0 +1,1371 @@
+{
+ "schema": 1,
+ "commit": "4da28c8",
+ "map": "Town03 corrected_v4",
+ "gpu": "RTX 5060 Laptop 8 GB",
+ "note": "Every attempt, oldest first. The first startup, the first two pedestrian_on_route and the first multi_destination_taxi attempts show faults of the test tool, which were then corrected. A last run of all cases was stopped by the operator after scenario 3. Scenarios 4, 5 and follow_slow_car were then repeated in a restarted session. Scenario 4 failed there: Ego stopped in its lane after three of five cars.",
+ "attempts": {
+  "startup": [
+   {
+    "title": "CARLA/Autoware/RViz 시작, 노드·토픽, 지도, LiDAR·CenterPoint",
+    "status": "FAIL",
+    "checks": {
+     "carla_map": {
+      "result": "PASS",
+      "value": "Carla/Maps/Town03_Opt"
+     },
+     "nodes": {
+      "result": "PASS",
+      "value": {
+       "running": 163,
+       "missing": []
+      }
+     },
+     "process: rviz": {
+      "result": "PASS",
+      "value": "rviz2"
+     },
+     "process: routing": {
+      "result": "PASS",
+      "value": "dynamic_route_node.py"
+     },
+     "process: pose manager": {
+      "result": "PASS",
+      "value": "interactive_pose_manager.py"
+     },
+     "process: signals": {
+      "result": "PASS",
+      "value": "publish_carla_signals.py"
+     },
+     "process: weather monitor": {
+      "result": "PASS",
+      "value": "weather_odd_monitor.py"
+     },
+     "process: scenarios": {
+      "result": "PASS",
+      "value": "interactive_scenarios.py"
+     },
+     "simulation_time": {
+      "result": "PASS",
+      "value": 10.0
+     },
+     "topic: /clock": {
+      "result": "PASS",
+      "value": 20.0
+     },
+     "topic: /sensing/lidar/concatenated/pointcloud": {
+      "result": "PASS",
+      "value": 10.0
+     },
+     "topic: /perception/obstacle_segmentation/pointcloud": {
+      "result": "PASS",
+      "value": 10.0
+     },
+     "topic: /perception/object_recognition/detection/centerpoint/objects": {
+      "result": "PASS",
+      "value": 10.0
+     },
+     "topic: /perception/object_recognition/objects": {
+      "result": "PASS",
+      "value": 10.0
+     },
+     "topic: /localization/kinematic_state": {
+      "result": "PASS",
+      "value": 20.0
+     },
+     "topic: /control/command/control_cmd": {
+      "result": "FAIL",
+      "value": 0.0
+     },
+     "topic: /api/operation_mode/state": {
+      "result": "PASS",
+      "value": 1
+     },
+     "routing_uses_same_map": {
+      "result": "PASS",
+      "value": "119179adb3d2c14b039d6c51b4be51246298674c8ad9f505ca6306d2ed3d29d0"
+     },
+     "map_files": {
+      "result": "NOT_TESTED",
+      "value": "no SHA256SUMS"
+     }
+    },
+    "started": "2026-12-17T02:57:48+0000"
+   },
+   {
+    "title": "CARLA/Autoware/RViz 시작, 노드·토픽, 지도, LiDAR·CenterPoint",
+    "status": "PASS",
+    "checks": {
+     "carla_map": {
+      "result": "PASS",
+      "value": "Carla/Maps/Town03_Opt"
+     },
+     "nodes": {
+      "result": "PASS",
+      "value": {
+       "running": 163,
+       "missing": []
+      }
+     },
+     "process: rviz": {
+      "result": "PASS",
+      "value": "rviz2"
+     },
+     "process: routing": {
+      "result": "PASS",
+      "value": "dynamic_route_node.py"
+     },
+     "process: pose manager": {
+      "result": "PASS",
+      "value": "interactive_pose_manager.py"
+     },
+     "process: signals": {
+      "result": "PASS",
+      "value": "publish_carla_signals.py"
+     },
+     "process: weather monitor": {
+      "result": "PASS",
+      "value": "weather_odd_monitor.py"
+     },
+     "process: scenarios": {
+      "result": "PASS",
+      "value": "interactive_scenarios.py"
+     },
+     "control_command_publisher": {
+      "result": "PASS",
+      "value": null
+     },
+     "simulation_time": {
+      "result": "PASS",
+      "value": 10.0
+     },
+     "topic: /clock": {
+      "result": "PASS",
+      "value": 20.0
+     },
+     "topic: /sensing/lidar/concatenated/pointcloud": {
+      "result": "PASS",
+      "value": 10.0
+     },
+     "topic: /perception/obstacle_segmentation/pointcloud": {
+      "result": "PASS",
+      "value": 10.0
+     },
+     "topic: /perception/object_recognition/detection/centerpoint/objects": {
+      "result": "PASS",
+      "value": 10.0
+     },
+     "topic: /perception/object_recognition/objects": {
+      "result": "PASS",
+      "value": 10.0
+     },
+     "topic: /localization/kinematic_state": {
+      "result": "PASS",
+      "value": 20.0
+     },
+     "topic: /api/operation_mode/state": {
+      "result": "PASS",
+      "value": 1
+     },
+     "routing_uses_same_map": {
+      "result": "PASS",
+      "value": "119179adb3d2c14b039d6c51b4be51246298674c8ad9f505ca6306d2ed3d29d0"
+     },
+     "map_files": {
+      "result": "PASS",
+      "value": []
+     }
+    },
+    "started": "2026-12-17T02:58:20+0000"
+   },
+   {
+    "title": "CARLA/Autoware/RViz 시작, 노드·토픽, 지도, LiDAR·CenterPoint",
+    "status": "PASS",
+    "checks": {
+     "carla_map": {
+      "result": "PASS",
+      "value": "Carla/Maps/Town03_Opt"
+     },
+     "nodes": {
+      "result": "PASS",
+      "value": {
+       "running": 165,
+       "missing": []
+      }
+     },
+     "process: rviz": {
+      "result": "PASS",
+      "value": "rviz2"
+     },
+     "process: routing": {
+      "result": "PASS",
+      "value": "dynamic_route_node.py"
+     },
+     "process: pose manager": {
+      "result": "PASS",
+      "value": "interactive_pose_manager.py"
+     },
+     "process: signals": {
+      "result": "PASS",
+      "value": "publish_carla_signals.py"
+     },
+     "process: weather monitor": {
+      "result": "PASS",
+      "value": "weather_odd_monitor.py"
+     },
+     "process: scenarios": {
+      "result": "PASS",
+      "value": "interactive_scenarios.py"
+     },
+     "control_command_publisher": {
+      "result": "PASS",
+      "value": null
+     },
+     "simulation_time": {
+      "result": "PASS",
+      "value": 10.0
+     },
+     "topic: /clock": {
+      "result": "PASS",
+      "value": 20.0
+     },
+     "topic: /sensing/lidar/concatenated/pointcloud": {
+      "result": "PASS",
+      "value": 10.0
+     },
+     "topic: /perception/obstacle_segmentation/pointcloud": {
+      "result": "PASS",
+      "value": 10.0
+     },
+     "topic: /perception/object_recognition/detection/centerpoint/objects": {
+      "result": "PASS",
+      "value": 10.0
+     },
+     "topic: /perception/object_recognition/objects": {
+      "result": "PASS",
+      "value": 10.0
+     },
+     "topic: /localization/kinematic_state": {
+      "result": "PASS",
+      "value": 20.0
+     },
+     "topic: /api/operation_mode/state": {
+      "result": "PASS",
+      "value": 1
+     },
+     "routing_uses_same_map": {
+      "result": "PASS",
+      "value": "119179adb3d2c14b039d6c51b4be51246298674c8ad9f505ca6306d2ed3d29d0"
+     },
+     "map_files": {
+      "result": "PASS",
+      "value": []
+     }
+    },
+    "started": "2026-12-17T03:35:16+0000"
+   }
+  ],
+  "scenario_1_roundabout": [
+   {
+    "title": "1. 회전교차",
+    "status": "PASS",
+    "checks": {
+     "spawned": {
+      "result": "PASS",
+      "value": {
+       "expected": 2,
+       "present": 2,
+       "displaced": 0
+      }
+     },
+     "max_collisions": {
+      "result": "PASS",
+      "value": 0
+     },
+     "arrived": {
+      "result": "PASS",
+      "value": true
+     },
+     "route_ownership": {
+      "result": "PASS",
+      "value": true
+     }
+    },
+    "route_ownership": true,
+    "arrived": true,
+    "duration_s": 53.05,
+    "collisions": [],
+    "top_speed_mps": 7.06,
+    "end": {
+     "t": 53.05,
+     "x": 7.96,
+     "y": 58.37,
+     "speed": 0.0,
+     "lane": [
+      28,
+      -2
+     ]
+    },
+    "started": "2026-12-17T02:58:44+0000"
+   },
+   {
+    "title": "1. 회전교차",
+    "status": "PASS",
+    "checks": {
+     "spawned": {
+      "result": "PASS",
+      "value": {
+       "expected": 2,
+       "present": 2,
+       "displaced": 0
+      }
+     },
+     "max_collisions": {
+      "result": "PASS",
+      "value": 0
+     },
+     "arrived": {
+      "result": "PASS",
+      "value": true
+     },
+     "route_ownership": {
+      "result": "PASS",
+      "value": true
+     }
+    },
+    "route_ownership": true,
+    "arrived": true,
+    "duration_s": 52.3,
+    "collisions": [],
+    "stops_on_the_way": [
+     {
+      "t": 25.55,
+      "seconds": 2.5,
+      "x": 9.28,
+      "y": -17.58
+     }
+    ],
+    "top_speed_mps": 7.02,
+    "end": {
+     "t": 52.3,
+     "x": 7.96,
+     "y": 58.41,
+     "speed": 0.0,
+     "lane": [
+      28,
+      -2
+     ]
+    },
+    "started": "2026-12-17T03:35:16+0000"
+   }
+  ],
+  "scenario_3_obstacles": [
+   {
+    "title": "3. 장애물 회피",
+    "status": "PASS",
+    "checks": {
+     "spawned": {
+      "result": "PASS",
+      "value": {
+       "expected": 4,
+       "present": 4,
+       "displaced": 0
+      }
+     },
+     "max_collisions": {
+      "result": "PASS",
+      "value": 0
+     },
+     "avoided": {
+      "result": "PASS",
+      "value": {
+       "obstacle_1": 3.61,
+       "obstacle_2": 3.55,
+       "obstacle_3": 3.64,
+       "obstacle_4": 3.61
+      }
+     },
+     "lane_return": {
+      "result": "PASS",
+      "value": true
+     },
+     "arrived": {
+      "result": "PASS",
+      "value": true
+     },
+     "detected_by_centerpoint": {
+      "result": "PASS",
+      "value": true
+     },
+     "route_ownership": {
+      "result": "PASS",
+      "value": true
+     }
+    },
+    "detected_by_centerpoint": true,
+    "route_ownership": true,
+    "arrived": true,
+    "duration_s": 66.0,
+    "collisions": [],
+    "top_speed_mps": 8.9,
+    "end": {
+     "t": 66.0,
+     "x": 178.64,
+     "y": 204.39,
+     "speed": 0.0,
+     "lane": [
+      65,
+      2
+     ]
+    },
+    "started": "2026-12-17T03:01:25+0000"
+   },
+   {
+    "title": "3. 장애물 회피",
+    "status": "PASS",
+    "checks": {
+     "spawned": {
+      "result": "PASS",
+      "value": {
+       "expected": 4,
+       "present": 4,
+       "displaced": 0
+      }
+     },
+     "max_collisions": {
+      "result": "PASS",
+      "value": 0
+     },
+     "avoided": {
+      "result": "PASS",
+      "value": {
+       "obstacle_1": 3.63,
+       "obstacle_2": 3.55,
+       "obstacle_3": 3.63,
+       "obstacle_4": 3.38
+      }
+     },
+     "lane_return": {
+      "result": "PASS",
+      "value": true
+     },
+     "arrived": {
+      "result": "PASS",
+      "value": true
+     },
+     "detected_by_centerpoint": {
+      "result": "PASS",
+      "value": true
+     },
+     "route_ownership": {
+      "result": "PASS",
+      "value": true
+     }
+    },
+    "detected_by_centerpoint": true,
+    "route_ownership": true,
+    "arrived": true,
+    "duration_s": 66.0,
+    "collisions": [],
+    "stops_on_the_way": [],
+    "top_speed_mps": 8.99,
+    "end": {
+     "t": 66.0,
+     "x": 178.62,
+     "y": 204.39,
+     "speed": 0.0,
+     "lane": [
+      65,
+      2
+     ]
+    },
+    "started": "2026-12-17T03:35:16+0000"
+   }
+  ],
+  "scenario_4_road56": [
+   {
+    "title": "4. 56번 도로 차량소환",
+    "status": "PASS",
+    "checks": {
+     "spawned": {
+      "result": "PASS",
+      "value": {
+       "expected": 10,
+       "present": 10,
+       "displaced": 0
+      }
+     },
+     "max_collisions": {
+      "result": "PASS",
+      "value": 0
+     },
+     "avoided": {
+      "result": "PASS",
+      "value": {
+       "road56_down_1": 3.6,
+       "road56_down_2": 3.53,
+       "road56_down_3": 3.5,
+       "road56_down_4": 3.5,
+       "road56_down_5": 3.5
+      }
+     },
+     "arrived": {
+      "result": "PASS",
+      "value": true
+     },
+     "route_ownership": {
+      "result": "PASS",
+      "value": true
+     },
+     "lane_return": {
+      "result": "NOT_APPLICABLE",
+      "value": "목적지가 옆 차선이라 원차선으로 돌아올 필요가 없음"
+     }
+    },
+    "route_ownership": true,
+    "arrived": true,
+    "duration_s": 34.35,
+    "collisions": [],
+    "top_speed_mps": 5.08,
+    "end": {
+     "t": 34.35,
+     "x": -2.83,
+     "y": 46.51,
+     "speed": 0.0,
+     "lane": [
+      28,
+      2
+     ]
+    },
+    "started": "2026-12-17T03:01:25+0000"
+   },
+   {
+    "title": "4. 56번 도로 차량소환",
+    "status": "FAIL",
+    "checks": {
+     "spawned": {
+      "result": "PASS",
+      "value": {
+       "expected": 10,
+       "present": 10,
+       "displaced": 0
+      }
+     },
+     "max_collisions": {
+      "result": "PASS",
+      "value": 0
+     },
+     "avoided": {
+      "result": "FAIL",
+      "value": {
+       "road56_down_1": 3.65,
+       "road56_down_2": 3.55,
+       "road56_down_3": 3.52
+      }
+     },
+     "arrived": {
+      "result": "FAIL",
+      "value": false
+     },
+     "route_ownership": {
+      "result": "PASS",
+      "value": true
+     },
+     "lane_return": {
+      "result": "NOT_APPLICABLE",
+      "value": "목적지가 옆 차선이라 원차선으로 돌아올 필요가 없음"
+     }
+    },
+    "route_ownership": true,
+    "arrived": false,
+    "duration_s": 199.85,
+    "collisions": [],
+    "stops_on_the_way": [],
+    "top_speed_mps": 4.71,
+    "end": {
+     "t": 199.85,
+     "x": -1.99,
+     "y": 77.8,
+     "speed": 0.0,
+     "lane": [
+      28,
+      2
+     ]
+    },
+    "started": "2026-12-17T03:52:40+0000"
+   }
+  ],
+  "scenario_5_road9": [
+   {
+    "title": "5. 9번도로 차량소환",
+    "status": "PASS",
+    "checks": {
+     "spawned": {
+      "result": "PASS",
+      "value": {
+       "expected": 10,
+       "present": 10,
+       "displaced": 0
+      }
+     },
+     "max_collisions": {
+      "result": "PASS",
+      "value": 0
+     },
+     "avoided": {
+      "result": "PASS",
+      "value": {
+       "road9_down_1": 3.66,
+       "road9_down_2": 3.57,
+       "road9_down_3": 3.52,
+       "road9_down_4": 3.56,
+       "road9_down_5": 3.54
+      }
+     },
+     "lane_return": {
+      "result": "PASS",
+      "value": true
+     },
+     "arrived": {
+      "result": "PASS",
+      "value": true
+     },
+     "route_ownership": {
+      "result": "PASS",
+      "value": true
+     }
+    },
+    "route_ownership": true,
+    "arrived": true,
+    "duration_s": 43.2,
+    "collisions": [],
+    "top_speed_mps": 6.08,
+    "end": {
+     "t": 43.2,
+     "x": -88.41,
+     "y": 16.51,
+     "speed": 0.0,
+     "lane": [
+      3,
+      -2
+     ]
+    },
+    "started": "2026-12-17T03:01:25+0000"
+   },
+   {
+    "title": "5. 9번도로 차량소환",
+    "status": "PASS",
+    "checks": {
+     "spawned": {
+      "result": "PASS",
+      "value": {
+       "expected": 10,
+       "present": 10,
+       "displaced": 0
+      }
+     },
+     "max_collisions": {
+      "result": "PASS",
+      "value": 0
+     },
+     "avoided": {
+      "result": "PASS",
+      "value": {
+       "road9_down_1": 3.65,
+       "road9_down_2": 3.58,
+       "road9_down_3": 3.53,
+       "road9_down_4": 3.57,
+       "road9_down_5": 3.54
+      }
+     },
+     "lane_return": {
+      "result": "PASS",
+      "value": true
+     },
+     "arrived": {
+      "result": "PASS",
+      "value": true
+     },
+     "route_ownership": {
+      "result": "PASS",
+      "value": true
+     }
+    },
+    "route_ownership": true,
+    "arrived": true,
+    "duration_s": 43.2,
+    "collisions": [],
+    "stops_on_the_way": [],
+    "top_speed_mps": 6.06,
+    "end": {
+     "t": 43.2,
+     "x": -88.42,
+     "y": 16.51,
+     "speed": 0.0,
+     "lane": [
+      3,
+      -2
+     ]
+    },
+    "started": "2026-12-17T03:52:40+0000"
+   }
+  ],
+  "follow_slow_car": [
+   {
+    "title": "앞차 추종",
+    "status": "PASS",
+    "checks": {
+     "placed": {
+      "result": "PASS",
+      "value": true
+     },
+     "max_collisions": {
+      "result": "PASS",
+      "value": 0
+     },
+     "follow": {
+      "result": "PASS",
+      "value": 27.0
+     },
+     "arrived": {
+      "result": "PASS",
+      "value": true
+     },
+     "route_ownership": {
+      "result": "PASS",
+      "value": true
+     }
+    },
+    "placed": true,
+    "route_ownership": true,
+    "arrived": true,
+    "duration_s": 59.45,
+    "min_actor_gap_m": 15.8,
+    "collisions": [],
+    "top_speed_mps": 12.68,
+    "end": {
+     "t": 59.45,
+     "x": 178.6,
+     "y": 204.4,
+     "speed": 0.0,
+     "lane": [
+      65,
+      2
+     ],
+     "lead": {
+      "gap": 34.9,
+      "speed": 3.93
+     }
+    },
+    "started": "2026-12-17T03:09:12+0000"
+   },
+   {
+    "title": "앞차 추종",
+    "status": "PASS",
+    "checks": {
+     "placed": {
+      "result": "PASS",
+      "value": true
+     },
+     "max_collisions": {
+      "result": "PASS",
+      "value": 0
+     },
+     "follow": {
+      "result": "PASS",
+      "value": 23.2
+     },
+     "arrived": {
+      "result": "PASS",
+      "value": true
+     },
+     "route_ownership": {
+      "result": "PASS",
+      "value": true
+     }
+    },
+    "placed": true,
+    "route_ownership": true,
+    "arrived": true,
+    "duration_s": 60.3,
+    "min_actor_gap_m": 3.58,
+    "collisions": [],
+    "stops_on_the_way": [],
+    "top_speed_mps": 12.54,
+    "end": {
+     "t": 60.3,
+     "x": 179.05,
+     "y": 204.39,
+     "speed": 0.0,
+     "lane": [
+      65,
+      2
+     ],
+     "lead": {
+      "gap": 16.3,
+      "speed": 3.95
+     }
+    },
+    "started": "2026-12-17T03:52:40+0000"
+   }
+  ],
+  "pedestrian_on_route": [
+   {
+    "title": "주행 중 나타난 보행자 앞 정지와 재출발",
+    "status": "FAIL",
+    "checks": {
+     "placed": {
+      "result": "FAIL",
+      "value": false
+     },
+     "max_collisions": {
+      "result": "PASS",
+      "value": 0
+     },
+     "stopped_before_actor": {
+      "result": "NOT_TESTED",
+      "value": null
+     },
+     "resumed": {
+      "result": "NOT_TESTED",
+      "value": null
+     },
+     "arrived": {
+      "result": "PASS",
+      "value": true
+     },
+     "route_ownership": {
+      "result": "PASS",
+      "value": true
+     }
+    },
+    "route_ownership": true,
+    "placed": false,
+    "speed_at_placement_mps": 8.21,
+    "arrived": true,
+    "duration_s": 25.8,
+    "collisions": [],
+    "top_speed_mps": 8.21,
+    "end": {
+     "t": 25.8,
+     "x": 244.34,
+     "y": 91.26,
+     "speed": 0.0,
+     "lane": [
+      65,
+      2
+     ]
+    },
+    "started": "2026-12-17T03:09:12+0000"
+   },
+   {
+    "title": "주행 중 경로에 나타난 보행자 앞 정지와 재출발",
+    "status": "NOT_TESTED",
+    "reason": "The placement tool refused the actor",
+    "checks": {},
+    "route_ownership": true,
+    "placed": false,
+    "speed_at_placement_mps": 8.06,
+    "setup_error": "The placement tool refused the actor",
+    "arrived": false,
+    "duration_s": 9.65,
+    "collisions": [],
+    "top_speed_mps": 7.54,
+    "end": {
+     "t": 9.65,
+     "x": 242.12,
+     "y": 0.0,
+     "speed": 7.54,
+     "lane": null
+    },
+    "started": "2026-12-17T03:14:22+0000"
+   },
+   {
+    "title": "주행 중 경로에 나타난 보행자 앞 정지와 재출발",
+    "status": "PASS",
+    "checks": {
+     "placed": {
+      "result": "PASS",
+      "value": true
+     },
+     "max_collisions": {
+      "result": "PASS",
+      "value": 0
+     },
+     "stopped_before_actor": {
+      "result": "PASS",
+      "value": true
+     },
+     "resumed": {
+      "result": "PASS",
+      "value": true
+     },
+     "arrived": {
+      "result": "PASS",
+      "value": true
+     },
+     "route_ownership": {
+      "result": "PASS",
+      "value": true
+     }
+    },
+    "route_ownership": true,
+    "placed": true,
+    "speed_at_placement_mps": 6.45,
+    "stopped_before_actor": true,
+    "resumed": true,
+    "arrived": true,
+    "duration_s": 65.5,
+    "min_actor_gap_m": 7.75,
+    "collisions": [],
+    "top_speed_mps": 15.22,
+    "end": {
+     "t": 65.5,
+     "x": 178.84,
+     "y": 204.4,
+     "speed": 0.0,
+     "lane": [
+      65,
+      2
+     ],
+     "lead": {
+      "gap": 268.7,
+      "speed": 0.0
+     }
+    },
+    "started": "2026-12-17T03:18:20+0000"
+   },
+   {
+    "title": "주행 중 경로에 나타난 보행자 앞 정지와 재출발",
+    "status": "PASS",
+    "checks": {
+     "placed": {
+      "result": "PASS",
+      "value": true
+     },
+     "max_collisions": {
+      "result": "PASS",
+      "value": 0
+     },
+     "stopped_before_actor": {
+      "result": "PASS",
+      "value": true
+     },
+     "resumed": {
+      "result": "PASS",
+      "value": true
+     },
+     "arrived": {
+      "result": "PASS",
+      "value": true
+     },
+     "route_ownership": {
+      "result": "PASS",
+      "value": true
+     }
+    },
+    "route_ownership": true,
+    "placed": true,
+    "speed_at_placement_mps": 6.33,
+    "stopped_before_actor": true,
+    "stop_gap_m": 7.62,
+    "actor_removed_s": 23.9,
+    "resumed": true,
+    "arrived": true,
+    "duration_s": 64.55,
+    "min_actor_gap_m": 7.62,
+    "collisions": [],
+    "top_speed_mps": 15.05,
+    "end": {
+     "t": 64.55,
+     "x": 178.75,
+     "y": 204.39,
+     "speed": 0.0,
+     "lane": [
+      65,
+      2
+     ]
+    },
+    "started": "2026-12-17T03:28:00+0000"
+   }
+  ],
+  "multi_destination_taxi": [
+   {
+    "title": "승객 탑승 후 여러 목적지 순회",
+    "status": "FAIL",
+    "checks": {
+     "max_collisions": {
+      "result": "PASS",
+      "value": 0
+     },
+     "arrived": {
+      "result": "FAIL",
+      "value": false
+     },
+     "route_ownership": {
+      "result": "NOT_TESTED",
+      "value": null
+     }
+    },
+    "arrived": false,
+    "passenger_states": [
+     [
+      0.2,
+      "STOP_REQUESTED"
+     ],
+     [
+      3.4,
+      "BLOCKED"
+     ]
+    ],
+    "duration_s": 3.4,
+    "collisions": [],
+    "top_speed_mps": 0.0,
+    "end": {
+     "t": 3.4,
+     "x": 167.0,
+     "y": -89.5,
+     "speed": 0.0,
+     "lane": [
+      76,
+      1
+     ]
+    },
+    "started": "2026-12-17T03:14:22+0000"
+   },
+   {
+    "title": "승객 탑승 후 여러 목적지 순회",
+    "status": "PASS",
+    "checks": {
+     "max_collisions": {
+      "result": "PASS",
+      "value": 0
+     },
+     "arrived": {
+      "result": "PASS",
+      "value": true
+     },
+     "route_ownership": {
+      "result": "PASS",
+      "value": true
+     }
+    },
+    "call_attempts": 1,
+    "route_ownership": true,
+    "arrived": true,
+    "passenger_states": [
+     [
+      0.2,
+      "GOAL_SELECTED"
+     ],
+     [
+      14.2,
+      "WAITING_ROUTE_PHYSICAL_HOLD"
+     ],
+     [
+      16.3,
+      "HOLD"
+     ],
+     [
+      22.6,
+      "DRIVING"
+     ],
+     [
+      53.7,
+      "WAITING_PICKUP_CONFIRMATION_FOR_DESTINATION_ORDER"
+     ],
+     [
+      59.0,
+      "GOAL_SELECTED"
+     ],
+     [
+      68.8,
+      "HOLD"
+     ],
+     [
+      76.2,
+      "DRIVING"
+     ],
+     [
+      215.0,
+      "WAYPOINT_DOOR_SEQUENCE_STARTED"
+     ],
+     [
+      222.6,
+      "GOAL_SELECTED"
+     ],
+     [
+      232.2,
+      "GUI_DRIVE_QUEUED"
+     ],
+     [
+      233.3,
+      "HOLD"
+     ],
+     [
+      239.8,
+      "DRIVING"
+     ],
+     [
+      297.3,
+      "COMPLETED"
+     ]
+    ],
+    "duration_s": 297.25,
+    "collisions": [],
+    "top_speed_mps": 16.65,
+    "end": {
+     "t": 297.25,
+     "x": 72.31,
+     "y": -45.74,
+     "speed": 0.0,
+     "lane": [
+      60,
+      -2
+     ]
+    },
+    "started": "2026-12-17T03:18:20+0000"
+   }
+  ],
+  "scenario_2_passenger_rain": [
+   {
+    "title": "2. 차량 소환 + 승객 이동 중 비",
+    "status": "PASS",
+    "checks": {
+     "spawned": {
+      "result": "PASS",
+      "value": {
+       "expected": 40,
+       "present": 40,
+       "displaced": 0
+      }
+     },
+     "max_collisions": {
+      "result": "PASS",
+      "value": 0
+     },
+     "arrived": {
+      "result": "PASS",
+      "value": true
+     },
+     "rain_stop": {
+      "result": "PASS",
+      "value": true
+     },
+     "rain_resume": {
+      "result": "PASS",
+      "value": true
+     },
+     "route_ownership": {
+      "result": "PASS",
+      "value": true
+     }
+    },
+    "call_attempts": 1,
+    "route_ownership": true,
+    "arrived": true,
+    "passenger_states": [
+     [
+      0.2,
+      "GOAL_SELECTED"
+     ],
+     [
+      4.4,
+      "WAITING_ROUTE_PHYSICAL_HOLD"
+     ],
+     [
+      6.5,
+      "HOLD"
+     ],
+     [
+      12.8,
+      "DRIVING"
+     ],
+     [
+      44.8,
+      "GOAL_SELECTED"
+     ],
+     [
+      54.5,
+      "HOLD"
+     ],
+     [
+      62.0,
+      "DRIVING"
+     ],
+     [
+      73.5,
+      "WEATHER_SUSPENDED"
+     ],
+     [
+      95.9,
+      "HOLD"
+     ],
+     [
+      103.3,
+      "DRIVING"
+     ],
+     [
+      152.0,
+      "COMPLETED"
+     ]
+    ],
+    "duration_s": 152.0,
+    "scenario_evidence": [
+     "passenger_boarded",
+     "passenger_destination_departure",
+     "rain_started",
+     "weather_fallback_stop",
+     "weather_cleared",
+     "weather_resumed",
+     "goal_arrived_and_hold",
+     "passenger_dropoff"
+    ],
+    "scenario_phase": "INCOMPLETE",
+    "rain_stop": true,
+    "rain_resume": true,
+    "collisions": [],
+    "top_speed_mps": 3.2,
+    "end": {
+     "t": 152.0,
+     "x": 72.47,
+     "y": -45.72,
+     "speed": 0.0,
+     "lane": [
+      60,
+      -2
+     ]
+    },
+    "started": "2026-12-17T03:28:00+0000"
+   },
+   {
+    "title": "2. 차량 소환 + 승객 이동 중 비",
+    "status": "PASS",
+    "checks": {
+     "spawned": {
+      "result": "PASS",
+      "value": {
+       "expected": 40,
+       "present": 40,
+       "displaced": 0
+      }
+     },
+     "max_collisions": {
+      "result": "PASS",
+      "value": 0
+     },
+     "arrived": {
+      "result": "PASS",
+      "value": true
+     },
+     "rain_stop": {
+      "result": "PASS",
+      "value": true
+     },
+     "rain_resume": {
+      "result": "PASS",
+      "value": true
+     },
+     "route_ownership": {
+      "result": "PASS",
+      "value": true
+     }
+    },
+    "call_attempts": 1,
+    "route_ownership": true,
+    "arrived": true,
+    "passenger_states": [
+     [
+      0.2,
+      "GOAL_SELECTED"
+     ],
+     [
+      4.6,
+      "WAITING_ROUTE_PHYSICAL_HOLD"
+     ],
+     [
+      6.8,
+      "HOLD"
+     ],
+     [
+      14.5,
+      "DRIVING"
+     ],
+     [
+      46.2,
+      "PICKUP_STOP_CONFIRMED"
+     ],
+     [
+      47.2,
+      "GOAL_SELECTED"
+     ],
+     [
+      56.8,
+      "HOLD"
+     ],
+     [
+      64.5,
+      "DRIVING"
+     ],
+     [
+      75.5,
+      "WEATHER_SUSPENDED"
+     ],
+     [
+      99.6,
+      "HOLD"
+     ],
+     [
+      106.3,
+      "DRIVING"
+     ],
+     [
+      155.1,
+      "COMPLETED"
+     ]
+    ],
+    "duration_s": 155.05,
+    "scenario_evidence": [
+     "passenger_boarded",
+     "passenger_destination_departure",
+     "rain_started",
+     "weather_fallback_stop",
+     "weather_cleared",
+     "weather_resumed",
+     "goal_arrived_and_hold",
+     "passenger_dropoff"
+    ],
+    "scenario_phase": "INCOMPLETE",
+    "rain_stop": true,
+    "rain_resume": true,
+    "collisions": [],
+    "stops_on_the_way": [
+     {
+      "t": 33.6,
+      "seconds": 33.4,
+      "x": 118.54,
+      "y": -55.95
+     },
+     {
+      "t": 77.2,
+      "seconds": 32.5,
+      "x": 94.45,
+      "y": -56.53
+     }
+    ],
+    "top_speed_mps": 3.23,
+    "end": {
+     "t": 155.05,
+     "x": 72.5,
+     "y": -45.64,
+     "speed": 0.0,
+     "lane": [
+      60,
+      -2
+     ]
+    },
+    "started": "2026-12-17T03:35:16+0000"
+   }
+  ]
+ }
+}
