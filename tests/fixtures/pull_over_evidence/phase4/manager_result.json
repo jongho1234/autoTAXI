@@ -1,0 +1,11 @@
+{
+  "candidate_id": "SH-10204921",
+  "status": "PLANNER_VALIDATED",
+  "scope": "isolated empty-scene, initial pose to final stop, sampled footprint with 0.15m margin",
+  "execution_authorized": false,
+  "actual_drive_success": false,
+  "legal_stopping": "UNKNOWN",
+  "real_obstacles": "NOT_PROVEN",
+  "path_file": "validated_planner_path.csv",
+  "footprint_evidence": "footprint_validation.json"
+}

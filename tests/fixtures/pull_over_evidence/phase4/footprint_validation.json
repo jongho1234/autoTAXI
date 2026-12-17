@@ -1,0 +1,56 @@
+{
+  "original": {
+    "validation_from_initial_pose": {
+      "dense_start_index": 81,
+      "samples": 334,
+      "margin015_outside_native_area": null,
+      "margin015_outside_map_union": 0
+    },
+    "poses": 42,
+    "dense_samples": 415,
+    "step_m": 0.1,
+    "yaw_step_deg": 0.5,
+    "final_pose": [
+      -7.951436803497278,
+      84.43932308120615,
+      -1.5954675119957646
+    ],
+    "final_shoulder_raw": false,
+    "final_shoulder_margin015": false,
+    "outer_boundary_clearance_m": 0.7499998273192237,
+    "inner_boundary_clearance_m": 0.1460004421854337,
+    "native_drivable_polygon_valid": false,
+    "dense_outside_native_area": null,
+    "dense_margin015_outside_native_area": null,
+    "dense_outside_map_union": 0,
+    "dense_margin015_outside_map_union": 0,
+    "interpolation": "linear xy and shortest yaw; finite sampling, not formal continuous proof"
+  },
+  "wide_selected_output": {
+    "validation_from_initial_pose": {
+      "dense_start_index": 71,
+      "samples": 240,
+      "margin015_outside_native_area": 0,
+      "margin015_outside_map_union": 0
+    },
+    "poses": 37,
+    "dense_samples": 311,
+    "step_m": 0.1,
+    "yaw_step_deg": 0.5,
+    "final_pose": [
+      192.24022171059852,
+      9.161757310224466,
+      3.1268954271283613
+    ],
+    "final_shoulder_raw": true,
+    "final_shoulder_margin015": true,
+    "outer_boundary_clearance_m": 0.7496752564596408,
+    "inner_boundary_clearance_m": 0.8530393133591873,
+    "native_drivable_polygon_valid": true,
+    "dense_outside_native_area": 9,
+    "dense_margin015_outside_native_area": 11,
+    "dense_outside_map_union": 14,
+    "dense_margin015_outside_map_union": 16,
+    "interpolation": "linear xy and shortest yaw; finite sampling, not formal continuous proof"
+  }
+}

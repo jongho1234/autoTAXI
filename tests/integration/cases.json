@@ -1,0 +1,151 @@
+{
+ "_comment": "Coordinates are in the ROS map frame: x, y in metres, heading in degrees. 'presets' are the existing RViz scenario numbers in config/demos/town03_scenarios.json.",
+ "startup": {
+  "type": "startup",
+  "title": "CARLA/Autoware/RViz 시작, 노드·토픽, 지도, LiDAR·CenterPoint"
+ },
+ "scenario_1_roundabout": {
+  "type": "goal",
+  "title": "1. 회전교차",
+  "presets": [1],
+  "start": [-4, 33, -91.4],
+  "goal": [8, 57, 88.6],
+  "timeout_s": 200,
+  "criteria": {
+   "spawned": true,
+   "max_collisions": 0,
+   "arrived": true,
+   "route_ownership": true
+  }
+ },
+ "scenario_2_passenger_rain": {
+  "type": "passenger",
+  "title": "2. 차량 소환 + 승객 이동 중 비",
+  "presets": [2],
+  "start": [136, -59, 180],
+  "calls": [
+   [117, -53],
+   [74.5, -48]
+  ],
+  "timeout_s": 560,
+  "criteria": {
+   "spawned": true,
+   "max_collisions": 0,
+   "arrived": true,
+   "rain_stop": true,
+   "rain_resume": true,
+   "route_ownership": true
+  }
+ },
+ "scenario_3_obstacles": {
+  "type": "goal",
+  "title": "3. 장애물 회피",
+  "presets": [3],
+  "start": [241.7, -20, 88.6],
+  "goal": [180, 204.4, 180],
+  "timeout_s": 240,
+  "criteria": {
+   "spawned": true,
+   "max_collisions": 0,
+   "avoided": 4,
+   "lane_return": true,
+   "arrived": true,
+   "detected_by_centerpoint": true,
+   "route_ownership": true
+  }
+ },
+ "scenario_4_road56": {
+  "type": "goal",
+  "title": "4. 56번 도로 차량소환",
+  "presets": [4],
+  "start": [-3.8, 151, -91.4],
+  "goal": [-2.7, 48, -91.4],
+  "timeout_s": 200,
+  "criteria": {
+   "spawned": true,
+   "max_collisions": 0,
+   "avoided": 5,
+   "arrived": true,
+   "route_ownership": true
+  },
+  "not_applicable": {
+   "lane_return": "목적지가 옆 차선이라 원차선으로 돌아올 필요가 없음"
+  }
+ },
+ "scenario_5_road9": {
+  "type": "goal",
+  "title": "5. 9번도로 차량소환",
+  "presets": [5],
+  "start": [-118, 133.9, 21.8],
+  "goal": [-88.4, 18, -90],
+  "timeout_s": 240,
+  "criteria": {
+   "spawned": true,
+   "max_collisions": 0,
+   "avoided": 5,
+   "lane_return": true,
+   "arrived": true,
+   "route_ownership": true
+  }
+ },
+ "follow_slow_car": {
+  "type": "goal",
+  "title": "앞차 추종",
+  "start": [241.7, -20, 88.6],
+  "goal": [180, 204.4, 180],
+  "timeout_s": 240,
+  "placement": {
+   "kind": "car",
+   "pose": [242.3, 8, 88.6],
+   "speed_mps": 4
+  },
+  "criteria": {
+   "placed": true,
+   "max_collisions": 0,
+   "follow": {
+    "min_seconds": 8,
+    "max_gap_m": 30,
+    "max_speed_difference_mps": 1.5
+   },
+   "arrived": true,
+   "route_ownership": true
+  }
+ },
+ "pedestrian_on_route": {
+  "type": "goal",
+  "title": "주행 중 경로에 나타난 보행자 앞 정지와 재출발",
+  "start": [241.7, -20, 88.6],
+  "goal": [180, 204.4, 180],
+  "timeout_s": 240,
+  "placement": {
+   "kind": "pedestrian",
+   "ahead_m": 62,
+   "when_speed_above_mps": 6,
+   "speed_mps": 0
+  },
+  "criteria": {
+   "placed": true,
+   "max_collisions": 0,
+   "stopped_before_actor": true,
+   "resumed": true,
+   "arrived": true,
+   "route_ownership": true
+  }
+ },
+ "multi_destination_taxi": {
+  "type": "passenger",
+  "title": "승객 탑승 후 여러 목적지 순회",
+  "start": [167, -89.5, -102],
+  "calls": [
+   [146, -120.5],
+   [118, -53],
+   [74.5, -48]
+  ],
+  "timeout_s": 560,
+  "criteria": {
+   "max_collisions": 0,
+   "arrived": true,
+   "route_ownership": true
+  }
+ }
+}

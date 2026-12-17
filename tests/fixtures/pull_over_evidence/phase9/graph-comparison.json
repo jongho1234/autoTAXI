@@ -1,0 +1,103 @@
+{
+  "added_following": [
+    [
+      11231,
+      941000003
+    ],
+    [
+      941000003,
+      3008
+    ]
+  ],
+  "removed_following": [],
+  "added_lane_change": [],
+  "removed_lane_change": [],
+  "road_counts": [
+    410,
+    411
+  ],
+  "targets": {
+    "2812": {
+      "before_count": 2,
+      "after_count": 282,
+      "target_reachability": {
+        "3008": {
+          "before": false,
+          "after": true
+        },
+        "1647": {
+          "before": false,
+          "after": false
+        },
+        "1675": {
+          "before": false,
+          "after": false
+        },
+        "2700": {
+          "before": false,
+          "after": false
+        },
+        "5175": {
+          "before": false,
+          "after": false
+        },
+        "2707": {
+          "before": false,
+          "after": true
+        },
+        "2693": {
+          "before": false,
+          "after": true
+        }
+      }
+    },
+    "2323": {
+      "before_count": 272,
+      "after_count": 282,
+      "target_reachability": {
+        "3008": {
+          "before": false,
+          "after": true
+        },
+        "1647": {
+          "before": false,
+          "after": false
+        },
+        "1675": {
+          "before": false,
+          "after": false
+        },
+        "2700": {
+          "before": false,
+          "after": false
+        },
+        "5175": {
+          "before": false,
+          "after": false
+        },
+        "2707": {
+          "before": true,
+          "after": true
+        },
+        "2693": {
+          "before": true,
+          "after": true
+        }
+      }
+    }
+  },
+  "target_predecessors": {
+    "1647": [
+      1619
+    ],
+    "1675": [
+      10200
+    ],
+    "2700": [
+      7293
+    ],
+    "5175": [
+      10245
+    ]
+  }
+}

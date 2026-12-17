@@ -1,0 +1,26 @@
+{
+  "status": "PLANNER_VALIDATED",
+  "reason": "NONE_STATIC_ONLY",
+  "points": 33,
+  "method": "SHIFT 0/0",
+  "final_pose": [
+    85.5466629514103,
+    43.188543577179225,
+    1.5355952379211997
+  ],
+  "final_footprint_margin015": true,
+  "native_area_valid": true,
+  "map_union_valid": true,
+  "forward_samples": 226,
+  "outside_map_margin015": 0,
+  "outside_native_margin015": 0,
+  "start_error_m": 0.07886084512174124,
+  "selected_goal_error_m": 0.0,
+  "reference_prefix_samples": 60,
+  "step_m": 0.1,
+  "yaw_step_deg": 0.5,
+  "scope": "native main output from fixture initial pose; finite interpolation, not mathematical continuous proof",
+  "real_obstacles": "UNKNOWN",
+  "regulation": "UNKNOWN",
+  "execution_authorized": false
+}

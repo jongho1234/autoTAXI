@@ -54,6 +54,6 @@ and physical HOLD. Recovery validates the unchanged destination and submits a
 fresh request via normal GUI Drive admission. User STOP, a replacement Goal,
 safety failure and an uncertain route request invalidate automatic recovery.
 
-The [verification ledger](../config/demos/town03_scenario_verification.json)
+The [verification ledger](../../config/demos/town03_scenario_verification.json)
 records previous full-drive evidence. Placement does not start a new drive or
 reuse another drive's approval.

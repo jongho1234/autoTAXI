@@ -73,5 +73,8 @@ manifests and source files retain the upstream Apache 2.0 notices. See the
 
 `runtime-libs/libautoware_ekf_localizer.so` is a locally built, modified copy of
 the Autoware EKF localizer (Apache 2.0). `scripts/run/interactive_persistent_demo_v4.sh`
-checks its SHA256 before use. Set `TOWN03_EKF_LOCALIZER_LIBRARY=` (empty) to run
+checks its SHA256 before use. The change is published as
+`third_party/v4_overlays/ekf-localizer/ekf_localizer.patch` against Autoware Core
+1.9.0, revision `f25f83c632c1984ec276c894c41857d4abc0dad8`, and
+`scripts/run/build_ekf_localizer.sh` rebuilds the identical file. Set `TOWN03_EKF_LOCALIZER_LIBRARY=` (empty) to run
 with the library of the Autoware image instead.

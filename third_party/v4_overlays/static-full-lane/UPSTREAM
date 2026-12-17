@@ -1,4 +1,5 @@
 Autoware Universe 0.52.0
 Upstream commit 6e477c645efec33f7909095eea684474e97f5e3d
 Package planning/behavior_path_planner/autoware_behavior_path_static_obstacle_avoidance_module
-Town03 changes are in src/scene.cpp, src/shift_line_generator.cpp and src/full_lane_target.hpp.
+Town03 changes are in src/scene.cpp, src/shift_line_generator.cpp, src/manager.cpp, src/utils.cpp,
+src/full_lane_target.hpp and the package headers. See docs/custom-autoware.md.

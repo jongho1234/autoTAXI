@@ -72,7 +72,7 @@ core.*
 # Bundled runtime PCD is deliberately managed by Git LFS.
 !/maps/Town03/pointcloud_map.pcd
 
-# New experiment outputs stay local; curated existing regression data are tracked explicitly.
+# Test results stay local. Reviewed small summaries go to validation/.
 /results/
 /validation/local/
 *.onnx
@@ -81,9 +81,6 @@ core.*
 *.avi
 
 # Release: generated runtime artifacts and verification state
-/results/
-/tests/
-/validation/
 /scripts/experiments/
 /assets/models/centerpoint_tiny/*.engine
 /assets/models/centerpoint_tiny/*.json
