@@ -802,6 +802,13 @@ class InteractivePoseManager(Node):
             self.passenger_status('CANCELLED', request_id=key, automatic_resume=False)
         except Exception as error:self.passenger_status('BLOCKED', reason=str(error))
 
+    def announce_passenger_cancel_settled(self):
+        """Repeat CANCELLED once the passenger NPC is gone, so the taxi lamp returns to vacant."""
+        last = json.loads(self.passenger_last_status or '{}')
+        if last.get('state') == 'CANCELLED' and not last.get('npc_cleanup_confirmed'):
+            self.passenger_status('CANCELLED', request_id=last.get('request_id'),
+                **{key: last[key] for key in ('automatic_resume', 'reason') if key in last})
+
     def select_passenger_goal(self, data):
         # For multi-destination calls, reuse the existing validated stop
         # selector and directional Lanelet Dijkstra at every leg. A single
@@ -1567,9 +1574,11 @@ class InteractivePoseManager(Node):
                     self.passenger_actor_id=None;self.passenger_cleanup=False
                     self.passenger_backend.persist(None,{})
             except Exception as error:self.log('passenger_cleanup_pending',reason=str(error))
+            if not self.passenger_cleanup:self.announce_passenger_cancel_settled()
             return
         if not self.passenger_port:return
         if not self.passenger_port.request:
+            self.announce_passenger_cancel_settled()
             if getattr(self,'passenger_weather_retry',None):
                 self.resume_pickup_after_weather();return
             if self.passenger_last_status is None:
